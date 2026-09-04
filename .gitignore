@@ -1,0 +1,14 @@
+pinbot-carrier-backups/
+fp-info-cache
+fabrication-toolkit-options.json
+*.lck
+*.history
+*.kicad_prl
+*.kicad_jobset
+.vscode
+
+.DS_Store
+__pycache__
+.antigravitycli
+.agents
+/sw_examples/datasheets
