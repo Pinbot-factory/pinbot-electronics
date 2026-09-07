@@ -13,3 +13,4 @@ __pycache__
 .agents
 /sw_examples/datasheets
 CLAUDE.md
+.llm/tmp
