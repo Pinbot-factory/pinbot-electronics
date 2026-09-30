@@ -1,0 +1,1610 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "8bfc06b9-c90a-42d7-bcd2-1e721ad21341")
+	(paper "A4")
+	(title_block
+		(title "Pinbot carrier CM5")
+		(rev "0.1")
+	)
+	(lib_symbols
+		(symbol "Interface_USB:USB2514B_Bi"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -17.78 40.64 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "USB2514B_Bi"
+				(at -20.32 38.1 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_DFN_QFN:QFN-36-1EP_6x6mm_P0.5mm_EP3.7x3.7mm"
+				(at 33.02 -38.1 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/00001692C.pdf"
+				(at 40.64 -40.64 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "USB 2.0 Hi-Speed Hub Controller"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "USB2.0 Hi-Speed-USB-Hub Hub-Controller"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "QFN*6x6mm*P0.5mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "USB2514B_Bi_0_1"
+				(rectangle
+					(start -25.4 35.56)
+					(end 25.4 -35.56)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "USB2514B_Bi_1_1"
+				(pin bidirectional line
+					(at 27.94 22.86 180)
+					(length 2.54)
+					(name "USBDM_DN1/PRT_DIS_M1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 27.94 20.32 180)
+					(length 2.54)
+					(name "USBDP_DN1/PRT_DIS_P1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 27.94 10.16 180)
+					(length 2.54)
+					(name "USBDM_DN2/PRT_DIS_M2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 27.94 7.62 180)
+					(length 2.54)
+					(name "USBDP_DN2/PRT_DIS_P2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -7.62 38.1 270)
+					(length 2.54)
+					(name "VDDA33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 27.94 -2.54 180)
+					(length 2.54)
+					(name "USBDM_DN3/PRT_DIS_M3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 27.94 -5.08 180)
+					(length 2.54)
+					(name "USBDP_DN3/PRT_DIS_P3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 27.94 -15.24 180)
+					(length 2.54)
+					(name "USBDM_DN4/PRT_DIS_M4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 27.94 -17.78 180)
+					(length 2.54)
+					(name "USBDP_DN4/PRT_DIS_P4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -5.08 38.1 270)
+					(length 2.54)
+					(name "VDDA33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -27.94 7.62 0)
+					(length 2.54)
+					(name "TEST"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 27.94 17.78 180)
+					(length 2.54)
+					(name "PRTPWR1/BC_EN1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 27.94 15.24 180)
+					(length 2.54)
+					(name "OCS_N1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -27.94 -12.7 0)
+					(length 2.54)
+					(name "CRFILT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 5.08 38.1 270)
+					(length 2.54)
+					(name "VDD33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 27.94 5.08 180)
+					(length 2.54)
+					(name "PRTPWR2/BC_EN2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 27.94 2.54 180)
+					(length 2.54)
+					(name "OCS_N2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 27.94 -7.62 180)
+					(length 2.54)
+					(name "PRTPWR3/BC_EN3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 27.94 -10.16 180)
+					(length 2.54)
+					(name "OCS_N3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 27.94 -20.32 180)
+					(length 2.54)
+					(name "PRTPWR4/BC_EN4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 27.94 -22.86 180)
+					(length 2.54)
+					(name "OCS_N4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -27.94 -22.86 0)
+					(length 2.54)
+					(name "SDA/SMBDATA/NON_REM1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 7.62 38.1 270)
+					(length 2.54)
+					(name "VDD33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -27.94 -20.32 0)
+					(length 2.54)
+					(name "SCL/SMBCLK/CFG_SEL0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -27.94 -27.94 0)
+					(length 2.54)
+					(name "HS_IND/CFG_SEL1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -27.94 10.16 0)
+					(length 2.54)
+					(name "RESET_N"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -27.94 22.86 0)
+					(length 2.54)
+					(name "VBUS_DET"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -27.94 -25.4 0)
+					(length 2.54)
+					(name "SUSP_IND/LOCAL_PWR/NON_REM0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -2.54 38.1 270)
+					(length 2.54)
+					(name "VDDA33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -27.94 17.78 0)
+					(length 2.54)
+					(name "USBDM_UP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -27.94 15.24 0)
+					(length 2.54)
+					(name "USBDP_UP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -27.94 -5.08 0)
+					(length 2.54)
+					(name "XTALOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "32"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input clock
+					(at -27.94 -2.54 0)
+					(length 2.54)
+					(name "XTALIN/CLKIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -27.94 -10.16 0)
+					(length 2.54)
+					(name "PLLFILT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "34"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -27.94 2.54 0)
+					(length 2.54)
+					(name "RBIAS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "35"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 38.1 270)
+					(length 2.54)
+					(name "VDDA33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "36"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -38.1 90)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "37"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(bus_entry
+		(at 243.84 59.69)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27514779-8182-4b98-8af9-f0f7c54c869f")
+	)
+	(bus_entry
+		(at 243.84 64.77)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2fa76772-8f01-411e-9351-dbc03eb7ae68")
+	)
+	(bus_entry
+		(at 243.84 80.01)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37281afe-24e7-4bb5-931d-59cf22548f7e")
+	)
+	(bus_entry
+		(at 243.84 85.09)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f20df8c-ac8b-46a5-b249-b4ab721da342")
+	)
+	(bus_entry
+		(at 243.84 82.55)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7cb7349f-b713-4d6a-91d3-50f16a3b56d9")
+	)
+	(bus_entry
+		(at 243.84 40.64)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ee98a83-138f-4f38-b764-fa1dd313449d")
+	)
+	(bus_entry
+		(at 243.84 104.14)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "863f7640-93d5-4947-8d17-f9b973e17759")
+	)
+	(bus_entry
+		(at 243.84 43.18)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a01453a-113e-4593-a2da-eb45a7906786")
+	)
+	(bus_entry
+		(at 243.84 99.06)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7ca5f44-e058-4642-b9ac-30bbac157cfd")
+	)
+	(bus_entry
+		(at 243.84 45.72)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac33857f-f8b8-41f2-baa3-838855f21f06")
+	)
+	(bus_entry
+		(at 243.84 62.23)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e352da56-ea16-4fe8-ae9a-5b5f152a590a")
+	)
+	(bus_entry
+		(at 243.84 101.6)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1648c07-1a5e-4c8f-9dda-dbf9c28fe25d")
+	)
+	(wire
+		(pts
+			(xy 223.52 104.14) (xy 241.3 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00f591ff-1f06-45dd-927f-e6c0461263bd")
+	)
+	(wire
+		(pts
+			(xy 149.86 80.01) (xy 176.53 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0140f63c-f9f6-45d0-a1db-1d991f2d7ce5")
+	)
+	(bus
+		(pts
+			(xy 243.84 74.93) (xy 243.84 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1455ee62-5c09-4643-a753-e04e01bacb63")
+	)
+	(wire
+		(pts
+			(xy 149.86 92.71) (xy 176.53 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16f79d76-bdc9-494b-bbdc-8e5c1d3b6a42")
+	)
+	(bus
+		(pts
+			(xy 243.84 35.56) (xy 243.84 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23ef9f4e-ee5d-4bd5-858b-7304993b675d")
+	)
+	(wire
+		(pts
+			(xy 223.52 43.18) (xy 241.3 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3610927a-7271-40f0-bf65-080ae40e17ed")
+	)
+	(wire
+		(pts
+			(xy 223.52 87.63) (xy 241.3 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b7d83ee-c10e-42a2-9432-11e4729c9649")
+	)
+	(wire
+		(pts
+			(xy 223.52 82.55) (xy 241.3 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40ada527-ef68-4b34-bc45-c937e51dd644")
+	)
+	(wire
+		(pts
+			(xy 149.86 69.85) (xy 176.53 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4bc9cae7-f83e-4baf-abdd-9d85091f8ff4")
+	)
+	(wire
+		(pts
+			(xy 223.52 62.23) (xy 241.3 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "540c0460-d7ae-46e6-9d03-8ff5ff0d1528")
+	)
+	(wire
+		(pts
+			(xy 223.52 64.77) (xy 241.3 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61f1ec8d-73e7-4225-8f8d-7f1180565621")
+	)
+	(wire
+		(pts
+			(xy 223.52 85.09) (xy 241.3 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62542333-e125-416b-827b-51d10b179bb7")
+	)
+	(wire
+		(pts
+			(xy 223.52 101.6) (xy 241.3 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63e3df0d-ea20-4978-8f1a-d57b1e76c173")
+	)
+	(wire
+		(pts
+			(xy 149.86 105.41) (xy 176.53 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7838a3ba-7a2f-4eb8-b335-f91470ee3ac0")
+	)
+	(wire
+		(pts
+			(xy 149.86 95.25) (xy 176.53 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "793298e1-3719-4979-89d7-185eccdf723f")
+	)
+	(bus
+		(pts
+			(xy 251.46 54.61) (xy 243.84 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fd6eb2a-8a0e-42c0-8a89-d001abb2a636")
+	)
+	(wire
+		(pts
+			(xy 223.52 106.68) (xy 241.3 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88aac35a-044a-4e26-9263-aee59417b261")
+	)
+	(bus
+		(pts
+			(xy 243.84 93.98) (xy 243.84 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b71fdf6-5d06-4b73-9deb-e01cb8a0d4e1")
+	)
+	(bus
+		(pts
+			(xy 243.84 54.61) (xy 243.84 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0e03b90-2cfc-47c2-8a33-8babd62534fd")
+	)
+	(bus
+		(pts
+			(xy 251.46 74.93) (xy 243.84 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b56a5bb4-07b2-47a1-a19d-0ea68e4b8074")
+	)
+	(wire
+		(pts
+			(xy 149.86 67.31) (xy 176.53 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bcd8476d-709c-4b15-8556-031689cabdd3")
+	)
+	(wire
+		(pts
+			(xy 223.52 48.26) (xy 241.3 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0e81555-774d-40e2-8137-74031e54ba21")
+	)
+	(bus
+		(pts
+			(xy 251.46 93.98) (xy 243.84 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d025503b-430a-48ab-9401-87d148d5356d")
+	)
+	(wire
+		(pts
+			(xy 223.52 45.72) (xy 241.3 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9b436e4-ebb3-4244-afa8-b662aba31d0a")
+	)
+	(bus
+		(pts
+			(xy 251.46 35.56) (xy 243.84 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9a4fe1a-58f1-4c1d-a726-77f2fab0641b")
+	)
+	(wire
+		(pts
+			(xy 149.86 107.95) (xy 176.53 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0d0f80c-ae93-4db5-b7ca-87bd9dd7b187")
+	)
+	(wire
+		(pts
+			(xy 149.86 82.55) (xy 176.53 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1780e89-8856-4b23-987f-297177d4f694")
+	)
+	(wire
+		(pts
+			(xy 223.52 67.31) (xy 241.3 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4a8c35b-00ab-4d51-aac4-758541aca39c")
+	)
+	(label "USB3.D_P"
+		(at 167.64 95.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "04aec176-afae-4db4-b852-a2cd77654ac8")
+	)
+	(label "USB1.D_P"
+		(at 223.52 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1253ae05-e097-4750-ab71-9a2cf46ff7c6")
+	)
+	(label "USB3.D_N"
+		(at 167.64 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "17028dfc-5895-41b5-b356-6aaf4b4a845c")
+	)
+	(label "USB2.D_P"
+		(at 167.64 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "17276505-13b5-46d3-9b32-ff07ed5e9c2f")
+	)
+	(label "USB4.D_N"
+		(at 223.52 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1e6f5cd2-c6ec-473b-bf53-9378be7bc483")
+	)
+	(label "USB2.D_N"
+		(at 223.52 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3f00427c-a292-4692-a965-86e170c56f26")
+	)
+	(label "USB1.D_N"
+		(at 176.53 67.31 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "430c0ed7-38fd-4489-b96c-a6502d1c1949")
+	)
+	(label "USB1.D_P"
+		(at 176.53 69.85 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "51fdf7c0-b78c-4263-a037-58b5f2bb778c")
+	)
+	(label "USB1.VBUS"
+		(at 223.52 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5f0b6927-26f5-4e31-bebe-157d734601a7")
+	)
+	(label "USB2.D_P"
+		(at 223.52 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "633760ee-3b31-4443-a96e-8c45568b3f02")
+	)
+	(label "USB1.D_N"
+		(at 223.52 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "66fa92bc-781f-43f2-b56a-0855923408fd")
+	)
+	(label "USB4.VBUS"
+		(at 223.52 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "730f5197-f8d9-498b-ac3d-d48a03438b54")
+	)
+	(label "USB4.D_P"
+		(at 167.64 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "73841045-9e02-4764-ad02-087720af1c05")
+	)
+	(label "USB4.D_N"
+		(at 167.64 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "78a7f2a6-afd9-4770-9970-d98e8e5d6372")
+	)
+	(label "USB3.D_P"
+		(at 223.52 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7fc2cd68-a426-4161-add6-5a8d04edab8b")
+	)
+	(label "USB2.VBUS"
+		(at 223.52 62.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "aae47893-25dc-417b-905a-dd9812fe2fa3")
+	)
+	(label "USB4.D_P"
+		(at 223.52 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c34e7beb-943c-496e-be0c-2cdbc5fec5fd")
+	)
+	(label "USB2.D_N"
+		(at 167.64 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d25ad732-5c1c-41e0-97ac-32526f664f22")
+	)
+	(label "USB3.VBUS"
+		(at 223.52 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e97484b6-dad8-49e2-bd3c-ae6c9e88d246")
+	)
+	(label "USB3.D_N"
+		(at 223.52 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "eb418d60-78b0-47dd-b4b4-e3cfdf4e0f7d")
+	)
+	(hierarchical_label "{USBU}"
+		(shape bidirectional)
+		(at 21.59 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1d538bf1-dcc3-4afa-ab1a-492ee4b6c145")
+	)
+	(hierarchical_label "USB1{USB}"
+		(shape bidirectional)
+		(at 251.46 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "646bf972-94a2-432b-833f-518edaa9fac6")
+	)
+	(hierarchical_label "USB4{USB}"
+		(shape bidirectional)
+		(at 251.46 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6b05a2d9-b6e9-4064-ae0e-837b08504d56")
+	)
+	(hierarchical_label "USB3{USB}"
+		(shape bidirectional)
+		(at 251.46 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "aee14496-a4ac-46e9-989d-ba18a17ba5ad")
+	)
+	(hierarchical_label "USB2{USB}"
+		(shape bidirectional)
+		(at 251.46 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b223afa4-06eb-44fb-ac72-5a076ce8b9fc")
+	)
+	(symbol
+		(lib_id "Interface_USB:USB2514B_Bi")
+		(at 121.92 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ec318b1c-7b0a-49e9-b05b-34ff51f1188f")
+		(property "Reference" "U1"
+			(at 124.0633 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "USB2514B_Bi"
+			(at 124.0633 130.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DFN_QFN:QFN-36-1EP_6x6mm_P0.5mm_EP3.7x3.7mm"
+			(at 154.94 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/00001692C.pdf"
+			(at 162.56 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "USB 2.0 Hi-Speed Hub Controller"
+			(at 121.92 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "18"
+			(uuid "0de00070-9d3f-42cf-8d78-e74d7f4dd354")
+		)
+		(pin "20"
+			(uuid "61473f58-9947-4ccc-bb92-aee61875c5f9")
+		)
+		(pin "5"
+			(uuid "495a458b-56fd-4fc7-a359-6172b3ae538b")
+		)
+		(pin "4"
+			(uuid "01f99c99-2e3b-4358-b95b-41908655c92d")
+		)
+		(pin "6"
+			(uuid "8c3fac70-a5cc-4707-9922-54f483f5b7ee")
+		)
+		(pin "13"
+			(uuid "b99a587b-e448-4bf9-987d-34a7cabe59f6")
+		)
+		(pin "3"
+			(uuid "370947a1-40ec-419e-8a50-f30ced5e5c0a")
+		)
+		(pin "15"
+			(uuid "e9a97716-30ae-4935-b1bb-971aad9258c0")
+		)
+		(pin "17"
+			(uuid "a83090b6-1fb7-4c03-87c5-e9e3fcda00d1")
+		)
+		(pin "1"
+			(uuid "c74a05b3-404f-4cba-9c9a-0d50c99e480b")
+		)
+		(pin "2"
+			(uuid "8a929d44-36f7-4d19-afd5-0ade60b5c8e0")
+		)
+		(pin "11"
+			(uuid "f9b7043e-41bb-418d-bba9-08d20817ead5")
+		)
+		(pin "12"
+			(uuid "48288788-91fa-421f-8cd2-68dc5ef58e2d")
+		)
+		(pin "7"
+			(uuid "5a1a5b7e-027a-41de-870c-5fdcd0c50163")
+		)
+		(pin "9"
+			(uuid "692328c5-20f6-465a-906f-798bbcd6cd84")
+		)
+		(pin "14"
+			(uuid "9f35d099-7839-4f7f-9021-de785a2b41e9")
+		)
+		(pin "10"
+			(uuid "4515b98a-057e-45be-96a7-66d719055328")
+		)
+		(pin "16"
+			(uuid "7b762f81-2e59-4349-8c95-c60e25d254f9")
+		)
+		(pin "8"
+			(uuid "f68333af-bc16-42f5-9b05-9825f535e154")
+		)
+		(pin "19"
+			(uuid "a25d480c-6247-4f4e-acc0-076c3d9a8af5")
+		)
+		(pin "32"
+			(uuid "7ccd41d7-4ee0-47cc-85d7-aab10d0f7259")
+		)
+		(pin "29"
+			(uuid "008f1c11-e789-4244-b809-cf0bee658822")
+		)
+		(pin "33"
+			(uuid "01fa1f19-9683-40be-bd1a-e3642efb2c04")
+		)
+		(pin "21"
+			(uuid "7e8f36bf-09bc-451f-b0f6-91c9b8f70c71")
+		)
+		(pin "23"
+			(uuid "3d5b4d4a-7f55-4be8-bdc9-e2fcb4f3b1dc")
+		)
+		(pin "25"
+			(uuid "29dd1cd9-4172-4230-831a-c777e8ea3225")
+		)
+		(pin "28"
+			(uuid "da72da29-4842-4656-8dc3-8d9d5e0effec")
+		)
+		(pin "35"
+			(uuid "ae873512-05c2-4761-95ae-f23f806f3b89")
+		)
+		(pin "24"
+			(uuid "1a793659-675c-421e-bafb-61ce501f2a75")
+		)
+		(pin "27"
+			(uuid "e47a0a6e-8896-48c9-9bbb-16afed8811eb")
+		)
+		(pin "36"
+			(uuid "6a4697b4-759a-4137-a59d-734db2a1ace7")
+		)
+		(pin "31"
+			(uuid "955144cf-7c91-4c68-b62b-4831c36e923c")
+		)
+		(pin "22"
+			(uuid "00f6f988-4442-4866-94f9-cbd11bea679b")
+		)
+		(pin "30"
+			(uuid "ac1de9d9-5b8e-4bdc-b871-6f5161ef4e4f")
+		)
+		(pin "37"
+			(uuid "9dae64ba-27e0-4ca2-981f-9f68940807a0")
+		)
+		(pin "26"
+			(uuid "7bb3c593-1d68-40c9-b880-fdc7e4cf469b")
+		)
+		(pin "34"
+			(uuid "30152df3-a661-44b2-9e2d-e936d1ef58b5")
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/0705b832-e0dd-472b-b1d9-822fdf5b6499"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

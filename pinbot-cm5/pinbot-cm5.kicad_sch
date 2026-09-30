@@ -1,0 +1,1314 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "45057a52-e3ca-4978-b07c-4cc0ba527cf8")
+	(paper "A3")
+	(title_block
+		(title "Pinbot carrier CM5")
+		(rev "0.1")
+		(company "Pinbot")
+	)
+	(lib_symbols)
+	(rectangle
+		(start 346.71 89.535)
+		(end 378.46 95.885)
+		(stroke
+			(width 0)
+			(type default)
+			(color 100 118 135 1)
+		)
+		(fill
+			(type color)
+			(color 100 118 135 0.2)
+		)
+		(uuid "8645c144-2288-4190-8b1c-d348392e1d9b")
+	)
+	(bus
+		(pts
+			(xy 212.09 165.1) (xy 240.03 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0452c988-e911-4325-9cf0-a69d07541632")
+	)
+	(bus
+		(pts
+			(xy 212.09 229.87) (xy 316.23 229.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "086a9430-606c-43fc-9a41-6defc1ae84ff")
+	)
+	(bus
+		(pts
+			(xy 88.9 111.76) (xy 53.34 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b6e5dd1-abe1-4a92-93d8-2820a4344dcd")
+	)
+	(bus
+		(pts
+			(xy 213.36 92.71) (xy 314.96 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "355117e7-25d6-4450-a9fa-604ac66f27e7")
+	)
+	(bus
+		(pts
+			(xy 148.59 166.37) (xy 160.02 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c9e52b9-ea2e-404d-8761-121e2a7bc1f3")
+	)
+	(bus
+		(pts
+			(xy 294.64 252.73) (xy 137.16 252.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40afb244-96ff-4270-a5f6-f24115d733e7")
+	)
+	(bus
+		(pts
+			(xy 137.16 111.76) (xy 124.46 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "430e1831-8fdf-4aa8-9bd9-f1065d49c479")
+	)
+	(bus
+		(pts
+			(xy 213.36 130.81) (xy 240.03 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47108640-2482-4919-9f58-f325b0c9fc92")
+	)
+	(bus
+		(pts
+			(xy 316.23 240.03) (xy 294.64 240.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54b4ade9-44db-40b4-85c0-f0b29a6aeee5")
+	)
+	(bus
+		(pts
+			(xy 275.59 147.32) (xy 316.23 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58272d4e-41a2-4940-9d4e-17bf42b4c018")
+	)
+	(bus
+		(pts
+			(xy 213.36 74.93) (xy 346.71 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ae1a582-faf8-4cc5-a74e-377d5b4ebedc")
+	)
+	(bus
+		(pts
+			(xy 294.64 130.81) (xy 294.64 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66b2cfde-a312-4dc6-adc4-c2640c56ca32")
+	)
+	(bus
+		(pts
+			(xy 346.71 57.15) (xy 213.36 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b0f1688-e367-4256-8829-d842b7c80bb1")
+	)
+	(bus
+		(pts
+			(xy 294.64 163.83) (xy 275.59 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e7ef9bf-5569-461c-a753-f3d1697a2300")
+	)
+	(bus
+		(pts
+			(xy 160.02 137.16) (xy 148.59 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "800aaa68-2a21-456d-824a-1c6d17d415f4")
+	)
+	(bus
+		(pts
+			(xy 275.59 130.81) (xy 294.64 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80d73d06-eef8-4c2d-96eb-8744d6d8692a")
+	)
+	(bus
+		(pts
+			(xy 212.09 193.04) (xy 314.96 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ad0205c-dd8b-4d85-8680-27abbe451dc2")
+	)
+	(bus
+		(pts
+			(xy 346.71 111.125) (xy 294.64 111.125)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3f7e36b-b286-4c0d-9427-26c763267dda")
+	)
+	(bus
+		(pts
+			(xy 294.64 240.03) (xy 294.64 252.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc8ddfdc-18f0-465f-b548-5d074d63ff0b")
+	)
+	(bus
+		(pts
+			(xy 53.34 80.01) (xy 160.02 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c51e9db6-3b67-49a2-9e1c-0cbf150d88b8")
+	)
+	(bus
+		(pts
+			(xy 213.36 110.49) (xy 294.64 111.125)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d325a028-7bc3-4c3a-bc27-c0ca3a265b0c")
+	)
+	(bus
+		(pts
+			(xy 148.59 137.16) (xy 148.59 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6f2d256-e893-4ecb-9720-10361e4cb177")
+	)
+	(bus
+		(pts
+			(xy 316.23 224.79) (xy 294.64 224.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7e7476c-4dd0-44d2-9100-064c0d5e888b")
+	)
+	(bus
+		(pts
+			(xy 294.64 115.57) (xy 346.71 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e454dac8-cb3c-4847-a5e9-1fb6f0f667a2")
+	)
+	(bus
+		(pts
+			(xy 137.16 252.73) (xy 137.16 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e459ccfe-6843-4d38-b1e1-b8f4ae0c1d81")
+	)
+	(bus
+		(pts
+			(xy 294.64 224.79) (xy 294.64 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8d29ba5-1833-4b9f-a62b-f01871aaf0f0")
+	)
+	(sheet
+		(at 240.03 127)
+		(size 35.56 41.91)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0705b832-e0dd-472b-b1d9-822fdf5b6499")
+		(property "Sheetname" "USB HUB"
+			(at 240.03 126.2884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pinbot-cm5-USBHUB.kicad_sch"
+			(at 240.03 169.4946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "USB1{USB}" bidirectional
+			(at 240.03 165.1 180)
+			(uuid "0550b311-9a0a-4711-8f4e-0a07f75d7e9c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB2{USB}" bidirectional
+			(at 275.59 147.32 0)
+			(uuid "fe47689f-dfd1-4f29-9a71-781517df1748")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB3{USB}" bidirectional
+			(at 275.59 130.81 0)
+			(uuid "1d388946-a19e-4d1c-ae52-34da11f4b4e3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB4{USB}" bidirectional
+			(at 275.59 163.83 0)
+			(uuid "2a8fd0b3-e799-428b-8f27-051678e16407")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{USBHUB}" bidirectional
+			(at 240.03 130.81 180)
+			(uuid "ba99e25f-6047-4236-a370-5768299777b5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 160.02 38.1)
+		(size 53.34 103.505)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "221f15d0-f971-4383-b08e-d349f5322bda")
+		(property "Sheetname" "pinbot-cm5-host"
+			(at 160.02 37.3884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pinbot-cm5-host.kicad_sch"
+			(at 160.02 142.1896 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "USBA{USB}" bidirectional
+			(at 213.36 110.49 0)
+			(uuid "806325cf-395d-46af-85a0-f84189515aaf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{USBCTRL}" bidirectional
+			(at 160.02 80.01 180)
+			(uuid "945e6768-cce8-400b-af44-872d86ab82f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{USBHUB}" bidirectional
+			(at 213.36 130.81 0)
+			(uuid "56c18403-6c4f-4409-b549-f92e8f7beafe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWR_BUT" input
+			(at 213.36 100.33 0)
+			(uuid "7bb68824-154a-4c41-9e2b-fb30cbe7e2cb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SCL0" output
+			(at 213.36 102.87 0)
+			(uuid "1b2c7b65-6369-4c9c-9186-0c33192e824f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA0" bidirectional
+			(at 213.36 106.68 0)
+			(uuid "e8e7fed4-baa9-40be-b06e-29bc8252cc50")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VBUS_EN" output
+			(at 160.02 100.33 180)
+			(uuid "8fed3088-ba63-4a47-9b46-845e5886451c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{ETH}" bidirectional
+			(at 213.36 57.15 0)
+			(uuid "64b3db4c-667b-42cb-86dd-8124da2ad5c8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{GPIO}" bidirectional
+			(at 213.36 92.71 0)
+			(uuid "664af35f-0f5b-4bb5-80e7-986fc49d0bcd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{HDMI}" bidirectional
+			(at 213.36 74.93 0)
+			(uuid "64c99245-5e7e-4f15-a330-acc417203e27")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_OTG_ID" input
+			(at 160.02 110.49 180)
+			(uuid "d5530c37-0cb0-4717-bcdf-4313c54c917a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CAM_GPIO0" output
+			(at 160.02 123.19 180)
+			(uuid "8936cefe-359f-4e38-8023-a97234422ccb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CAM_GPIO1" output
+			(at 160.02 125.73 180)
+			(uuid "4306cc74-cb41-4ea2-a505-2be4c7345d43")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MCU{MCU_CTRL}" bidirectional
+			(at 160.02 137.16 180)
+			(uuid "c3703415-2df0-45d6-b795-cc0c70a2590a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SD_PWR_ON" output
+			(at 160.02 115.57 180)
+			(uuid "e5f15946-99ad-4d2b-9d6f-43591ff66b10")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 26.035 107.315)
+		(size 27.305 8.89)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 100 118 135 0.2)
+		)
+		(uuid "494a200d-bd4e-43b6-88a4-8c39f75dc67b")
+		(property "Sheetname" "pinbot-cm5-USB power"
+			(at 26.035 106.6034 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pinbot-cm5-USB power.kicad_sch"
+			(at 26.035 116.7896 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "{USBPWR}" bidirectional
+			(at 53.34 111.76 0)
+			(uuid "6d66c63c-fd13-40ed-bcf9-c3d212c7ae53")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 314.96 89.535)
+		(size 31.75 6.35)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 240 163 10 0.2)
+		)
+		(uuid "7b3242d0-2599-419e-908a-98e98f3a3c94")
+		(property "Sheetname" "RPI headers"
+			(at 314.96 88.8234 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pinbot-cm5-rpi-headers.kicad_sch"
+			(at 314.96 96.4696 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Field2" ""
+			(at 314.96 89.535 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "{GPIO}" bidirectional
+			(at 314.96 92.71 180)
+			(uuid "c63d4b4f-ad2b-47ea-b927-12217d529bd0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8"
+					(page "16")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 88.9 97.79)
+		(size 35.56 28.575)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "86e65149-8f3e-43f0-88c5-76b7303b12a2")
+		(property "Sheetname" "pinbot-cm5-power"
+			(at 88.9 97.0784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pinbot-cm5-power.kicad_sch"
+			(at 88.9 126.9496 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DTR{D_PWR}" bidirectional
+			(at 124.46 111.76 0)
+			(uuid "5dcf0a99-040c-4c57-a1b5-f1ed93c746e7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{USBPWR}" bidirectional
+			(at 88.9 111.76 180)
+			(uuid "5002599b-f57b-4b89-9cbf-8158706a679f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 26.035 75.565)
+		(size 27.305 8.89)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 100 118 135 0.2)
+		)
+		(uuid "97830544-5950-423e-b312-8fc5c82e5b23")
+		(property "Sheetname" "USB-C control"
+			(at 26.035 74.8534 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pinbot-cm5-USB-C ctrl.kicad_sch"
+			(at 26.035 85.0396 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "{USBCTRL}" bidirectional
+			(at 53.34 80.01 0)
+			(uuid "4e30c226-f1d0-44ad-a796-10cc10828b40")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 316.23 220.98)
+		(size 29.845 23.495)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 240 163 10 0.2)
+		)
+		(uuid "9b3d754e-7405-47c3-88c5-a791a426f2e6")
+		(property "Sheetname" "J_A+B"
+			(at 316.23 220.2684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pinbot_cm5-ja.kicad_sch"
+			(at 316.23 245.0596 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Field2" ""
+			(at 316.23 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "{J_A}" bidirectional
+			(at 316.23 229.87 180)
+			(uuid "95d3419d-7efa-4a89-8524-dcadc8a23d10")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{J_B}" bidirectional
+			(at 316.23 234.95 180)
+			(uuid "73e31771-24a4-48e7-9e75-99633570d889")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{USB}" bidirectional
+			(at 316.23 224.79 180)
+			(uuid "d6a5f80e-f0b6-406a-a153-dad05efda3ae")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{D_PWR}" bidirectional
+			(at 316.23 240.03 180)
+			(uuid "f3b6a8c5-a8d5-401b-b195-fe462e9995de")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8"
+					(page "15")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 316.23 144.145)
+		(size 31.75 6.35)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 240 163 10 0.2)
+		)
+		(uuid "a1518d6c-97b8-412c-9a98-adccbca5d4b5")
+		(property "Sheetname" "USB A2"
+			(at 316.23 143.4334 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pinbot-cm5-USBA.kicad_sch"
+			(at 316.23 151.0796 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "{USB}" bidirectional
+			(at 316.23 147.32 180)
+			(uuid "e7c330ae-bbc7-4fa8-b878-867f90025c6e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8"
+					(page "13")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 160.02 159.385)
+		(size 52.07 85.725)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b477999a-1ac1-4740-868f-1185419ebf9f")
+		(property "Sheetname" "pinbot-cm5-MCU"
+			(at 160.02 158.6734 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pinbot-cm5-MCU.kicad_sch"
+			(at 160.02 245.6946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "{USB}" bidirectional
+			(at 212.09 165.1 0)
+			(uuid "a2a3efbb-c9e3-45de-9f71-129099668e67")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{J_A}" bidirectional
+			(at 212.09 229.87 0)
+			(uuid "f127cf70-c9eb-4189-83bf-b31ef22fba28")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{MCU_CTRL}" bidirectional
+			(at 160.02 166.37 180)
+			(uuid "73d4e3fa-9d8e-4700-bece-187ed71ef9ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{I2C_APP}" bidirectional
+			(at 212.09 193.04 0)
+			(uuid "bc49c447-1127-4d8e-8073-401da9986b25")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 346.71 106.68)
+		(size 31.75 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 100 118 135 0.2)
+		)
+		(uuid "bdb8139e-33bb-4099-8497-341980c3d91e")
+		(property "Sheetname" "2 USBA"
+			(at 346.71 105.9684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pinbot-cm5-2USBA.kicad_sch"
+			(at 346.71 119.9646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "1{USB}" bidirectional
+			(at 346.71 111.125 180)
+			(uuid "290a0658-239a-47fe-9927-80e0d6fc93f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "2{USB}" bidirectional
+			(at 346.71 115.57 180)
+			(uuid "27438ab3-3a36-431e-857e-3a6c471d9a13")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8"
+					(page "20")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 346.71 71.12)
+		(size 31.115 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 100 118 135 0.2)
+		)
+		(uuid "eef69868-130b-4fa1-a625-409bb2e7869b")
+		(property "Sheetname" "pinbot-cm5-HDMI"
+			(at 346.71 70.4084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pinbot-cm5-HDMI.kicad_sch"
+			(at 346.71 79.3246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "{HDMI}" bidirectional
+			(at 346.71 74.93 180)
+			(uuid "6e481a5a-e8f9-44af-b230-7ea816d9fd80")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 314.96 189.23)
+		(size 31.75 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 240 163 10 0.2)
+		)
+		(uuid "ef56fa50-81c0-4694-9b6a-3176662301a1")
+		(property "Sheetname" "QWIIC"
+			(at 314.96 188.5184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pinbot-cm5-qwiic.kicad_sch"
+			(at 314.96 197.4346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Field2" ""
+			(at 314.96 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "{I2C_APP}" bidirectional
+			(at 314.96 193.04 180)
+			(uuid "1a2719c5-1087-446a-8846-411bf78a401c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8"
+					(page "14")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 346.71 53.34)
+		(size 31.115 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 100 118 135 0.2)
+		)
+		(uuid "f202068e-3cbc-4e11-ac2c-7822312338f3")
+		(property "Sheetname" "pinbot-cm5-ethernet"
+			(at 346.71 52.6284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pinbot-cm5-ethernet.kicad_sch"
+			(at 346.71 61.5446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "{ETH}" bidirectional
+			(at 346.71 57.15 180)
+			(uuid "80e5f448-c4a3-4b55-945a-15505445d594")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
