@@ -157,6 +157,15 @@
 		(uuid "03f8dc9a-4df2-4a69-8989-98d13f168afd")
 	)
 	(bus_entry
+		(at 262.89 55.88)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b84d4af-ab9a-4225-bb23-4fc12e4fcd76")
+	)
+	(bus_entry
 		(at 44.45 113.03)
 		(size -2.54 -2.54)
 		(stroke
@@ -173,6 +182,15 @@
 			(type default)
 		)
 		(uuid "65a62f2a-92f3-4f29-89ba-74c47c12eece")
+	)
+	(bus_entry
+		(at 262.89 53.34)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a151fc2c-ca12-4066-b7dd-99f1f5a88013")
 	)
 	(bus_entry
 		(at 41.91 137.16)
@@ -227,6 +245,16 @@
 			(type default)
 		)
 		(uuid "ecbed1fd-6443-4b8d-8257-8ca0a2f44a37")
+	)
+	(bus
+		(pts
+			(xy 262.89 49.53) (xy 262.89 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0588cf2f-2ba6-4c1f-9f9d-0b04529ae9c7")
 	)
 	(wire
 		(pts
@@ -428,6 +456,16 @@
 		)
 		(uuid "ef392c17-c3f9-4c53-9175-ac27f3eb53bd")
 	)
+	(bus
+		(pts
+			(xy 266.7 49.53) (xy 262.89 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3447ae9-e0ff-4d8c-913c-ed40711b6314")
+	)
 	(label "CC2"
 		(at 58.42 110.49 180)
 		(effects
@@ -568,6 +606,26 @@
 		)
 		(uuid "d848f4f8-be8d-473a-a7d1-4241ab649eb1")
 	)
+	(label "I2C_SYS.SCL"
+		(at 255.27 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dfd728ab-ea5d-4595-81cf-12421984d99b")
+	)
+	(label "I2C_SYS.SDA"
+		(at 255.27 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dfed0fd1-7aaa-420e-a23a-e676dc16c0a8")
+	)
 	(label "AN6"
 		(at 198.12 133.35 0)
 		(effects
@@ -587,6 +645,17 @@
 			(justify right bottom)
 		)
 		(uuid "fcdc334e-13eb-48d3-b14d-5beccaa42fd9")
+	)
+	(hierarchical_label "{I2C_SYS}"
+		(shape bidirectional)
+		(at 266.7 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "979b6791-a953-45af-bdb9-94a37cac2af2")
 	)
 	(hierarchical_label "{USBPWR}"
 		(shape bidirectional)
@@ -685,6 +754,98 @@
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2"
 					(reference "#PWR0184")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 119.38 70.485)
+		(size 58.42 29.21)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0b6a642a-8f84-457b-9c72-78c0b1249811")
+		(property "Sheetname" "Power protection"
+			(at 119.38 69.7734 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pinbot-cm5-power_protection.kicad_sch"
+			(at 119.38 100.2796 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2"
+					(page "22")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 66.675 70.485)
+		(size 39.37 29.21)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6194076e-8113-4eb8-a863-6b982311ba14")
+		(property "Sheetname" "PD sink"
+			(at 66.675 69.7734 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pinbot-cm5-PD.kicad_sch"
+			(at 66.675 100.2796 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2"
+					(page "23")
 				)
 			)
 		)

@@ -24,6 +24,12 @@
 		)
 		(uuid "8645c144-2288-4190-8b1c-d348392e1d9b")
 	)
+	(junction
+		(at 294.64 240.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "65abb3de-6895-4d2a-8813-9a3fc9cdd37a")
+	)
 	(bus
 		(pts
 			(xy 212.09 165.1) (xy 240.03 165.1)
@@ -76,6 +82,16 @@
 	)
 	(bus
 		(pts
+			(xy 124.46 106.68) (xy 143.51 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d3d3a79-4417-4d74-a203-db30c4156398")
+	)
+	(bus
+		(pts
 			(xy 294.64 252.73) (xy 137.16 252.73)
 		)
 		(stroke
@@ -86,7 +102,7 @@
 	)
 	(bus
 		(pts
-			(xy 137.16 111.76) (xy 124.46 111.76)
+			(xy 137.16 121.92) (xy 124.46 121.92)
 		)
 		(stroke
 			(width 0)
@@ -146,6 +162,16 @@
 	)
 	(bus
 		(pts
+			(xy 143.51 106.68) (xy 143.51 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75605e27-0730-4e8f-a499-bf607fee7a30")
+	)
+	(bus
+		(pts
 			(xy 346.71 57.15) (xy 213.36 57.15)
 		)
 		(stroke
@@ -156,7 +182,7 @@
 	)
 	(bus
 		(pts
-			(xy 294.64 163.83) (xy 275.59 163.83)
+			(xy 284.48 163.83) (xy 275.59 163.83)
 		)
 		(stroke
 			(width 0)
@@ -196,6 +222,16 @@
 	)
 	(bus
 		(pts
+			(xy 294.64 240.03) (xy 294.64 252.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7c3dec3-fa47-422a-aa0d-028b33233b12")
+	)
+	(bus
+		(pts
 			(xy 346.71 111.125) (xy 294.64 111.125)
 		)
 		(stroke
@@ -206,7 +242,7 @@
 	)
 	(bus
 		(pts
-			(xy 294.64 240.03) (xy 294.64 252.73)
+			(xy 294.64 196.85) (xy 294.64 240.03)
 		)
 		(stroke
 			(width 0)
@@ -223,6 +259,16 @@
 			(type default)
 		)
 		(uuid "c51e9db6-3b67-49a2-9e1c-0cbf150d88b8")
+	)
+	(bus
+		(pts
+			(xy 143.51 173.99) (xy 160.02 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd9c9f72-911d-4157-9a00-23632ddb9bcc")
 	)
 	(bus
 		(pts
@@ -246,7 +292,7 @@
 	)
 	(bus
 		(pts
-			(xy 316.23 224.79) (xy 294.64 224.79)
+			(xy 316.23 224.79) (xy 284.48 224.79)
 		)
 		(stroke
 			(width 0)
@@ -266,7 +312,7 @@
 	)
 	(bus
 		(pts
-			(xy 137.16 252.73) (xy 137.16 111.76)
+			(xy 137.16 252.73) (xy 137.16 121.92)
 		)
 		(stroke
 			(width 0)
@@ -276,7 +322,17 @@
 	)
 	(bus
 		(pts
-			(xy 294.64 224.79) (xy 294.64 163.83)
+			(xy 314.96 196.85) (xy 294.64 196.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f23dc593-9448-48bb-8e20-e3cf263c1c8b")
+	)
+	(bus
+		(pts
+			(xy 284.48 224.79) (xy 284.48 163.83)
 		)
 		(stroke
 			(width 0)
@@ -738,7 +794,7 @@
 			)
 		)
 		(pin "DTR{D_PWR}" bidirectional
-			(at 124.46 111.76 0)
+			(at 124.46 121.92 0)
 			(uuid "5dcf0a99-040c-4c57-a1b5-f1ed93c746e7")
 			(effects
 				(font
@@ -755,6 +811,16 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "{I2C_SYS}" bidirectional
+			(at 124.46 106.68 0)
+			(uuid "df828805-48e1-468b-8a00-ee5729d762e5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -1052,6 +1118,26 @@
 				(justify right)
 			)
 		)
+		(pin "{I2C_SYS}" bidirectional
+			(at 160.02 173.99 180)
+			(uuid "3f46b6f8-1ac8-4adf-b8d1-c459a47aa7cc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{J_B}" bidirectional
+			(at 212.09 236.22 0)
+			(uuid "96a6d5d4-91b1-4db0-9cf3-395169560a08")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8"
@@ -1184,7 +1270,7 @@
 	)
 	(sheet
 		(at 314.96 189.23)
-		(size 31.75 7.62)
+		(size 31.75 12.065)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1210,7 +1296,7 @@
 			)
 		)
 		(property "Sheetfile" "pinbot-cm5-qwiic.kicad_sch"
-			(at 314.96 197.4346 0)
+			(at 314.96 201.8796 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1234,6 +1320,16 @@
 		(pin "{I2C_APP}" bidirectional
 			(at 314.96 193.04 180)
 			(uuid "1a2719c5-1087-446a-8846-411bf78a401c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{D_PWR}" bidirectional
+			(at 314.96 196.85 180)
+			(uuid "9954e225-579b-4cf2-b5b7-3388d62e94ad")
 			(effects
 				(font
 					(size 1.27 1.27)

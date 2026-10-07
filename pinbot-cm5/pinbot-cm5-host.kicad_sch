@@ -4624,6 +4624,26 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "RTC на VBAT"
+		(exclude_from_sim no)
+		(at 126.746 218.948 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "36228de7-b56d-4dc8-99e7-3cab17002520")
+	)
+	(text "CM5 fan"
+		(exclude_from_sim no)
+		(at 124.968 223.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "fb6e243f-efb6-44ef-8f93-be3b6594917a")
+	)
 	(text_box "5V: 0.9A"
 		(exclude_from_sim no)
 		(at 247.65 44.3117 0)
@@ -5518,6 +5538,15 @@
 			(type default)
 		)
 		(uuid "967f3b0f-4124-4087-a122-76f4adb8c9a2")
+	)
+	(bus_entry
+		(at 36.83 134.62)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b6d17f0-1f60-4992-a15b-18e81ae15db0")
 	)
 	(bus_entry
 		(at 386.08 109.22)
@@ -8684,6 +8713,16 @@
 	)
 	(wire
 		(pts
+			(xy 39.37 137.16) (xy 57.15 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "def6fb33-0b50-4681-a6db-b63a9cfa2791")
+	)
+	(wire
+		(pts
 			(xy 160.02 185.42) (xy 179.07 185.42)
 		)
 		(stroke
@@ -8941,6 +8980,16 @@
 			(type default)
 		)
 		(uuid "f39c08dd-92e1-49a0-891b-a262718a5da6")
+	)
+	(bus
+		(pts
+			(xy 36.83 132.08) (xy 36.83 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f400898a-85da-4d7a-b1b1-09313baecc68")
 	)
 	(wire
 		(pts
@@ -10421,6 +10470,16 @@
 			(justify right bottom)
 		)
 		(uuid "a41d92f4-8056-4a56-b9a8-d0fe989787e6")
+	)
+	(label "MCU.HEARTBEAT"
+		(at 57.15 137.16 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a71b0962-ea7b-4fe9-91c0-a4f58637949d")
 	)
 	(label "MCU.SWDIO"
 		(at 59.69 154.94 180)

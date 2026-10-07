@@ -637,7 +637,7 @@
         "uuid": "45057a52-e3ca-4978-b07c-4cc0ba527cf8"
       }
     ],
-    "used_designators": "",
+    "used_designators": "D68-69,#PWR47-48,C9-14,R22-28,IC1,Q1,TP4,U5",
     "variants": []
   },
   "sheets": [
@@ -724,6 +724,14 @@
     [
       "a25b2595-8159-4721-b026-505060cc6fbb",
       "USB protection1"
+    ],
+    [
+      "0b6a642a-8f84-457b-9c72-78c0b1249811",
+      "Power protection"
+    ],
+    [
+      "6194076e-8113-4eb8-a863-6b982311ba14",
+      "PD sink"
     ]
   ],
   "text_variables": {},

@@ -1844,6 +1844,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Кнопка BOOTSEL и перемычка на RUN переводят его в UF2 без участия CM5."
+		(exclude_from_sim no)
+		(at 59.182 170.688 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "4ebe799c-5ce9-430f-b131-d7e26903984e")
+	)
 	(bus_entry
 		(at 254 142.24)
 		(size 2.54 -2.54)
@@ -1924,6 +1934,15 @@
 			(type default)
 		)
 		(uuid "24431f0c-23fe-4d66-a38b-e6145a387c0f")
+	)
+	(bus_entry
+		(at 38.1 99.06)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25b11574-a3a8-4e8a-ab23-cc0477bc7a4a")
 	)
 	(bus_entry
 		(at 210.82 114.3)
@@ -2122,6 +2141,15 @@
 			(type default)
 		)
 		(uuid "5fd15b57-444e-432d-90bb-e0cfc6f4faeb")
+	)
+	(bus_entry
+		(at 256.54 45.72)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "667a8fee-bd23-4fc5-9cc6-7a9c75cedbfd")
 	)
 	(bus_entry
 		(at 254 147.32)
@@ -2329,6 +2357,15 @@
 			(type default)
 		)
 		(uuid "e275d6be-4878-48bb-b234-daab9f1a1341")
+	)
+	(bus_entry
+		(at 256.54 48.26)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e31e9f5c-ba2c-45ee-8262-119e91c64147")
 	)
 	(bus_entry
 		(at 210.82 124.46)
@@ -2603,6 +2640,16 @@
 			(type default)
 		)
 		(uuid "283773c0-4a4c-4658-bc20-53d1d21a74e1")
+	)
+	(wire
+		(pts
+			(xy 40.64 101.6) (xy 58.42 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28e6bdd2-53d6-4276-9e6e-9ac2b67aa322")
 	)
 	(wire
 		(pts
@@ -3154,6 +3201,16 @@
 		)
 		(uuid "8e14d8f4-b5e1-4833-99d2-a6b61586d87f")
 	)
+	(bus
+		(pts
+			(xy 38.1 96.52) (xy 38.1 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91b6d60d-ab12-466e-b857-875c63c70390")
+	)
 	(wire
 		(pts
 			(xy 40.64 83.82) (xy 58.42 83.82)
@@ -3384,6 +3441,16 @@
 		)
 		(uuid "c2adc7fd-94bd-423c-b3ac-dad0fb2e36b5")
 	)
+	(bus
+		(pts
+			(xy 256.54 41.91) (xy 256.54 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c63c7b5d-2d19-4f04-a1e5-223492a0373f")
+	)
 	(wire
 		(pts
 			(xy 156.21 135.89) (xy 146.05 135.89)
@@ -3603,6 +3670,16 @@
 			(type default)
 		)
 		(uuid "ddbaf40a-a01c-414d-b79a-3401104994b6")
+	)
+	(bus
+		(pts
+			(xy 260.35 41.91) (xy 256.54 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de24c325-a21e-4360-892d-01385a28c575")
 	)
 	(wire
 		(pts
@@ -4014,6 +4091,16 @@
 		)
 		(uuid "28d04ecd-45c8-4ba5-aeac-fe538e58c564")
 	)
+	(label "I2C_SYS.SCL"
+		(at 248.92 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2bed46de-987b-4719-9744-cbcb854dab66")
+	)
 	(label "GPIO14"
 		(at 194.31 86.36 180)
 		(effects
@@ -4214,7 +4301,7 @@
 		)
 		(uuid "651df202-6655-4c0d-8dbc-719367bde39d")
 	)
-	(label "SDA"
+	(label "I2C_APP.SDA"
 		(at 250.19 66.04 0)
 		(effects
 			(font
@@ -4324,7 +4411,7 @@
 		)
 		(uuid "838e06f6-90f9-491d-9abf-be16462ef30d")
 	)
-	(label "SCL"
+	(label "I2C_APP.SCL"
 		(at 250.19 68.58 0)
 		(effects
 			(font
@@ -4353,6 +4440,16 @@
 			(justify left bottom)
 		)
 		(uuid "87c28d4c-b4f6-4b9a-8e44-1f1d57f5e6d3")
+	)
+	(label "HEARTBEAT"
+		(at 58.42 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "88cb5ec4-2c89-4873-8788-18712d5708f7")
 	)
 	(label "GPIO34"
 		(at 156.21 125.73 180)
@@ -4414,6 +4511,16 @@
 		)
 		(uuid "9311565e-c6be-4f76-82fb-0f1050b78ab1")
 	)
+	(label "I2C_SYS.SDA"
+		(at 210.82 46.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "96177025-ac29-492e-b422-4932ec22f8da")
+	)
 	(label "GPIO27"
 		(at 243.84 134.62 0)
 		(effects
@@ -4433,6 +4540,16 @@
 			(justify left bottom)
 		)
 		(uuid "9add608a-abfc-4dad-b8ce-25ea685bcb9b")
+	)
+	(label "I2C_SYS.SCL"
+		(at 210.82 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9c49e354-d175-421d-94f8-b98743beffe2")
 	)
 	(label "GPIO0"
 		(at 194.31 50.8 180)
@@ -4563,6 +4680,16 @@
 			(justify right bottom)
 		)
 		(uuid "affe60ab-0fbb-43ab-818b-55747198c5ec")
+	)
+	(label "I2C_SYS.SDA"
+		(at 248.92 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b006df6e-7787-4336-b430-905d204c1b7a")
 	)
 	(label "GPIO31"
 		(at 243.84 144.78 0)
@@ -5008,6 +5135,17 @@
 			(justify left)
 		)
 		(uuid "88719a4f-4040-4cd6-8ac9-9b7b637b942c")
+	)
+	(hierarchical_label "{I2C_SYS}"
+		(shape bidirectional)
+		(at 260.35 41.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dbe1ae53-af9c-41dc-b516-5166ead201fd")
 	)
 	(symbol
 		(lib_id "MCU_RaspberryPi:RP2354B")

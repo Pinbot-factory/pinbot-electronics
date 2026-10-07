@@ -824,6 +824,15 @@
 		(uuid "2c259905-d283-4e37-95ad-f1424b2dfa6b")
 	)
 	(bus_entry
+		(at 40.64 105.41)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "224b1c3d-f3ba-494c-a4cb-4a449ec66fe1")
+	)
+	(bus_entry
 		(at 41.91 86.36)
 		(size 2.54 2.54)
 		(stroke
@@ -833,6 +842,15 @@
 		(uuid "68885476-6609-410d-8010-afb01597e5ee")
 	)
 	(bus_entry
+		(at 40.64 102.87)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86d7f952-d05c-4614-9e23-03cf4fd75685")
+	)
+	(bus_entry
 		(at 41.91 83.82)
 		(size 2.54 2.54)
 		(stroke
@@ -840,6 +858,35 @@
 			(type default)
 		)
 		(uuid "a8c0d803-5490-41f9-8028-a0f7b072cda5")
+	)
+	(bus_entry
+		(at 40.64 107.95)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b485ab7a-712d-4352-a027-2b3e3f109ba4")
+	)
+	(wire
+		(pts
+			(xy 60.96 107.95) (xy 43.18 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a3c1012-70ac-4c26-b7b0-0abc0c6f1777")
+	)
+	(bus
+		(pts
+			(xy 33.02 97.79) (xy 40.64 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c358227-fe53-49a9-8d91-7bbb0e281348")
 	)
 	(wire
 		(pts
@@ -880,6 +927,26 @@
 			(type default)
 		)
 		(uuid "5054d102-7659-4d8e-b8f5-4dffb1c529a7")
+	)
+	(bus
+		(pts
+			(xy 40.64 97.79) (xy 40.64 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c5c68cc-15df-4f95-8791-b3e03d970586")
+	)
+	(wire
+		(pts
+			(xy 60.96 110.49) (xy 43.18 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fda1e3e-1876-43b9-b1ca-225588eeb258")
 	)
 	(wire
 		(pts
@@ -941,6 +1008,16 @@
 		)
 		(uuid "eaab1447-1171-472e-a793-a9f1805652b4")
 	)
+	(wire
+		(pts
+			(xy 60.96 105.41) (xy 43.18 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "edbf59e6-4023-4ee4-9472-228cb05d8bc2")
+	)
 	(bus
 		(pts
 			(xy 41.91 80.01) (xy 41.91 86.36)
@@ -951,6 +1028,16 @@
 		)
 		(uuid "f24fc5c2-e68a-4ad3-8be0-0697d18201fc")
 	)
+	(label "+5V_SW"
+		(at 60.96 107.95 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "17188dc5-54df-48d7-8955-0a648f1c7ce3")
+	)
 	(label "SCL"
 		(at 119.38 96.52 180)
 		(effects
@@ -960,6 +1047,16 @@
 			(justify right bottom)
 		)
 		(uuid "221f543f-e54d-47c5-99fb-0ea0f0caf6a7")
+	)
+	(label "3V3_SW"
+		(at 60.96 110.49 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6418e8df-678b-478b-a71e-610dcad918c8")
 	)
 	(label "SDA"
 		(at 49.53 86.36 180)
@@ -981,6 +1078,16 @@
 		)
 		(uuid "9a5bca28-5c40-4d9d-99b1-7371ff979e8f")
 	)
+	(label "VIN_SW"
+		(at 60.96 105.41 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d988735b-af03-4bdd-b241-b05f8b4ce244")
+	)
 	(label "SCL"
 		(at 49.53 88.9 180)
 		(effects
@@ -1001,6 +1108,17 @@
 			(justify right)
 		)
 		(uuid "1755fd55-e1be-474f-b3cd-b814193dbf1c")
+	)
+	(hierarchical_label "{D_PWR}"
+		(shape bidirectional)
+		(at 33.02 97.79 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3438c2ad-e040-45bd-949f-aa4ada55dcfe")
 	)
 	(symbol
 		(lib_id "power:+1V8")
