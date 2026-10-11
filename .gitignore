@@ -11,6 +11,7 @@ fabrication-toolkit-options.json
 __pycache__
 .antigravitycli
 .agents
+.claude
 /sw_examples/datasheets
 CLAUDE.md
 .llm/tmp
