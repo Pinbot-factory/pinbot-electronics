@@ -7863,7 +7863,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 207.34 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -8200,7 +8200,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 90.5 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -8378,7 +8378,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 58.75 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -8715,7 +8715,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 90.5 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -9050,7 +9050,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 188.29 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -9466,7 +9466,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 220.04 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -9644,7 +9644,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 71.45 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -9902,7 +9902,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 33.35 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -10080,7 +10080,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "FUSC1608X60N"
+		(property "Footprint" "pinbot-cm5:FUSC1608X60N"
 			(at 317.17 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -10497,7 +10497,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 239.09 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -10752,7 +10752,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 84.15 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -10930,7 +10930,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 232.74 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -11108,7 +11108,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 39.7 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -11286,7 +11286,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 46.05 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -11464,7 +11464,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 103.2 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -11722,7 +11722,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 251.79 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -11900,7 +11900,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 27 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -12078,7 +12078,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 103.2 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -12489,7 +12489,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 181.94 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -12825,7 +12825,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 213.69 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -13003,7 +13003,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 207.34 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -13574,7 +13574,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 96.85 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -13752,7 +13752,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 194.64 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -13930,7 +13930,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 39.7 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -14108,7 +14108,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 251.79 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -14445,7 +14445,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 77.8 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -15093,7 +15093,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 65.1 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -15430,7 +15430,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 239.09 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -15608,7 +15608,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 71.45 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -15786,7 +15786,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 232.74 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -15964,7 +15964,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 96.85 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -16222,7 +16222,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 77.8 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -16400,7 +16400,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 109.55 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -16972,7 +16972,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 33.35 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -17150,7 +17150,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "FUSC1608X60N"
+		(property "Footprint" "pinbot-cm5:FUSC1608X60N"
 			(at 317.17 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -17328,7 +17328,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 175.59 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -17506,7 +17506,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 245.44 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -17764,7 +17764,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "FUSC1608X60N"
+		(property "Footprint" "pinbot-cm5:FUSC1608X60N"
 			(at 348.92 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -18022,7 +18022,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 200.99 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -18437,7 +18437,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 226.39 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -18615,7 +18615,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 181.94 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -18793,7 +18793,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 20.65 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -18971,7 +18971,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 27 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -19387,7 +19387,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 220.04 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -19804,7 +19804,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 65.1 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -20141,7 +20141,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 109.55 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -20476,7 +20476,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SamacSys_Parts:SBH11-PBPC-D20-ST-BK_Straddle_mount"
+		(property "Footprint" "SHDRRA40W64P254_2X20_5830X880X940P"
 			(at 245.11 145.72 0)
 			(hide yes)
 			(show_name no)
@@ -20758,7 +20758,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 52.4 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -20936,7 +20936,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 58.75 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -21114,7 +21114,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 46.05 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -21292,7 +21292,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 200.99 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -21470,7 +21470,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 84.15 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -21648,7 +21648,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 213.69 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -21985,7 +21985,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "FUSC1608X60N"
+		(property "Footprint" "pinbot-cm5:FUSC1608X60N"
 			(at 348.92 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -22323,7 +22323,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 52.4 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -22501,7 +22501,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 245.44 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -22995,7 +22995,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 175.59 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -23173,7 +23173,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 194.64 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -23507,7 +23507,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 20.65 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -23685,7 +23685,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 188.29 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -23940,7 +23940,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SamacSys_Parts:SBH11-PBPC-D20-ST-BK_Straddle_mount"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x20_P2.54mm_Vertical_SMD"
 			(at 245.11 262.56 0)
 			(hide yes)
 			(show_name no)
@@ -24222,7 +24222,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOD2613X117N"
+		(property "Footprint" "pinbot-cm5:SOD2613X117N"
 			(at 226.39 228.6 0)
 			(hide yes)
 			(show_name no)

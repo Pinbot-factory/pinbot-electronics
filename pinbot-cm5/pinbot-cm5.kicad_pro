@@ -594,7 +594,10 @@
     "bus_aliases": {
       "USB": [
         "D_P",
-        "D_N"
+        "D_N",
+        "VBUS",
+        "CC1",
+        "CC2"
       ]
     },
     "connection_grid_size": 50.0,
@@ -637,7 +640,7 @@
         "uuid": "45057a52-e3ca-4978-b07c-4cc0ba527cf8"
       }
     ],
-    "used_designators": "D68-69,#PWR47-48,C9-14,R22-28,IC1,Q1,TP4,U5",
+    "used_designators": "#PWR184-185,#PWR209,#PWR4143-4157",
     "variants": []
   },
   "sheets": [
@@ -732,6 +735,14 @@
     [
       "6194076e-8113-4eb8-a863-6b982311ba14",
       "PD sink"
+    ],
+    [
+      "60034a38-aeb1-474d-9060-ba244aab9eff",
+      "USB power 1"
+    ],
+    [
+      "ec62b496-4013-4daf-a608-d8845e26f118",
+      "USB power 2"
     ]
   ],
   "text_variables": {},

@@ -2694,7 +2694,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SamacSys_Parts:SBH11-PBPC-D20-ST-BK_Straddle_mount"
+		(property "Footprint" "SHDRRA40W64P254_2X20_5830X880X940P"
 			(at 151.13 125.4 0)
 			(hide yes)
 			(show_name no)
@@ -2974,7 +2974,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SamacSys_Parts:SBH11-PBPC-D20-ST-BK_Straddle_mount"
+		(property "Footprint" "SHDRRA40W64P254_2X20_5830X880X940P"
 			(at 153.67 211.76 0)
 			(hide yes)
 			(show_name no)

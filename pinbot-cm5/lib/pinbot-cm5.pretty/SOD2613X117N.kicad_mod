@@ -1,0 +1,201 @@
+(footprint "SOD2613X117N"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "UCLAMP3301D.TCT")
+	(tags "TVS Diode (Uni-directional)")
+	(property "Reference" "D**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "d3846cff-d80c-4c6d-ae66-c9b3ef1fd0b0")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "SOD2613X117N"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "337ff501-7cd0-46c3-bea5-73042bb231f4")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9efbced6-f70d-4f69-9259-96eef00d7c02")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "69e96937-e651-48c2-aae9-7ae220f29402")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -1.701 -0.638)
+		(end 0.82 -0.638)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "30c4d604-e1a1-47c8-9f19-602211a324c9")
+	)
+	(fp_line
+		(start -0.82 0.638)
+		(end 0.82 0.638)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1052b580-de8b-469c-879a-ff91ba65e664")
+	)
+	(fp_line
+		(start -1.975 -1.14)
+		(end 1.975 -1.14)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "54e3a574-d73e-46c5-a4e9-0a4636622f1c")
+	)
+	(fp_line
+		(start -1.975 1.14)
+		(end -1.975 -1.14)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e836d1ec-f1f3-4f17-9dbf-7cd01d330122")
+	)
+	(fp_line
+		(start 1.975 -1.14)
+		(end 1.975 1.14)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4efa11fa-8ae7-4c6e-9e36-dffe1d5190e9")
+	)
+	(fp_line
+		(start 1.975 1.14)
+		(end -1.975 1.14)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "eccbe310-dd14-4445-b6b0-1207194e7b7b")
+	)
+	(fp_line
+		(start -0.82 -0.638)
+		(end 0.82 -0.638)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0ce85ad6-b90f-468b-af18-a623e8c657d5")
+	)
+	(fp_line
+		(start -0.82 -0.094)
+		(end -0.276 -0.638)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "365e4536-f02e-47ca-9c1b-97f4cacf66bb")
+	)
+	(fp_line
+		(start -0.82 0.638)
+		(end -0.82 -0.638)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ccc95a5b-32de-431b-b6ae-7b22ff8b9b4b")
+	)
+	(fp_line
+		(start 0.82 -0.638)
+		(end 0.82 0.638)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c8a054f3-cde2-450e-b1a3-0d1f219b92b9")
+	)
+	(fp_line
+		(start 0.82 0.638)
+		(end -0.82 0.638)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a57de011-9f95-42d6-a2c3-1b4ff5244375")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "4079f58b-8b9d-4d18-80ed-ead696154ed5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.158 0 90)
+		(size 0.55 1.088)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "06c0703b-9a32-4c8f-aa84-3268aad98f6a")
+	)
+	(pad "2" smd rect
+		(at 1.158 0 90)
+		(size 0.55 1.088)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "34745e96-08f9-4e83-85fe-ae8d2f515bc1")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/3dmodels/UCLAMP3301D.TCT.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

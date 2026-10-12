@@ -1160,7 +1160,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_USB:USB_A_CUI_UJ2-ADH-TH_Horizontal_Stacked"
 			(at 146.05 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -1172,7 +1172,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.sameskydevices.com/product/resource/uj2-adh-th.pdf"
 			(at 144.78 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -1183,7 +1183,51 @@
 				)
 			)
 		)
-		(property "Description" "USB Type A connector, stacked"
+		(property "Description" "USB 2.0 Type-A receptacle, dual stacked, horizontal through-hole, UJ2-ADH-1-TH"
+			(at 149.86 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "UJ2-ADH-1-TH"
+			(at 149.86 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "CUI"
+			(at 149.86 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CUI / Same Sky"
+			(at 149.86 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C3197848"
 			(at 149.86 83.82 0)
 			(hide yes)
 			(show_name no)

@@ -32,16 +32,6 @@
 	)
 	(bus
 		(pts
-			(xy 212.09 165.1) (xy 240.03 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0452c988-e911-4325-9cf0-a69d07541632")
-	)
-	(bus
-		(pts
 			(xy 212.09 229.87) (xy 316.23 229.87)
 		)
 		(stroke
@@ -59,6 +49,16 @@
 			(type default)
 		)
 		(uuid "0b6e5dd1-abe1-4a92-93d8-2820a4344dcd")
+	)
+	(bus
+		(pts
+			(xy 275.59 111.76) (xy 346.71 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25eaaf6a-f887-430c-a7be-ba39666debd9")
 	)
 	(bus
 		(pts
@@ -122,6 +122,16 @@
 	)
 	(bus
 		(pts
+			(xy 275.59 128.27) (xy 314.96 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b2a6cb8-9d33-4860-bd70-235a172b3c9f")
+	)
+	(bus
+		(pts
 			(xy 316.23 240.03) (xy 294.64 240.03)
 		)
 		(stroke
@@ -132,16 +142,6 @@
 	)
 	(bus
 		(pts
-			(xy 275.59 147.32) (xy 316.23 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "58272d4e-41a2-4940-9d4e-17bf42b4c018")
-	)
-	(bus
-		(pts
 			(xy 213.36 74.93) (xy 346.71 74.93)
 		)
 		(stroke
@@ -149,16 +149,6 @@
 			(type default)
 		)
 		(uuid "5ae1a582-faf8-4cc5-a74e-377d5b4ebedc")
-	)
-	(bus
-		(pts
-			(xy 294.64 130.81) (xy 294.64 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "66b2cfde-a312-4dc6-adc4-c2640c56ca32")
 	)
 	(bus
 		(pts
@@ -202,16 +192,6 @@
 	)
 	(bus
 		(pts
-			(xy 275.59 130.81) (xy 294.64 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "80d73d06-eef8-4c2d-96eb-8744d6d8692a")
-	)
-	(bus
-		(pts
 			(xy 212.09 193.04) (xy 314.96 193.04)
 		)
 		(stroke
@@ -229,16 +209,6 @@
 			(type default)
 		)
 		(uuid "a7c3dec3-fa47-422a-aa0d-028b33233b12")
-	)
-	(bus
-		(pts
-			(xy 346.71 111.125) (xy 294.64 111.125)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b3f7e36b-b286-4c0d-9427-26c763267dda")
 	)
 	(bus
 		(pts
@@ -272,13 +242,13 @@
 	)
 	(bus
 		(pts
-			(xy 213.36 110.49) (xy 294.64 111.125)
+			(xy 275.59 115.57) (xy 346.71 115.57)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d325a028-7bc3-4c3a-bc27-c0ca3a265b0c")
+		(uuid "d2ab254f-723f-4293-824a-ce5f132602c0")
 	)
 	(bus
 		(pts
@@ -299,16 +269,6 @@
 			(type default)
 		)
 		(uuid "d7e7476c-4dd0-44d2-9100-064c0d5e888b")
-	)
-	(bus
-		(pts
-			(xy 294.64 115.57) (xy 346.71 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e454dac8-cb3c-4847-a5e9-1fb6f0f667a2")
 	)
 	(bus
 		(pts
@@ -341,8 +301,8 @@
 		(uuid "f8d29ba5-1833-4b9f-a62b-f01871aaf0f0")
 	)
 	(sheet
-		(at 240.03 127)
-		(size 35.56 41.91)
+		(at 240.03 99.695)
+		(size 35.56 69.215)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -357,7 +317,7 @@
 		)
 		(uuid "0705b832-e0dd-472b-b1d9-822fdf5b6499")
 		(property "Sheetname" "USB HUB"
-			(at 240.03 126.2884 0)
+			(at 240.03 98.9834 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -379,17 +339,17 @@
 			)
 		)
 		(pin "USB1{USB}" bidirectional
-			(at 240.03 165.1 180)
+			(at 275.59 111.76 0)
 			(uuid "0550b311-9a0a-4711-8f4e-0a07f75d7e9c")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(pin "USB2{USB}" bidirectional
-			(at 275.59 147.32 0)
+			(at 275.59 115.57 0)
 			(uuid "fe47689f-dfd1-4f29-9a71-781517df1748")
 			(effects
 				(font
@@ -399,7 +359,7 @@
 			)
 		)
 		(pin "USB3{USB}" bidirectional
-			(at 275.59 130.81 0)
+			(at 275.59 128.27 0)
 			(uuid "1d388946-a19e-4d1c-ae52-34da11f4b4e3")
 			(effects
 				(font
@@ -472,16 +432,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
-			)
-		)
-		(pin "USBA{USB}" bidirectional
-			(at 213.36 110.49 0)
-			(uuid "806325cf-395d-46af-85a0-f84189515aaf")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 		(pin "{USBCTRL}" bidirectional
@@ -622,6 +572,26 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "3V3_CM5" input
+			(at 213.36 134.62 0)
+			(uuid "02e7471b-6688-4759-a3a3-4080cf580234")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V_CM5" input
+			(at 213.36 137.16 0)
+			(uuid "ddb3f270-3c2e-4308-87ea-1f93990e375a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -985,7 +955,7 @@
 		)
 	)
 	(sheet
-		(at 316.23 144.145)
+		(at 314.96 125.095)
 		(size 31.75 6.35)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1001,7 +971,7 @@
 		)
 		(uuid "a1518d6c-97b8-412c-9a98-adccbca5d4b5")
 		(property "Sheetname" "USB A2"
-			(at 316.23 143.4334 0)
+			(at 314.96 124.3834 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1012,7 +982,7 @@
 			)
 		)
 		(property "Sheetfile" "pinbot-cm5-USBA.kicad_sch"
-			(at 316.23 151.0796 0)
+			(at 314.96 132.0296 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1023,7 +993,7 @@
 			)
 		)
 		(pin "{USB}" bidirectional
-			(at 316.23 147.32 180)
+			(at 314.96 128.27 180)
 			(uuid "e7c330ae-bbc7-4fa8-b878-867f90025c6e")
 			(effects
 				(font
@@ -1185,7 +1155,7 @@
 			)
 		)
 		(pin "1{USB}" bidirectional
-			(at 346.71 111.125 180)
+			(at 346.71 111.76 180)
 			(uuid "290a0658-239a-47fe-9927-80e0d6fc93f8")
 			(effects
 				(font

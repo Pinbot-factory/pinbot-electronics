@@ -2183,7 +2183,7 @@
 				)
 			)
 		)
-		(property "Footprint" "JLCImport:MF-MSMF110-2"
+		(property "Footprint" "pinbot-cm5:MF-MSMF110-2"
 			(at 107.95 91.44 0)
 			(hide yes)
 			(show_name no)

@@ -1,0 +1,46 @@
+{
+  "physical_components": 268,
+  "resolved_footprints": 268,
+  "nets_unchanged": true,
+  "net_count": 559,
+  "pin_pad_mismatches": [],
+  "missing_3d_models": [
+    {
+      "footprint": "Package_DFN_QFN:QFN-80-1EP_10x10mm_P0.4mm_EP3.4x3.4mm",
+      "refs": [
+        "U2"
+      ],
+      "models": [
+        {
+          "uri": "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-80-1EP_10x10mm_P0.4mm_EP3.4x3.4mm.step",
+          "exists": false
+        }
+      ]
+    },
+    {
+      "footprint": "Connector_USB:USB_A_CUI_UJ2-ADH-TH_Horizontal_Stacked",
+      "refs": [
+        "J4"
+      ],
+      "models": [
+        {
+          "uri": "${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_A_CUI_UJ2-ADH-TH_Horizontal_Stacked.step",
+          "exists": false
+        }
+      ]
+    }
+  ],
+  "bodyless_testpoints": [
+    "TP7",
+    "TP25",
+    "TP32",
+    "TP1",
+    "TP2",
+    "TP3",
+    "TP4",
+    "TP5",
+    "TP6"
+  ],
+  "j12_3d_alignment": "Model present; mechanical alignment requires further verification.",
+  "model_geometry_validation": "Restored original models; file availability does not establish dimensional correctness."
+}

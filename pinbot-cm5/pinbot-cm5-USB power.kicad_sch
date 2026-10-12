@@ -3610,7 +3610,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "SamacSys_Parts:FUSC3216X83N"
+		(property "Footprint" "pinbot-cm5:FUSC3216X83N"
 			(at 132.08 -28.88 0)
 			(hide yes)
 			(show_name no)

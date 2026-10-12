@@ -1951,6 +1951,16 @@
 	)
 	(wire
 		(pts
+			(xy 96.52 127) (xy 100.33 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a06be34c-a172-4cf6-a63d-2771527487e2")
+	)
+	(wire
+		(pts
 			(xy 154.94 88.9) (xy 157.48 88.9)
 		)
 		(stroke
@@ -2159,6 +2169,17 @@
 		)
 		(uuid "fe8b4b82-6955-47f5-9f2f-8bc6054ff080")
 	)
+	(hierarchical_label "3V3"
+		(shape input)
+		(at 96.52 127 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "035250b0-925f-4c9d-9393-2cc08aedbf21")
+	)
 	(hierarchical_label "{MicroSD}"
 		(shape bidirectional)
 		(at 93.98 72.39 180)
@@ -2202,7 +2223,7 @@
 				)
 			)
 		)
-		(property "Footprint" "5033981892"
+		(property "Footprint" "pinbot-cm5:5033981892"
 			(at 205.74 173.66 0)
 			(hide yes)
 			(show_name no)
@@ -2859,7 +2880,7 @@
 				)
 			)
 		)
-		(property "Footprint" "EMIF06MSD02N16"
+		(property "Footprint" "pinbot-cm5:EMIF06MSD02N16"
 			(at 151.13 168.58 0)
 			(hide yes)
 			(show_name no)
@@ -3111,6 +3132,84 @@
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/221f15d0-f971-4383-b08e-d349f5322bda/255f9f87-b9ff-4028-aae1-1b9ce82fd445"
 					(reference "#PWR0213")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 100.33 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c3b16aae-4e1d-4cd4-941f-9d5e306d6a84")
+		(property "Reference" "#PWR0209"
+			(at 100.33 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SD_3V3"
+			(at 100.33 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 100.33 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 100.33 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "83f18807-2c78-40ae-84b2-ddfda25b259d")
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/221f15d0-f971-4383-b08e-d349f5322bda/255f9f87-b9ff-4028-aae1-1b9ce82fd445"
+					(reference "#PWR0209")
 					(unit 1)
 				)
 			)

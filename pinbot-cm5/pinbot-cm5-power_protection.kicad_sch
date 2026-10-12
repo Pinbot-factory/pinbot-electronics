@@ -3888,7 +3888,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TPS259830LNRGER"
+		(property "Footprint" "pinbot-cm5:TPS259830LNRGER"
 			(at 182.88 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -4919,7 +4919,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DIOM7959X250N"
+		(property "Footprint" "pinbot-cm5:DIOM7959X250N"
 			(at 145.11 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -5243,7 +5243,7 @@
 				)
 			)
 		)
-		(property "Footprint" "BSZ0909LSATMA1"
+		(property "Footprint" "pinbot-cm5:BSZ0909LSATMA1"
 			(at 231.14 145.72 0)
 			(hide yes)
 			(show_name no)

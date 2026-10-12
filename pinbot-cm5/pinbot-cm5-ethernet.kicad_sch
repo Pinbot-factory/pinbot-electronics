@@ -3227,7 +3227,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ARJM11D7502ABEW2"
+		(property "Footprint" "pinbot-cm5:ARJM11D7502ABEW2"
 			(at 182.88 178.74 0)
 			(hide yes)
 			(show_name no)
