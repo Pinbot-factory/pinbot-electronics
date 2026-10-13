@@ -1843,6 +1843,145 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "pinbot-cm5:3V3_HUB"
+			(power local)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "3V3_HUB"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Sheet-local power net 3V3_HUB"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "3V3_HUB_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "3V3_HUB_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "Кнопка BOOTSEL и перемычка на RUN переводят его в UF2 без участия CM5."
 		(exclude_from_sim no)
@@ -1853,6 +1992,46 @@
 			)
 		)
 		(uuid "4ebe799c-5ce9-430f-b131-d7e26903984e")
+	)
+	(text "CM5"
+		(exclude_from_sim no)
+		(at 23.876 24.892 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "ca02565d-af32-4139-b6ef-d27f9b60819b")
+	)
+	(text "USB HUB"
+		(exclude_from_sim no)
+		(at 22.86 69.342 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "dd78e450-0c52-4bec-a0ed-90e5a633f9fd")
+	)
+	(text_box "pull-ups"
+		(exclude_from_sim no)
+		(at 212.725 40.005 0)
+		(size 13.97 34.925)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "6aee96ba-daf6-494b-bd4e-5e4998969666")
 	)
 	(bus_entry
 		(at 254 142.24)
@@ -1990,7 +2169,7 @@
 		(uuid "5611b6d1-4b02-4afc-bbf3-0932eeb310a3")
 	)
 	(bus_entry
-		(at 40.64 39.37)
+		(at 38.1 49.53)
 		(size 2.54 2.54)
 		(stroke
 			(width 0)
@@ -2035,7 +2214,7 @@
 		(uuid "735d9eaf-3d13-4e52-9b2b-398a31e254e2")
 	)
 	(bus_entry
-		(at 40.64 41.91)
+		(at 38.1 52.07)
 		(size 2.54 2.54)
 		(stroke
 			(width 0)
@@ -2080,7 +2259,7 @@
 		(uuid "8fd751cb-9aff-493f-ad20-d9856b80164f")
 	)
 	(bus_entry
-		(at 40.64 36.83)
+		(at 38.1 46.99)
 		(size 2.54 2.54)
 		(stroke
 			(width 0)
@@ -2207,16 +2386,6 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 73.66) (xy 184.15 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0098793f-7e39-4b62-9d4e-e74bfe5bddb4")
-	)
-	(wire
-		(pts
 			(xy 81.28 64.77) (xy 95.25 64.77)
 		)
 		(stroke
@@ -2287,26 +2456,6 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 55.88) (xy 184.15 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0a056cc5-ee85-4522-bdf6-0f70a90c7465")
-	)
-	(wire
-		(pts
-			(xy 194.31 76.2) (xy 184.15 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0c2ef2f1-a6fe-495f-9186-c0e7ad617b0e")
-	)
-	(wire
-		(pts
 			(xy 243.84 116.84) (xy 254 116.84)
 		)
 		(stroke
@@ -2367,7 +2516,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 41.91) (xy 60.96 41.91)
+			(xy 40.64 52.07) (xy 58.42 52.07)
 		)
 		(stroke
 			(width 0)
@@ -2547,27 +2696,17 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 50.8) (xy 184.15 50.8)
+			(xy 29.21 87.63) (xy 46.99 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "51d55df4-4209-4678-ad84-a1370f6b54be")
-	)
-	(wire
-		(pts
-			(xy 194.31 86.36) (xy 184.15 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "548bed82-8c51-4dad-93d1-8a1bf1ebff9e")
+		(uuid "528eaa7e-539c-4a24-81b8-2275db297256")
 	)
 	(bus
 		(pts
-			(xy 33.02 31.75) (xy 40.64 31.75)
+			(xy 30.48 41.91) (xy 38.1 41.91)
 		)
 		(stroke
 			(width 0)
@@ -2614,16 +2753,6 @@
 			(type default)
 		)
 		(uuid "5fd50a2e-e647-414a-a9bf-40f460e304c2")
-	)
-	(wire
-		(pts
-			(xy 194.31 58.42) (xy 184.15 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "61a2a46b-20c5-4c1a-8f3e-946c17655f6d")
 	)
 	(wire
 		(pts
@@ -2747,6 +2876,16 @@
 	)
 	(wire
 		(pts
+			(xy 29.21 90.17) (xy 46.99 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "742b23f7-f75f-490b-8c2b-ae9d479d1fec")
+	)
+	(wire
+		(pts
 			(xy 243.84 154.94) (xy 254 154.94)
 		)
 		(stroke
@@ -2767,7 +2906,17 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 39.37) (xy 60.96 39.37)
+			(xy 29.21 101.6) (xy 43.18 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ac6b3bb-dbc4-4978-9541-3a62841f9647")
+	)
+	(wire
+		(pts
+			(xy 40.64 49.53) (xy 58.42 49.53)
 		)
 		(stroke
 			(width 0)
@@ -2777,7 +2926,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 44.45) (xy 60.96 44.45)
+			(xy 40.64 54.61) (xy 58.42 54.61)
 		)
 		(stroke
 			(width 0)
@@ -2877,7 +3026,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 68.58) (xy 29.21 68.58)
+			(xy 53.34 31.75) (xy 30.48 31.75)
 		)
 		(stroke
 			(width 0)
@@ -2894,26 +3043,6 @@
 			(type default)
 		)
 		(uuid "a38d66d8-5d13-435c-ae44-f70362e62733")
-	)
-	(wire
-		(pts
-			(xy 194.31 60.96) (xy 184.15 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a6df0c4b-b85c-49f0-8964-f1bc248f927e")
-	)
-	(wire
-		(pts
-			(xy 194.31 53.34) (xy 184.15 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a855975f-79dc-4fd1-ac80-d8594dec4d65")
 	)
 	(wire
 		(pts
@@ -2967,16 +3096,6 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 78.74) (xy 184.15 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b8c8c07e-cdb8-4a37-9e83-c84b08d3cbaf")
-	)
-	(wire
-		(pts
 			(xy 156.21 77.47) (xy 146.05 77.47)
 		)
 		(stroke
@@ -3015,26 +3134,6 @@
 		)
 		(uuid "bb60f7c7-1d73-4d1c-891b-26ccae0584b4")
 	)
-	(wire
-		(pts
-			(xy 194.31 83.82) (xy 184.15 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c05d07d4-b9f4-446a-9513-ba541a645c20")
-	)
-	(wire
-		(pts
-			(xy 194.31 68.58) (xy 184.15 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c2adc7fd-94bd-423c-b3ac-dad0fb2e36b5")
-	)
 	(bus
 		(pts
 			(xy 256.54 41.91) (xy 256.54 48.26)
@@ -3067,7 +3166,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 66.04) (xy 29.21 66.04)
+			(xy 53.34 29.21) (xy 30.48 29.21)
 		)
 		(stroke
 			(width 0)
@@ -3114,16 +3213,6 @@
 			(type default)
 		)
 		(uuid "d3f7ab5d-e870-49ba-8e4a-e97bf7d7edb4")
-	)
-	(wire
-		(pts
-			(xy 194.31 66.04) (xy 184.15 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d4562226-81ed-450f-a08b-3f4105e3399d")
 	)
 	(wire
 		(pts
@@ -3184,26 +3273,6 @@
 			(type default)
 		)
 		(uuid "d7afa7e7-675f-4b46-b561-3acd69d6ea7d")
-	)
-	(wire
-		(pts
-			(xy 194.31 71.12) (xy 184.15 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d91c82e1-3cc6-41d2-8cbd-a15f5183d036")
-	)
-	(wire
-		(pts
-			(xy 194.31 63.5) (xy 184.15 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d96673d1-a9fc-42fa-9247-466b0bd93747")
 	)
 	(wire
 		(pts
@@ -3297,16 +3366,6 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 88.9) (xy 184.15 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e9142cc7-f3ca-4c52-9987-bde2123b66ef")
-	)
-	(wire
-		(pts
 			(xy 156.21 115.57) (xy 146.05 115.57)
 		)
 		(stroke
@@ -3317,23 +3376,13 @@
 	)
 	(bus
 		(pts
-			(xy 40.64 31.75) (xy 40.64 41.91)
+			(xy 38.1 41.91) (xy 38.1 52.07)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "f077d23b-3575-48b0-a73a-bca6b0531882")
-	)
-	(wire
-		(pts
-			(xy 194.31 81.28) (xy 184.15 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f1082e65-d05c-4089-acd9-95895fd01c61")
 	)
 	(wire
 		(pts
@@ -3385,16 +3434,6 @@
 		)
 		(uuid "fed324fa-b47b-4478-bb8e-21f0c948cc13")
 	)
-	(label "GPIO8"
-		(at 194.31 71.12 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "073a65c8-627c-4e36-aa28-c47f7fc289ba")
-	)
 	(label "I2C1_SDA"
 		(at 232.41 66.04 0)
 		(effects
@@ -3406,7 +3445,7 @@
 		(uuid "09b8a334-38f2-4a0a-9e4c-b9aa3a5b403f")
 	)
 	(label "VBUS"
-		(at 60.96 39.37 180)
+		(at 58.42 49.53 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3414,16 +3453,6 @@
 			(justify right bottom)
 		)
 		(uuid "0ae84bfe-58f8-435c-a7ab-b114f7c2fb46")
-	)
-	(label "GPIO13"
-		(at 194.31 83.82 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "0c9edc5f-067c-4643-8c85-3f80b130a9f2")
 	)
 	(label "GPIO41"
 		(at 82.55 123.19 0)
@@ -3434,16 +3463,6 @@
 			(justify left bottom)
 		)
 		(uuid "0cda993d-2932-43c0-9f8c-870cf24099bf")
-	)
-	(label "GPIO11"
-		(at 194.31 78.74 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "0d5093e9-b798-4751-9bc8-e32219a122ac")
 	)
 	(label "GPIO47"
 		(at 200.66 124.46 0)
@@ -3515,16 +3534,6 @@
 		)
 		(uuid "157e721b-473f-4af8-9c91-fc1b27ecc323")
 	)
-	(label "IRQ"
-		(at 168.91 57.15 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "1659eedc-aa4d-45a4-a067-db43c2481b8c")
-	)
 	(label "GPIO24"
 		(at 156.21 100.33 180)
 		(effects
@@ -3555,18 +3564,8 @@
 		)
 		(uuid "1e237589-06b3-487e-81be-b1e74be73af6")
 	)
-	(label "GPIO2"
-		(at 194.31 55.88 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "211e09b1-46e6-43d6-8cd8-4d19b387d221")
-	)
 	(label "D_P"
-		(at 60.96 41.91 180)
+		(at 58.42 52.07 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3584,16 +3583,6 @@
 			(justify left bottom)
 		)
 		(uuid "249a70fe-2670-41fb-9160-5dfc108bf3cb")
-	)
-	(label "GPIO3"
-		(at 194.31 58.42 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2501e60a-a194-4874-a13c-5b0279aeed1b")
 	)
 	(label "GPIO19"
 		(at 156.21 87.63 180)
@@ -3615,16 +3604,6 @@
 		)
 		(uuid "266de859-6486-41d4-96cf-00090730aee6")
 	)
-	(label "GPIO15"
-		(at 194.31 88.9 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "28d04ecd-45c8-4ba5-aeac-fe538e58c564")
-	)
 	(label "SYS.SCL"
 		(at 242.57 50.8 0)
 		(effects
@@ -3635,26 +3614,6 @@
 		)
 		(uuid "2bed46de-987b-4719-9744-cbcb854dab66")
 	)
-	(label "GPIO14"
-		(at 194.31 86.36 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2c1ec9c0-8142-4f52-84e2-12b53aafd044")
-	)
-	(label "GPIO1"
-		(at 194.31 53.34 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2dcadbe6-9679-4e91-99d5-671af1c6ebb0")
-	)
 	(label "GPIO16"
 		(at 156.21 80.01 180)
 		(effects
@@ -3664,16 +3623,6 @@
 			(justify right bottom)
 		)
 		(uuid "2e680da0-490d-4f3d-b467-bcbf98eaef8d")
-	)
-	(label "GPIO10"
-		(at 194.31 76.2 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2f43d00d-310d-4bb4-b5df-f3601b4c1fc9")
 	)
 	(label "GPIO16"
 		(at 243.84 106.68 0)
@@ -3686,7 +3635,7 @@
 		(uuid "312af2e1-49dd-4e9b-ad6d-497a2fa3cdf6")
 	)
 	(label "RUN"
-		(at 52.07 66.04 180)
+		(at 53.34 29.21 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3765,6 +3714,16 @@
 		)
 		(uuid "517a9f20-6ad7-49e9-9862-bab05b4d83cd")
 	)
+	(label "PWM"
+		(at 46.99 87.63 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "55f0c3b9-dce0-4beb-900b-8f13eff1ccf2")
+	)
 	(label "GPIO42"
 		(at 200.66 111.76 0)
 		(effects
@@ -3805,16 +3764,6 @@
 		)
 		(uuid "5d9b7702-fedd-4db8-8939-37effe92eedd")
 	)
-	(label "GPIO7"
-		(at 194.31 68.58 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "5f8c1c4f-0008-4f7e-8754-de9b73a75821")
-	)
 	(label "GPIO32"
 		(at 243.84 147.32 0)
 		(effects
@@ -3824,6 +3773,16 @@
 			(justify left bottom)
 		)
 		(uuid "6088c56f-d87e-4bfe-b3ad-2bd197a0aa39")
+	)
+	(label "TACHO"
+		(at 46.99 90.17 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6115e929-b339-4200-9f30-f079ed5a9b9a")
 	)
 	(label "GPIO33"
 		(at 243.84 149.86 0)
@@ -4015,6 +3974,16 @@
 		)
 		(uuid "8a1968aa-6f82-4366-94ff-c04cd4d85274")
 	)
+	(label "PWM"
+		(at 80.01 87.63 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8be792b1-6b61-4ede-a0ac-5cff5f6ffb88")
+	)
 	(label "GPIO[40..47]"
 		(at 214.63 104.14 0)
 		(effects
@@ -4105,16 +4074,6 @@
 		)
 		(uuid "9c49e354-d175-421d-94f8-b98743beffe2")
 	)
-	(label "GPIO0"
-		(at 194.31 50.8 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "9cd57015-3835-4166-a6fd-b22aa0234660")
-	)
 	(label "GPIO40"
 		(at 82.55 120.65 0)
 		(effects
@@ -4124,6 +4083,16 @@
 			(justify left bottom)
 		)
 		(uuid "9d62416a-a0ab-409e-afd5-d91d65264bae")
+	)
+	(label "TACHO"
+		(at 80.01 90.17 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9f89ef48-a81e-41ec-b63d-c58166b3ccf5")
 	)
 	(label "I2C1_SDA"
 		(at 71.12 135.89 0)
@@ -4146,7 +4115,7 @@
 		(uuid "a391c364-47cb-4fa1-9ff3-f0b6e666dbb8")
 	)
 	(label "D_N"
-		(at 60.96 44.45 180)
+		(at 58.42 54.61 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4325,16 +4294,6 @@
 		)
 		(uuid "bb2f46d7-e579-41ab-b74d-0a61ee41bddb")
 	)
-	(label "GPIO6"
-		(at 194.31 66.04 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "bdf2a6ca-6d1a-4e0c-a506-efced64aa56f")
-	)
 	(label "GPIO28"
 		(at 243.84 137.16 0)
 		(effects
@@ -4394,26 +4353,6 @@
 			(justify right bottom)
 		)
 		(uuid "d07fc8b4-7524-4101-9889-67a05b4d92a2")
-	)
-	(label "GPIO9"
-		(at 194.31 73.66 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d4cd2c4c-d751-4457-aa37-96c198c1f567")
-	)
-	(label "GPIO5"
-		(at 194.31 63.5 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d506bb4b-fee7-49fc-b1f1-5217f9aeff15")
 	)
 	(label "GPIO3"
 		(at 156.21 46.99 180)
@@ -4485,16 +4424,6 @@
 		)
 		(uuid "e347650b-d04b-4d72-9c0b-19f0fb456194")
 	)
-	(label "GPIO4"
-		(at 194.31 60.96 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e7076c45-e232-41a0-a4b4-d4b5262ba89b")
-	)
 	(label "GPIO17"
 		(at 156.21 82.55 180)
 		(effects
@@ -4526,7 +4455,7 @@
 		(uuid "ee0c0c02-3f59-42b3-8c20-44ea431ca775")
 	)
 	(label "HEARTBEAT"
-		(at 52.07 68.58 180)
+		(at 53.34 31.75 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4534,16 +4463,6 @@
 			(justify right bottom)
 		)
 		(uuid "f157455f-81ad-49ce-806b-92eeed2ed636")
-	)
-	(label "GPIO12"
-		(at 194.31 81.28 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f388112f-c86c-4f2a-9751-5ed89cf6c51a")
 	)
 	(label "GPIO43"
 		(at 82.55 128.27 0)
@@ -4617,7 +4536,7 @@
 	)
 	(hierarchical_label "HEARTBEAT"
 		(shape input)
-		(at 29.21 68.58 180)
+		(at 30.48 31.75 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4625,6 +4544,50 @@
 			(justify right)
 		)
 		(uuid "072b7463-9733-4901-b324-a547b3fb461a")
+	)
+	(hierarchical_label "nUSB_J_B_FAULT"
+		(shape input)
+		(at 29.21 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0ba39c68-94e5-4f9b-974d-49b47a06ddb2")
+	)
+	(hierarchical_label "USB_J_B_EN"
+		(shape output)
+		(at 29.21 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0d35ebf2-0c24-4880-b163-93e01dad0e6d")
+	)
+	(hierarchical_label "TACHO"
+		(shape input)
+		(at 29.21 90.17 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1f4a2e35-7e9c-4733-9266-31873c3530cc")
+	)
+	(hierarchical_label "PWM"
+		(shape output)
+		(at 29.21 87.63 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2034076a-90bd-4232-b8c0-c578e2f7df8c")
 	)
 	(hierarchical_label "GPIO[40:47]"
 		(shape bidirectional)
@@ -4639,7 +4602,7 @@
 	)
 	(hierarchical_label "{USB}"
 		(shape bidirectional)
-		(at 33.02 31.75 180)
+		(at 30.48 41.91 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4672,7 +4635,7 @@
 	)
 	(hierarchical_label "RUN"
 		(shape input)
-		(at 29.21 66.04 180)
+		(at 30.48 29.21 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4680,6 +4643,17 @@
 			(justify right)
 		)
 		(uuid "b8305b60-5c24-484c-90e7-1edd2f05dbe0")
+	)
+	(hierarchical_label "3V3"
+		(shape input)
+		(at 29.21 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d4adc9c3-b68c-493d-865a-f7d7346c85c8")
 	)
 	(hierarchical_label "SYS{I2C}"
 		(shape bidirectional)
@@ -5028,6 +5002,156 @@
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/b477999a-1ac1-4740-868f-1185419ebf9f"
 					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "pinbot-cm5:3V3_HUB")
+		(at 43.18 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8c19d554-495c-4811-a3f2-042494961416")
+		(property "Reference" "#PWR04166"
+			(at 43.18 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3V3_MCU"
+			(at 43.18 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 43.18 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Sheet-local power net 3V3_HUB"
+			(at 43.18 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8be1b915-8514-493f-9457-25473b82431a")
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/b477999a-1ac1-4740-868f-1185419ebf9f"
+					(reference "#PWR04166")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "pinbot-cm5:3V3_HUB")
+		(at 111.76 22.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8fce69ff-583f-45b7-9edb-d83ffd9adf6f")
+		(property "Reference" "#PWR04165"
+			(at 111.76 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3V3_MCU"
+			(at 111.76 19.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 111.76 22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Sheet-local power net 3V3_HUB"
+			(at 111.76 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "00a97083-25e7-47ba-a985-00e40c05ed6e")
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/b477999a-1ac1-4740-868f-1185419ebf9f"
+					(reference "#PWR04165")
 					(unit 1)
 				)
 			)

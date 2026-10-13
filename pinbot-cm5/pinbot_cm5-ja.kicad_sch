@@ -2580,7 +2580,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SHDRRA40W64P254_2X20_5830X880X940P"
+		(property "Footprint" "SamacSys_Parts_cm5:SHDRRA40W64P254_2X20_5830X880X940P"
 			(at 151.13 125.4 0)
 			(hide yes)
 			(show_name no)
@@ -2697,6 +2697,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(property "LCSC #" "C2682225"
+			(at 132.08 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "12"

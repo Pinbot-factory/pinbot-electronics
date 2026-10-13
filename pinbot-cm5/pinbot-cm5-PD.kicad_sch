@@ -1135,7 +1135,7 @@
 		)
 		(uuid "caf6c153-5a38-4612-bba6-f1f0bb263026")
 	)
-	(text "nVBUS_EN_SNK:\nLOW = accepted PDO2/PDO3; Hi-Z = disabled.\nInvert on eFuse sheet before EN/UVLO."
+	(text "nVBUS_EN_SNK:\nLOW = accepted PDO2/PDO3; Hi-Z = disabled."
 		(exclude_from_sim no)
 		(at 173.99 91.44 0)
 		(effects
@@ -1288,16 +1288,6 @@
 			(type default)
 		)
 		(uuid "2af3ea60-0505-4b82-93e0-a4a297b5c9a5")
-	)
-	(wire
-		(pts
-			(xy 80.01 114.3) (xy 90.17 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "31641e1c-1670-4af1-8a39-7a47057d6cd9")
 	)
 	(bus
 		(pts
@@ -1741,7 +1731,7 @@
 		)
 		(uuid "27e7aeaa-8363-440d-9597-c8bacb2096c2")
 	)
-	(hierarchical_label "{I2C_SYS}"
+	(hierarchical_label "{I2C}"
 		(shape bidirectional)
 		(at 52.07 91.44 180)
 		(effects
@@ -1751,17 +1741,6 @@
 			(justify right)
 		)
 		(uuid "2bbb41e7-30ac-4437-a1da-3f1e0d67f607")
-	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 80.01 114.3 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "33948240-88d2-4a9a-b750-c2f64f5f7d7a")
 	)
 	(hierarchical_label "CC2"
 		(shape bidirectional)
@@ -1858,80 +1837,6 @@
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2/6194076e-8113-4eb8-a863-6b982311ba14"
 					(reference "TP6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 90.17 114.3 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3426499f-408c-4499-a536-6618a4c2814e")
-		(property "Reference" "#PWR0908"
-			(at 90.17 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 90.17 118.11 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 90.17 114.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 90.17 114.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 90.17 114.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7a76da78-1dd3-421f-b510-32a5fe64587f")
-		)
-		(instances
-			(project "pinbot-cm5"
-				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2/6194076e-8113-4eb8-a863-6b982311ba14"
-					(reference "#PWR0908")
 					(unit 1)
 				)
 			)

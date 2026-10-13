@@ -510,6 +510,16 @@
 	)
 	(wire
 		(pts
+			(xy 142.24 91.44) (xy 154.94 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ee47520-5cc8-4ce7-9ad0-4c45ef5453c3")
+	)
+	(wire
+		(pts
 			(xy 93.98 99.06) (xy 111.76 99.06)
 		)
 		(stroke
@@ -599,12 +609,12 @@
 		(uuid "410d9138-fd8b-444d-a906-e6682d0dc89b")
 	)
 	(label "VBUS"
-		(at 154.94 91.44 180)
+		(at 142.24 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "b8e151b0-6406-47cb-a4be-469379d42c65")
 	)

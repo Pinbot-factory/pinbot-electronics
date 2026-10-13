@@ -50,7 +50,23 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.5
+          "border_display_style": 2,
+          "border_hatch_pitch": 0.5,
+          "corner_radius": 0.0,
+          "corner_smoothing": 0,
+          "fill_mode": 0,
+          "hatch_gap": 1.5,
+          "hatch_orientation": 0.0,
+          "hatch_smoothing_level": 0,
+          "hatch_smoothing_value": 0.1,
+          "hatch_thickness": 1.0,
+          "min_clearance": 0.5,
+          "min_island_area": 10.0,
+          "min_thickness": 0.25,
+          "pad_connection": 1,
+          "remove_islands": 0,
+          "thermal_relief_gap": 0.5,
+          "thermal_relief_spoke_width": 0.5
         }
       },
       "diff_pair_dimensions": [],
@@ -156,6 +172,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -167,6 +184,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -178,6 +196,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -453,6 +472,7 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -500,8 +520,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
-    "netclass_assignments": null,
+    "net_colors": {},
+    "netclass_assignments": {},
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -510,6 +530,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
+      "step": "",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -592,6 +613,32 @@
       "sort_field": "Reference"
     },
     "bus_aliases": {
+      "ETH": [
+        "TRD0_P",
+        "TRD0_N",
+        "ETH_LED_G",
+        "TRD1_P",
+        "TRD1_N",
+        "TRD2_P",
+        "TRD2_N",
+        "TRD3_N",
+        "ETH_LED_Y",
+        "TRD3_P"
+      ],
+      "HDMI": [
+        "HDMI0_D2_N",
+        "HDMI0_D0_P",
+        "HDMI0_CK_N",
+        "HDMI0_SCL",
+        "HDMI0_HOTPLUG",
+        "HDMI0_D2_P",
+        "HDMI0_CEC",
+        "HDMI0_D0_N",
+        "HDMI0_D1_N",
+        "HDMI0_SDA",
+        "HDMI0_CK_P",
+        "HDMI0_D1_P"
+      ],
       "I2C": [
         "SCL",
         "SDA"
@@ -644,7 +691,7 @@
         "uuid": "45057a52-e3ca-4978-b07c-4cc0ba527cf8"
       }
     ],
-    "used_designators": "#PWR4160-4161",
+    "used_designators": "#PWR3-5,#PWR9-10,#PWR13,#PWR27,#PWR30,#PWR47,#PWR181,#PWR246-247,#PWR4131-4135,#PWR4162-4167,BT1,FID1-2,H1-10,J2,J10,J13,J17,J19,R11-12,R24,R164,SW1,TP1,TP8-11,USB1",
     "variants": []
   },
   "sheets": [
@@ -702,7 +749,7 @@
     ],
     [
       "ef56fa50-81c0-4694-9b6a-3176662301a1",
-      "QWIIC"
+      "QWIIC FAN"
     ],
     [
       "9b3d754e-7405-47c3-88c5-a791a426f2e6",
