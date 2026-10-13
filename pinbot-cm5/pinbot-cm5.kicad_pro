@@ -592,6 +592,10 @@
       "sort_field": "Reference"
     },
     "bus_aliases": {
+      "I2C": [
+        "SCL",
+        "SDA"
+      ],
       "USB": [
         "D_P",
         "D_N",
@@ -640,7 +644,7 @@
         "uuid": "45057a52-e3ca-4978-b07c-4cc0ba527cf8"
       }
     ],
-    "used_designators": "#PWR184-185,#PWR209,#PWR4143-4157",
+    "used_designators": "#PWR4160-4161",
     "variants": []
   },
   "sheets": [
@@ -649,12 +653,12 @@
       "Root"
     ],
     [
-      "86e65149-8f3e-43f0-88c5-76b7303b12a2",
-      "pinbot-cm5-power"
-    ],
-    [
       "221f15d0-f971-4383-b08e-d349f5322bda",
       "pinbot-cm5-host"
+    ],
+    [
+      "b477999a-1ac1-4740-868f-1185419ebf9f",
+      "pinbot-cm5-MCU"
     ],
     [
       "f202068e-3cbc-4e11-ac2c-7822312338f3",
@@ -665,8 +669,8 @@
       "pinbot-cm5-HDMI"
     ],
     [
-      "b477999a-1ac1-4740-868f-1185419ebf9f",
-      "pinbot-cm5-MCU"
+      "86e65149-8f3e-43f0-88c5-76b7303b12a2",
+      "pinbot-cm5-power"
     ],
     [
       "3781b040-686b-4d69-8821-8fb30d86cacc",
@@ -674,11 +678,11 @@
     ],
     [
       "494a200d-bd4e-43b6-88a4-8c39f75dc67b",
-      "pinbot-cm5-USB power"
+      "USB-C power"
     ],
     [
       "97830544-5950-423e-b312-8fc5c82e5b23",
-      "USB-C control"
+      "USB-C gadget"
     ],
     [
       "0705b832-e0dd-472b-b1d9-822fdf5b6499",

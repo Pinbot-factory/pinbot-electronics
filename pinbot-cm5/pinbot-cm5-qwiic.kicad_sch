@@ -1098,7 +1098,7 @@
 		)
 		(uuid "eb2c78a2-af3f-4df0-a929-8b40b74714f1")
 	)
-	(hierarchical_label "{I2C_APP}"
+	(hierarchical_label "{I2C}"
 		(shape bidirectional)
 		(at 38.1 80.01 180)
 		(effects

@@ -217,15 +217,6 @@
 		(uuid "af089b28-ee0e-4cf8-a6c7-02e7b2bc21fa")
 	)
 	(bus_entry
-		(at 44.45 105.41)
-		(size -2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ba0fad5f-4955-47d9-b8c0-632d0c812848")
-	)
-	(bus_entry
 		(at 44.45 115.57)
 		(size -2.54 -2.54)
 		(stroke
@@ -270,16 +261,6 @@
 			(type default)
 		)
 		(uuid "0588cf2f-2ba6-4c1f-9f9d-0b04529ae9c7")
-	)
-	(wire
-		(pts
-			(xy 58.42 105.41) (xy 44.45 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "07da5453-439f-4150-8949-189ae998e90f")
 	)
 	(bus
 		(pts
@@ -591,15 +572,15 @@
 		)
 		(uuid "1eb741a8-78dc-4a6f-9759-db9836c11387")
 	)
-	(label "USB2_P"
-		(at 58.42 118.11 180)
+	(label "SYS.SCL"
+		(at 250.19 130.81 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
-		(uuid "2be867b8-0e3f-4ff1-aacb-ab7e4fd28424")
+		(uuid "2543a7bc-37b7-4470-9527-8ff91878657d")
 	)
 	(label "AN4"
 		(at 198.12 128.27 0)
@@ -611,15 +592,15 @@
 		)
 		(uuid "37ad1362-d770-496a-a7d2-3133661746af")
 	)
-	(label "I2C_SYS.SCL"
-		(at 250.19 133.35 0)
+	(label "D_P"
+		(at 58.3526 118.11 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "385ef6ab-a164-4341-8910-891c79d0c079")
+		(uuid "3a98fb42-8bd4-4afe-a990-b67d4204fdc2")
 	)
 	(label "SCL"
 		(at 242.57 130.81 0)
@@ -671,16 +652,6 @@
 		)
 		(uuid "71369d11-1555-466b-9e07-0a3eb9e16116")
 	)
-	(label "I2C_SYS.SDA"
-		(at 250.19 130.81 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "75cd2228-4d80-41e5-975c-eccb0a5b4ffe")
-	)
 	(label "VBUS"
 		(at 58.42 113.03 180)
 		(effects
@@ -690,6 +661,16 @@
 			(justify right bottom)
 		)
 		(uuid "aa98f01a-8b25-4329-8d11-9a01147b61ab")
+	)
+	(label "SYS.SDA"
+		(at 250.19 133.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b21dd522-5bae-42ff-beee-003bbb863f8c")
 	)
 	(label "SDA"
 		(at 242.57 133.35 0)
@@ -701,15 +682,15 @@
 		)
 		(uuid "b3334bb7-a53f-42db-a0f7-51c5f2ecc1a0")
 	)
-	(label "Vin"
-		(at 58.42 105.41 180)
+	(label "D_N"
+		(at 58.3526 115.57 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "c5b71a3d-e1be-42cb-8177-1ee593fc92f9")
+		(uuid "be9a46c9-cebc-41d3-ada6-b491ac29fc57")
 	)
 	(label "AN5"
 		(at 198.12 130.81 0)
@@ -731,7 +712,7 @@
 		)
 		(uuid "d848f4f8-be8d-473a-a7d1-4241ab649eb1")
 	)
-	(label "I2C_SYS.SCL"
+	(label "SYS.SCL"
 		(at 255.27 58.42 0)
 		(effects
 			(font
@@ -741,7 +722,7 @@
 		)
 		(uuid "dfd728ab-ea5d-4595-81cf-12421984d99b")
 	)
-	(label "I2C_SYS.SDA"
+	(label "SYS.SDA"
 		(at 255.27 55.88 0)
 		(effects
 			(font
@@ -761,17 +742,7 @@
 		)
 		(uuid "ec3f8c24-8c44-489c-b77e-663cbae23517")
 	)
-	(label "USB2_N"
-		(at 58.42 115.57 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "fcdc334e-13eb-48d3-b14d-5beccaa42fd9")
-	)
-	(hierarchical_label "{I2C_SYS}"
+	(hierarchical_label "SYS{I2C}"
 		(shape bidirectional)
 		(at 266.7 49.53 0)
 		(effects
@@ -782,7 +753,7 @@
 		)
 		(uuid "979b6791-a953-45af-bdb9-94a37cac2af2")
 	)
-	(hierarchical_label "{USBPWR}"
+	(hierarchical_label "{USB}"
 		(shape bidirectional)
 		(at 34.29 96.52 180)
 		(effects

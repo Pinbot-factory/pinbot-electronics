@@ -30,6 +30,16 @@
 		(color 0 0 0 0)
 		(uuid "65abb3de-6895-4d2a-8813-9a3fc9cdd37a")
 	)
+	(wire
+		(pts
+			(xy 160.02 129.54) (xy 147.32 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05a52223-b4d0-4ad8-8cb9-66c02766550a")
+	)
 	(bus
 		(pts
 			(xy 212.09 229.87) (xy 316.23 229.87)
@@ -50,6 +60,16 @@
 		)
 		(uuid "0b6e5dd1-abe1-4a92-93d8-2820a4344dcd")
 	)
+	(wire
+		(pts
+			(xy 147.32 129.54) (xy 147.32 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1821601d-683d-4838-9154-dcf02b147773")
+	)
 	(bus
 		(pts
 			(xy 275.59 111.76) (xy 346.71 111.76)
@@ -69,16 +89,6 @@
 			(type default)
 		)
 		(uuid "355117e7-25d6-4450-a9fa-604ac66f27e7")
-	)
-	(bus
-		(pts
-			(xy 148.59 166.37) (xy 160.02 166.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3c9e52b9-ea2e-404d-8761-121e2a7bc1f3")
 	)
 	(bus
 		(pts
@@ -120,6 +130,16 @@
 		)
 		(uuid "47108640-2482-4919-9f58-f325b0c9fc92")
 	)
+	(wire
+		(pts
+			(xy 213.36 137.16) (xy 240.03 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a107fed-b638-48eb-bc77-fe4d9808c265")
+	)
 	(bus
 		(pts
 			(xy 275.59 128.27) (xy 314.96 128.27)
@@ -132,6 +152,16 @@
 	)
 	(bus
 		(pts
+			(xy 153.67 163.83) (xy 153.67 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e2ab952-3974-44b2-8e50-0238dfff8ad7")
+	)
+	(bus
+		(pts
 			(xy 316.23 240.03) (xy 294.64 240.03)
 		)
 		(stroke
@@ -139,6 +169,16 @@
 			(type default)
 		)
 		(uuid "54b4ade9-44db-40b4-85c0-f0b29a6aeee5")
+	)
+	(wire
+		(pts
+			(xy 147.32 170.18) (xy 160.02 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59d1c7de-5b0d-489f-a11f-2d57679640d4")
 	)
 	(bus
 		(pts
@@ -149,6 +189,36 @@
 			(type default)
 		)
 		(uuid "5ae1a582-faf8-4cc5-a74e-377d5b4ebedc")
+	)
+	(bus
+		(pts
+			(xy 212.09 234.95) (xy 316.23 234.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60acbfe1-4f2a-412b-8bf3-cf8b4b2c6335")
+	)
+	(bus
+		(pts
+			(xy 160.02 163.83) (xy 153.67 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69215378-05c1-478c-be53-3612c5bc7bd5")
+	)
+	(wire
+		(pts
+			(xy 149.86 167.64) (xy 149.86 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bcad169-a73e-4f7d-9b7b-8691581174f4")
 	)
 	(bus
 		(pts
@@ -182,16 +252,6 @@
 	)
 	(bus
 		(pts
-			(xy 160.02 137.16) (xy 148.59 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "800aaa68-2a21-456d-824a-1c6d17d415f4")
-	)
-	(bus
-		(pts
 			(xy 212.09 193.04) (xy 314.96 193.04)
 		)
 		(stroke
@@ -220,9 +280,19 @@
 		)
 		(uuid "bc8ddfdc-18f0-465f-b548-5d074d63ff0b")
 	)
+	(wire
+		(pts
+			(xy 213.36 134.62) (xy 240.03 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4691597-9362-447b-8698-f7f4b6fac609")
+	)
 	(bus
 		(pts
-			(xy 53.34 80.01) (xy 160.02 80.01)
+			(xy 80.645 81.28) (xy 160.02 81.28)
 		)
 		(stroke
 			(width 0)
@@ -252,16 +322,6 @@
 	)
 	(bus
 		(pts
-			(xy 148.59 137.16) (xy 148.59 166.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d6f2d256-e893-4ecb-9720-10361e4cb177")
-	)
-	(bus
-		(pts
 			(xy 316.23 224.79) (xy 284.48 224.79)
 		)
 		(stroke
@@ -282,6 +342,26 @@
 	)
 	(bus
 		(pts
+			(xy 153.67 139.7) (xy 160.02 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5192c9d-0d50-4fb3-8f15-4ea2de201aa0")
+	)
+	(wire
+		(pts
+			(xy 149.86 133.35) (xy 160.02 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eed3f7ae-3ab5-410f-ad9a-f8ded0996279")
+	)
+	(bus
+		(pts
 			(xy 314.96 196.85) (xy 294.64 196.85)
 		)
 		(stroke
@@ -289,6 +369,16 @@
 			(type default)
 		)
 		(uuid "f23dc593-9448-48bb-8e20-e3cf263c1c8b")
+	)
+	(wire
+		(pts
+			(xy 160.02 167.64) (xy 149.86 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7e55cd9-4b9a-47a6-8eff-e1a8796c66f4")
 	)
 	(bus
 		(pts
@@ -378,7 +468,7 @@
 				(justify right)
 			)
 		)
-		(pin "{USBHUB}" bidirectional
+		(pin "HOST{USB}" bidirectional
 			(at 240.03 130.81 180)
 			(uuid "ba99e25f-6047-4236-a370-5768299777b5")
 			(effects
@@ -386,6 +476,96 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "3V3_HUB" input
+			(at 240.03 134.62 180)
+			(uuid "64e1d913-f94c-4bf0-8f45-046afbbca985")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "5V" input
+			(at 240.03 137.16 180)
+			(uuid "6a6b3459-a202-43a4-946e-cf1a48900050")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "nHUB_RESET" input
+			(at 240.03 146.05 180)
+			(uuid "7b87f691-ba45-416a-a120-3c6e3cb6fd6c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "nUSB_DIRECT_FAULT" output
+			(at 240.03 151.13 180)
+			(uuid "d30874b5-a18d-4bca-a7cc-d9252bf82af4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SMB_SCL" bidirectional
+			(at 240.03 157.48 180)
+			(uuid "bde0821d-9962-4819-a34b-c77a1a1e0324")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SMB_SDA" bidirectional
+			(at 240.03 162.56 180)
+			(uuid "6e350fa0-4d4c-491b-8de2-c03a3285764d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_DIRECT_EN" input
+			(at 240.03 166.37 180)
+			(uuid "423f9d0b-de6d-40c0-848f-1c6dd096c332")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_DIRECT_VBUS" output
+			(at 240.03 154.94 180)
+			(uuid "13783608-c996-4623-9afd-67566f9b1bc9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{USB}" bidirectional
+			(at 275.59 138.43 0)
+			(uuid "db85a647-c8aa-42ae-9e3f-dba5f0d3da36")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -434,8 +614,8 @@
 				(justify left top)
 			)
 		)
-		(pin "{USBCTRL}" bidirectional
-			(at 160.02 80.01 180)
+		(pin "GADGET{USB}" bidirectional
+			(at 160.02 81.28 180)
 			(uuid "945e6768-cce8-400b-af44-872d86ab82f8")
 			(effects
 				(font
@@ -444,7 +624,7 @@
 				(justify left)
 			)
 		)
-		(pin "{USBHUB}" bidirectional
+		(pin "USB3_0{USB}" bidirectional
 			(at 213.36 130.81 0)
 			(uuid "56c18403-6c4f-4409-b549-f92e8f7beafe")
 			(effects
@@ -554,16 +734,6 @@
 				(justify left)
 			)
 		)
-		(pin "MCU{MCU_CTRL}" bidirectional
-			(at 160.02 137.16 180)
-			(uuid "c3703415-2df0-45d6-b795-cc0c70a2590a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "SD_PWR_ON" output
 			(at 160.02 115.57 180)
 			(uuid "e5f15946-99ad-4d2b-9d6f-43591ff66b10")
@@ -594,10 +764,40 @@
 				(justify right)
 			)
 		)
+		(pin "MCU.HEARTBEAT" output
+			(at 160.02 129.54 180)
+			(uuid "9ccd6bd7-2e6e-411f-a4ab-dfe805d0fd38")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MCU.RUN" output
+			(at 160.02 133.35 180)
+			(uuid "bb5614f0-c079-4383-8c17-0ad735230082")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB3_1{USB}" bidirectional
+			(at 160.02 139.7 180)
+			(uuid "d324431a-7acb-4e00-9fd3-717b19519f91")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8"
-					(page "3")
+					(page "2")
 				)
 			)
 		)
@@ -618,7 +818,7 @@
 			(color 100 118 135 0.2)
 		)
 		(uuid "494a200d-bd4e-43b6-88a4-8c39f75dc67b")
-		(property "Sheetname" "pinbot-cm5-USB power"
+		(property "Sheetname" "USB-C power"
 			(at 26.035 106.6034 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -631,6 +831,7 @@
 		)
 		(property "Sheetfile" "pinbot-cm5-USB power.kicad_sch"
 			(at 26.035 116.7896 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -640,7 +841,7 @@
 				(justify left top)
 			)
 		)
-		(pin "{USBPWR}" bidirectional
+		(pin "{USB}" bidirectional
 			(at 53.34 111.76 0)
 			(uuid "6d66c63c-fd13-40ed-bcf9-c3d212c7ae53")
 			(effects
@@ -773,7 +974,7 @@
 				(justify right)
 			)
 		)
-		(pin "{USBPWR}" bidirectional
+		(pin "{USB}" bidirectional
 			(at 88.9 111.76 180)
 			(uuid "5002599b-f57b-4b89-9cbf-8158706a679f")
 			(effects
@@ -783,7 +984,7 @@
 				(justify left)
 			)
 		)
-		(pin "{I2C_SYS}" bidirectional
+		(pin "SYS{I2C}" bidirectional
 			(at 124.46 106.68 0)
 			(uuid "df828805-48e1-468b-8a00-ee5729d762e5")
 			(effects
@@ -796,14 +997,14 @@
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8"
-					(page "2")
+					(page "6")
 				)
 			)
 		)
 	)
 	(sheet
-		(at 26.035 75.565)
-		(size 27.305 8.89)
+		(at 53.34 77.47)
+		(size 27.305 7.62)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -814,11 +1015,11 @@
 			(type solid)
 		)
 		(fill
-			(color 100 118 135 0.2)
+			(color 240 163 10 0.2)
 		)
 		(uuid "97830544-5950-423e-b312-8fc5c82e5b23")
-		(property "Sheetname" "USB-C control"
-			(at 26.035 74.8534 0)
+		(property "Sheetname" "USB-C gadget"
+			(at 53.34 76.7584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -829,7 +1030,8 @@
 			)
 		)
 		(property "Sheetfile" "pinbot-cm5-USB-C ctrl.kicad_sch"
-			(at 26.035 85.0396 0)
+			(at 53.34 85.6746 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -839,8 +1041,8 @@
 				(justify left top)
 			)
 		)
-		(pin "{USBCTRL}" bidirectional
-			(at 53.34 80.01 0)
+		(pin "{USB}" bidirectional
+			(at 80.645 81.28 0)
 			(uuid "4e30c226-f1d0-44ad-a796-10cc10828b40")
 			(effects
 				(font
@@ -906,26 +1108,6 @@
 				)
 			)
 		)
-		(pin "{J_A}" bidirectional
-			(at 316.23 229.87 180)
-			(uuid "95d3419d-7efa-4a89-8524-dcadc8a23d10")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "{J_B}" bidirectional
-			(at 316.23 234.95 180)
-			(uuid "73e31771-24a4-48e7-9e75-99633570d889")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "{USB}" bidirectional
 			(at 316.23 224.79 180)
 			(uuid "d6a5f80e-f0b6-406a-a153-dad05efda3ae")
@@ -939,6 +1121,26 @@
 		(pin "{D_PWR}" bidirectional
 			(at 316.23 240.03 180)
 			(uuid "f3b6a8c5-a8d5-401b-b195-fe462e9995de")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GPIO[16..39]" bidirectional
+			(at 316.23 229.87 180)
+			(uuid "b04a947a-baea-4557-b7bd-74ebbcf6e66a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GPIO[40:47]" bidirectional
+			(at 316.23 234.95 180)
+			(uuid "81cb22c9-e8c5-425a-95ca-d7b4851aa0dd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1049,28 +1251,8 @@
 			)
 		)
 		(pin "{USB}" bidirectional
-			(at 212.09 165.1 0)
+			(at 160.02 163.83 180)
 			(uuid "a2a3efbb-c9e3-45de-9f71-129099668e67")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "{J_A}" bidirectional
-			(at 212.09 229.87 0)
-			(uuid "f127cf70-c9eb-4189-83bf-b31ef22fba28")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "{MCU_CTRL}" bidirectional
-			(at 160.02 166.37 180)
-			(uuid "73d4e3fa-9d8e-4700-bece-187ed71ef9ea")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1078,7 +1260,7 @@
 				(justify left)
 			)
 		)
-		(pin "{I2C_APP}" bidirectional
+		(pin "APP{I2C}" bidirectional
 			(at 212.09 193.04 0)
 			(uuid "bc49c447-1127-4d8e-8073-401da9986b25")
 			(effects
@@ -1088,7 +1270,7 @@
 				(justify right)
 			)
 		)
-		(pin "{I2C_SYS}" bidirectional
+		(pin "SYS{I2C}" bidirectional
 			(at 160.02 173.99 180)
 			(uuid "3f46b6f8-1ac8-4adf-b8d1-c459a47aa7cc")
 			(effects
@@ -1098,9 +1280,39 @@
 				(justify left)
 			)
 		)
-		(pin "{J_B}" bidirectional
-			(at 212.09 236.22 0)
-			(uuid "96a6d5d4-91b1-4db0-9cf3-395169560a08")
+		(pin "HEARTBEAT" input
+			(at 160.02 170.18 180)
+			(uuid "d9e43027-285c-4e1a-8a41-f55d3c5fc7db")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RUN" input
+			(at 160.02 167.64 180)
+			(uuid "19cb03f6-cc36-4aa8-b493-65481de638c3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GPIO[40:47]" bidirectional
+			(at 212.09 234.95 0)
+			(uuid "f1072cea-d984-4ef5-a5f8-a914c402ae25")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GPIO[16..39]" bidirectional
+			(at 212.09 229.87 0)
+			(uuid "e5989534-cf8d-46f4-8e55-83f049f477c7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1111,7 +1323,7 @@
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8"
-					(page "6")
+					(page "3")
 				)
 			)
 		)
@@ -1287,7 +1499,7 @@
 				)
 			)
 		)
-		(pin "{I2C_APP}" bidirectional
+		(pin "{I2C}" bidirectional
 			(at 314.96 193.04 180)
 			(uuid "1a2719c5-1087-446a-8846-411bf78a401c")
 			(effects

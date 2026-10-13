@@ -1140,610 +1140,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "JLCImport:TYPE-C_14P_CC-2_6"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at -0.762 18.796 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TYPE-C_14P_CC-2_6"
-				(at -0.508 -17.018 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "JLCImport:TYPE-C_14P_CC-2_6"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2209291730_SHOU-HAN-TYPE-C-14P-CC-2-6_C5187475.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "-30℃~+85℃ 1 10 thousand cycles 14P 20V 3A Black Female Side insertion Type-C Plugin USB Connectors ROHS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC" "C5187475"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "SHOU HAN"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer Part" "TYPE-C 14P CC-2.6"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "C5187475 SHOU HAN TYPE-C 14P CC-2.6 TYPE-C-TH_TYPE-C-14P-CC-2.6"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TYPE-C_14P_CC-2_6_0_1"
-				(rectangle
-					(start -11.43 17.78)
-					(end 10.16 -15.24)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -8.89 -1.27) (xy -8.89 6.35)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -7.62 -1.27)
-					(end -6.35 6.35)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(arc
-					(start -7.62 6.35)
-					(mid -6.985 6.9823)
-					(end -6.35 6.35)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -7.62 6.35)
-					(mid -6.985 6.9823)
-					(end -6.35 6.35)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(arc
-					(start -8.89 6.35)
-					(mid -6.985 8.2467)
-					(end -5.08 6.35)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -5.08 -1.27)
-					(mid -6.985 -3.1667)
-					(end -8.89 -1.27)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -6.35 -1.27)
-					(mid -6.985 -1.9023)
-					(end -7.62 -1.27)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -6.35 -1.27)
-					(mid -6.985 -1.9023)
-					(end -7.62 -1.27)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 6.35) (xy -5.08 -1.27)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -2.54 3.683)
-					(radius 0.635)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 6.858) (xy 0 9.398) (xy 1.27 6.858) (xy -1.27 6.858)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0.508) (xy 2.54 3.048) (xy 2.54 4.318)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -0.762) (xy -2.54 1.778) (xy -2.54 3.048)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -3.302) (xy 0 6.858)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 -3.302)
-					(radius 1.27)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 1.905 4.318)
-					(end 3.175 5.588)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(pin power_in line
-					(at 12.7 -12.7 180)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 12.7 15.24 180)
-					(length 2.54)
-					(hide yes)
-					(name "VBUS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 12.7 11.43 180)
-					(length 2.54)
-					(name "CC1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 12.7 -2.54 180)
-					(length 2.54)
-					(name "DP1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 12.7 5.08 180)
-					(length 2.54)
-					(name "DN1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 12.7 15.24 180)
-					(length 2.54)
-					(hide yes)
-					(name "VBUS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 12.7 -12.7 180)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 12.7 -12.7 180)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 12.7 15.24 180)
-					(length 2.54)
-					(name "VBUS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 12.7 8.89 180)
-					(length 2.54)
-					(name "CC2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 12.7 -5.08 180)
-					(length 2.54)
-					(name "DP2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 12.7 2.54 180)
-					(length 2.54)
-					(name "DN2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 12.7 15.24 180)
-					(length 2.54)
-					(hide yes)
-					(name "VBUS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 12.7 -12.7 180)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 12.7 -10.16 180)
-					(length 2.54)
-					(name "SH1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "SH1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 12.7 -10.16 180)
-					(length 2.54)
-					(hide yes)
-					(name "SH2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "SH2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "SamacSys_Parts:0685T6000-01"
 			(pin_names
 				(hide yes)
@@ -1957,8 +1353,530 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+3V3"
-			(power global)
+		(symbol "SamacSys_Parts:10168207-00011LF"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 29.21 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "10168207-00011LF"
+				(at 29.21 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "1016820700011LF"
+				(at 29.21 -94.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Datasheet" "https://www.amphenol-cs.com/product/1016820700011lf.html"
+				(at 29.21 -194.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Description" "USB C 2.0 Receptacle Vertical 16P G/F"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Height" "6.6"
+				(at 29.21 -394.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Manufacturer_Name" "Amphenol Communications Solutions"
+				(at 29.21 -494.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Manufacturer_Part_Number" "10168207-00011LF"
+				(at 29.21 -594.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Mouser Part Number" ""
+				(at 29.21 -694.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Mouser Price/Stock" ""
+				(at 29.21 -794.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Arrow Part Number" "10168207-00011LF"
+				(at 29.21 -894.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Arrow Price/Stock" "https://www.arrow.com/en/products/10168207-00011lf/amphenol-fci?utm_currency=USD&region=nac"
+				(at 29.21 -994.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(symbol "10168207-00011LF_1_1"
+				(rectangle
+					(start 5.08 2.54)
+					(end 27.94 -25.4)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "MH1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 0)
+					(length 5.08)
+					(name "MH2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 0)
+					(length 5.08)
+					(name "MH3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 0)
+					(length 5.08)
+					(name "MH4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -10.16 0)
+					(length 5.08)
+					(name "GND_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -12.7 0)
+					(length 5.08)
+					(name "VBUS_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -15.24 0)
+					(length 5.08)
+					(name "CC1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -17.78 0)
+					(length 5.08)
+					(name "DP1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -20.32 0)
+					(length 5.08)
+					(name "DN1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -22.86 0)
+					(length 5.08)
+					(name "SBU1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 33.02 0 180)
+					(length 5.08)
+					(name "VBUS_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 33.02 -2.54 180)
+					(length 5.08)
+					(name "GND_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 33.02 -5.08 180)
+					(length 5.08)
+					(name "GND_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 33.02 -7.62 180)
+					(length 5.08)
+					(name "VBUS_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 33.02 -10.16 180)
+					(length 5.08)
+					(name "CC2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 33.02 -12.7 180)
+					(length 5.08)
+					(name "DP2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 33.02 -15.24 180)
+					(length 5.08)
+					(name "DN2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 33.02 -17.78 180)
+					(length 5.08)
+					(name "SBU2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 33.02 -20.32 180)
+					(length 5.08)
+					(name "VBUS_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 33.02 -22.86 180)
+					(length 5.08)
+					(name "GND_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "pinbot-cm5:3V3_HUB"
+			(power local)
 			(pin_numbers
 				(hide yes)
 			)
@@ -1982,7 +1900,7 @@
 					)
 				)
 			)
-			(property "Value" "+3V3"
+			(property "Value" "3V3_HUB"
 				(at 0 3.556 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2014,7 +1932,7 @@
 					)
 				)
 			)
-			(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(property "Description" "Sheet-local power net 3V3_HUB"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2036,7 +1954,7 @@
 					)
 				)
 			)
-			(symbol "+3V3_0_1"
+			(symbol "3V3_HUB_0_1"
 				(polyline
 					(pts
 						(xy -0.762 1.27) (xy 0 2.54)
@@ -2074,7 +1992,7 @@
 					)
 				)
 			)
-			(symbol "+3V3_1_1"
+			(symbol "3V3_HUB_1_1"
 				(pin power_in line
 					(at 0 0 90)
 					(length 0)
@@ -2240,16 +2158,46 @@
 		(uuid "288b573d-f34b-42c6-910e-ae27345147fc")
 	)
 	(junction
+		(at 171.45 123.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2c762f75-4cdd-438f-a8ac-d783a69697b3")
+	)
+	(junction
+		(at 171.45 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "31e92398-5b26-467e-bf91-e8a70928546c")
+	)
+	(junction
 		(at 83.82 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3b5423a6-5707-4747-b2ac-0aaf25a0cd89")
 	)
 	(junction
-		(at 88.9 99.06)
+		(at 213.36 140.97)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "5c61a78a-a4b7-44bc-9802-f823a6b7795b")
+		(uuid "4f5ec900-c7dc-4cea-91ef-bebd7f3ccf32")
+	)
+	(junction
+		(at 171.45 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5ac3005e-812a-4a7c-b98d-bd77c953f4a4")
+	)
+	(junction
+		(at 213.36 123.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "63f215c6-84d1-4d53-99d3-dc9c723bc175")
+	)
+	(junction
+		(at 171.45 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a44817ef-da17-4853-b81a-eefb6f3ce6f7")
 	)
 	(junction
 		(at 83.82 91.44)
@@ -2264,6 +2212,12 @@
 		(uuid "d31a40ce-b80f-4628-844c-b2ab8142a1bc")
 	)
 	(junction
+		(at 88.9 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "df67724d-ab6a-4599-ab75-bf69557b9f5c")
+	)
+	(junction
 		(at 123.19 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2276,12 +2230,44 @@
 		(uuid "ede42695-87da-4012-8531-fe74a16a5f3e")
 	)
 	(no_connect
+		(at 175.26 130.81)
+		(uuid "5519c2bb-5c61-43c2-9764-2935564c433e")
+	)
+	(no_connect
 		(at 83.82 101.6)
 		(uuid "72ea31b4-db93-4478-b21e-96d05e71e81a")
 	)
 	(no_connect
+		(at 208.28 135.89)
+		(uuid "8b3a5cf4-4c95-46b1-99d9-049d88e69edf")
+	)
+	(no_connect
+		(at 208.28 125.73)
+		(uuid "8d7ace68-2fe2-478b-8a66-b1fe7e269c85")
+	)
+	(no_connect
+		(at 175.26 133.35)
+		(uuid "91a3380f-a012-4a7f-94bc-981c71fdef18")
+	)
+	(no_connect
+		(at 208.28 138.43)
+		(uuid "ad68e6a6-d35a-440c-b4de-7f27e4c8b8e8")
+	)
+	(no_connect
+		(at 208.28 128.27)
+		(uuid "ae72c6cd-30a6-432e-8bb4-1ad1eb4dad8e")
+	)
+	(no_connect
 		(at 83.82 104.14)
 		(uuid "b4798b1b-8fda-41da-ba92-7611bfd7ef3e")
+	)
+	(no_connect
+		(at 208.28 118.11)
+		(uuid "c385180b-7cf9-4d2e-bf78-b92f489db6fd")
+	)
+	(no_connect
+		(at 175.26 140.97)
+		(uuid "fd1fc147-7323-4359-b3d9-b9c1983d3094")
 	)
 	(bus_entry
 		(at 229.87 85.09)
@@ -2291,6 +2277,15 @@
 			(type default)
 		)
 		(uuid "50330de8-618c-4b99-8c12-22844ba8ebac")
+	)
+	(bus_entry
+		(at 229.87 80.01)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "611efbd0-05ca-43d7-8f2b-c45266c296d6")
 	)
 	(bus_entry
 		(at 229.87 82.55)
@@ -2318,6 +2313,16 @@
 			(type default)
 		)
 		(uuid "eeb2f050-3d5c-4bb7-bb8e-5761909cfa37")
+	)
+	(wire
+		(pts
+			(xy 171.45 123.19) (xy 175.26 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00d78436-59e2-4c50-8010-dc08461b4344")
 	)
 	(wire
 		(pts
@@ -2351,6 +2356,26 @@
 	)
 	(wire
 		(pts
+			(xy 171.45 120.65) (xy 171.45 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11a730a2-2a51-454c-baa4-fc2a33c22e05")
+	)
+	(wire
+		(pts
+			(xy 171.45 125.73) (xy 175.26 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a53076b-e0c7-4c77-b786-194f62892589")
+	)
+	(wire
+		(pts
 			(xy 83.82 91.44) (xy 104.14 91.44)
 		)
 		(stroke
@@ -2361,7 +2386,7 @@
 	)
 	(bus
 		(pts
-			(xy 229.87 81.28) (xy 237.49 81.28)
+			(xy 229.87 76.2) (xy 237.49 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2381,13 +2406,23 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 85.09) (xy 227.33 85.09)
+			(xy 171.45 123.19) (xy 171.45 125.73)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3ac9b37f-5a35-4311-96c3-0dbf8a95e809")
+		(uuid "3ee7120c-22be-4648-9321-9c0eb69fa250")
+	)
+	(wire
+		(pts
+			(xy 208.28 120.65) (xy 213.36 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3fe6fd63-baa9-4d3b-a40a-3dc11c904352")
 	)
 	(wire
 		(pts
@@ -2401,7 +2436,17 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 91.44) (xy 134.62 91.44)
+			(xy 201.93 82.55) (xy 227.33 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4337ba5b-f40b-4f14-8185-6de9fa80b101")
+	)
+	(wire
+		(pts
+			(xy 118.11 91.44) (xy 191.77 91.44)
 		)
 		(stroke
 			(width 0)
@@ -2411,7 +2456,27 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 86.36) (xy 118.11 86.36)
+			(xy 171.45 118.11) (xy 171.45 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51264646-f2da-4593-b47c-459e7bfc23d2")
+	)
+	(wire
+		(pts
+			(xy 191.77 86.36) (xy 191.77 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d7ae37f-ba5e-4dec-9501-15512795a768")
+	)
+	(wire
+		(pts
+			(xy 118.11 86.36) (xy 191.77 86.36)
 		)
 		(stroke
 			(width 0)
@@ -2421,13 +2486,23 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 87.63) (xy 227.33 87.63)
+			(xy 208.28 130.81) (xy 227.33 130.81)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "614651a2-db64-41fa-adbe-f25e34d0f201")
+		(uuid "619d904e-b72d-48c1-a692-5eded9fcbc24")
+	)
+	(wire
+		(pts
+			(xy 171.45 128.27) (xy 171.45 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "639da843-6f0f-4b96-bff6-352498b28865")
 	)
 	(wire
 		(pts
@@ -2448,6 +2523,26 @@
 			(type default)
 		)
 		(uuid "86dfecfa-7124-4eaa-a08c-7d4a8ec4e7c2")
+	)
+	(wire
+		(pts
+			(xy 191.77 87.63) (xy 227.33 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e8c1376-207f-44ec-b6bf-eec46100f600")
+	)
+	(wire
+		(pts
+			(xy 102.87 88.9) (xy 104.14 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97269374-b9f5-4f7a-9dd5-fcca5aa744fa")
 	)
 	(wire
 		(pts
@@ -2481,6 +2576,26 @@
 	)
 	(wire
 		(pts
+			(xy 208.28 140.97) (xy 213.36 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab278bd6-df97-47d5-ae9a-e8b678cb9687")
+	)
+	(wire
+		(pts
+			(xy 208.28 133.35) (xy 227.33 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac53e1ff-c3cd-4cad-86f6-e6b2b244131d")
+	)
+	(wire
+		(pts
 			(xy 123.19 68.58) (xy 123.19 73.66)
 		)
 		(stroke
@@ -2488,6 +2603,16 @@
 			(type default)
 		)
 		(uuid "b25f4874-29e5-4cb6-9128-e6d4fcbe1a35")
+	)
+	(wire
+		(pts
+			(xy 175.26 118.11) (xy 171.45 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3ad0207-ddaa-4e1f-a6df-9379602b33d3")
 	)
 	(wire
 		(pts
@@ -2541,6 +2666,96 @@
 	)
 	(wire
 		(pts
+			(xy 213.36 120.65) (xy 213.36 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce97a63a-118e-4c79-8cb9-224e048eacc3")
+	)
+	(wire
+		(pts
+			(xy 171.45 125.73) (xy 171.45 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d125e972-3b72-409f-a470-a9b73da99971")
+	)
+	(wire
+		(pts
+			(xy 208.28 123.19) (xy 213.36 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1e3fe4a-1a39-47d1-a144-246e6f834999")
+	)
+	(wire
+		(pts
+			(xy 153.67 135.89) (xy 175.26 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d528467a-4aef-46f8-b267-f20413fedee3")
+	)
+	(wire
+		(pts
+			(xy 171.45 120.65) (xy 175.26 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5a05ee8-fa6e-464d-b352-66fd998a6cb9")
+	)
+	(wire
+		(pts
+			(xy 153.67 138.43) (xy 175.26 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d73b8f5f-8a64-415b-ad27-2c2aed890ca7")
+	)
+	(wire
+		(pts
+			(xy 213.36 140.97) (xy 213.36 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de97a1cb-10b3-4986-a49c-e6675f031441")
+	)
+	(wire
+		(pts
+			(xy 191.77 85.09) (xy 227.33 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2de9d5f-03fc-40aa-84d7-2f8af8430b01")
+	)
+	(wire
+		(pts
+			(xy 171.45 128.27) (xy 175.26 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7c07b09-b978-41f8-a36e-dfd1b1c9b715")
+	)
+	(wire
+		(pts
 			(xy 88.9 99.06) (xy 101.6 99.06)
 		)
 		(stroke
@@ -2549,9 +2764,19 @@
 		)
 		(uuid "eb70779b-2462-4aa0-91e0-1a73e35554a3")
 	)
+	(wire
+		(pts
+			(xy 213.36 123.19) (xy 213.36 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb9841fe-619d-4704-906c-37346e0f55f6")
+	)
 	(bus
 		(pts
-			(xy 229.87 90.17) (xy 229.87 81.28)
+			(xy 229.87 90.17) (xy 229.87 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2559,7 +2784,17 @@
 		)
 		(uuid "f27bc4eb-6e6e-478e-a45e-3b4c8e8f7edf")
 	)
-	(label "USB2_N"
+	(wire
+		(pts
+			(xy 191.77 87.63) (xy 191.77 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8dd9866-8dd7-4a09-b10a-af7b790e793c")
+	)
+	(label "D_N"
 		(at 209.55 85.09 0)
 		(effects
 			(font
@@ -2619,6 +2854,16 @@
 		)
 		(uuid "50a1df61-3cab-409e-9765-a5473117c2ad")
 	)
+	(label "VBUS"
+		(at 209.55 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6801b404-5c56-4c93-a4f9-5d7404d92073")
+	)
 	(label "USB2_P"
 		(at 134.62 91.44 180)
 		(effects
@@ -2629,15 +2874,25 @@
 		)
 		(uuid "77cb5450-017e-4376-857c-d52dabd5a727")
 	)
-	(label "CM5_CC1"
-		(at 217.17 90.17 0)
+	(label "USB_D_OUT_N"
+		(at 153.67 138.43 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "7d408741-5dbf-458e-af47-00061d6e406c")
+		(uuid "8b38b9f2-4721-4d92-8b24-a734819f8e50")
+	)
+	(label "USB_D_OUT_N"
+		(at 227.33 133.35 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9f539df8-da33-462c-9f07-6e4844cf6722")
 	)
 	(label "USB2_IN_N"
 		(at 97.79 86.36 180)
@@ -2649,7 +2904,7 @@
 		)
 		(uuid "a3ad3d7a-0273-4eff-9125-8afeb8e6c828")
 	)
-	(label "USB2_P"
+	(label "D_P"
 		(at 209.55 87.63 0)
 		(effects
 			(font
@@ -2659,15 +2914,25 @@
 		)
 		(uuid "b0322a79-f07b-4721-a4d7-dde893dae192")
 	)
-	(label "CM5_CC2"
-		(at 217.17 92.71 0)
+	(label "USB_D_OUT_P"
+		(at 227.33 130.81 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c6d36ca3-4897-4482-a2a7-3c8303363134")
+	)
+	(label "USB_D_OUT_P"
+		(at 153.67 135.89 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "deef832c-7199-42f4-b7e5-2d443e852097")
+		(uuid "dd66e225-f42e-49ed-9c09-66dfc74530fa")
 	)
 	(label "USB2_N"
 		(at 134.62 86.36 180)
@@ -2679,9 +2944,9 @@
 		)
 		(uuid "e8c68ef9-e074-4162-8843-60d9a0a52731")
 	)
-	(hierarchical_label "{USBCTRL}"
+	(hierarchical_label "{USB}"
 		(shape bidirectional)
-		(at 237.49 81.28 0)
+		(at 237.49 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2902,6 +3167,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 213.36 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "206d861c-07e6-4335-9032-1109fff8d30f")
+		(property "Reference" "#PWR015"
+			(at 213.36 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 213.36 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 213.36 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 213.36 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 213.36 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "77029d5c-39ca-4cdf-9935-a0cc3eaee88f")
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/97830544-5950-423e-b312-8fc5c82e5b23"
+					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 87.63 73.66 0)
 		(unit 1)
@@ -3068,8 +3411,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 123.19 68.58 0)
+		(lib_id "power:GND")
+		(at 171.45 146.05 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3078,9 +3421,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "5c72f22a-59d8-4e01-9aa0-7a76ef5bb9be")
-		(property "Reference" "#PWR010"
-			(at 123.19 72.39 0)
+		(uuid "522fb5b5-98b0-4076-807f-bb971e8eb9fd")
+		(property "Reference" "#PWR012"
+			(at 171.45 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3090,8 +3433,8 @@
 				)
 			)
 		)
-		(property "Value" "5V"
-			(at 123.19 63.5 0)
+		(property "Value" "GND"
+			(at 171.45 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3101,7 +3444,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 123.19 68.58 0)
+			(at 171.45 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3112,7 +3455,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 123.19 68.58 0)
+			(at 171.45 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3122,8 +3465,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 123.19 68.58 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 171.45 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3134,12 +3477,87 @@
 			)
 		)
 		(pin "1"
-			(uuid "9c0383c8-4fc9-4a7b-9dbe-8873a9cab12d")
+			(uuid "48b4a1cf-e991-43bf-95a2-4b2e579bd879")
 		)
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/97830544-5950-423e-b312-8fc5c82e5b23"
-					(reference "#PWR010")
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "pinbot-cm5:3V3_HUB")
+		(at 201.93 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5bcc8973-f46d-4141-97bd-97350e03a9ba")
+		(property "Reference" "#PWR04157"
+			(at 201.93 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5V_USBC"
+			(at 201.93 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 201.93 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 201.93 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Sheet-local power net 3V3_HUB"
+			(at 201.93 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "caf030d3-5355-4b47-a9ce-3a8ab42e8141")
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/97830544-5950-423e-b312-8fc5c82e5b23"
+					(reference "#PWR04157")
 					(unit 1)
 				)
 			)
@@ -3217,161 +3635,6 @@
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/97830544-5950-423e-b312-8fc5c82e5b23"
 					(reference "#PWR03")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "JLCImport:TYPE-C_14P_CC-2_6")
-		(at 71.12 143.51 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6564ec6f-8e7e-4e22-9136-16d28d17c0bd")
-		(property "Reference" "J5"
-			(at 70.485 120.65 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TYPE-C_14P_CC-2_6"
-			(at 70.485 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "JLCImport:TYPE-C_14P_CC-2_6"
-			(at 71.12 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2209291730_SHOU-HAN-TYPE-C-14P-CC-2-6_C5187475.pdf"
-			(at 71.12 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "-30℃~+85℃ 1 10 thousand cycles 14P 20V 3A Black Female Side insertion Type-C Plugin USB Connectors ROHS"
-			(at 71.12 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C5187475"
-			(at 71.12 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "SHOU HAN"
-			(at 71.12 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part" "TYPE-C 14P CC-2.6"
-			(at 71.12 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "A6"
-			(uuid "4e1cfc66-58c1-40d6-8eaf-9bf576d6b13b")
-		)
-		(pin "B6"
-			(uuid "93f4d89a-3229-443c-8c41-807f4cf54bdc")
-		)
-		(pin "B7"
-			(uuid "9305a05b-05f5-4d99-b550-1e8b6aca629b")
-		)
-		(pin "A5"
-			(uuid "20c7f95b-1ef6-463b-b834-a4345a31c1a9")
-		)
-		(pin "A4"
-			(uuid "266d00fd-81e5-4ef5-9f25-29137b707a5f")
-		)
-		(pin "A1"
-			(uuid "c08274d5-abae-4314-aa02-453e2e87b1d9")
-		)
-		(pin "A12"
-			(uuid "cd2b22e0-4bcd-4cc4-a811-bf31902daa25")
-		)
-		(pin "B9"
-			(uuid "718b2c78-0be7-4448-8407-f9ede892e7e9")
-		)
-		(pin "SH1"
-			(uuid "952ea9c3-c3fb-426d-b7e3-a532c4ed73c1")
-		)
-		(pin "B5"
-			(uuid "f2a2a31e-569d-48f2-b50a-07c6df7caf55")
-		)
-		(pin "A9"
-			(uuid "7224d41a-d97c-4d13-b36f-9bb2bc201ea2")
-		)
-		(pin "A7"
-			(uuid "cc3c0ed8-8e8c-4bce-bb30-5b505a2da13e")
-		)
-		(pin "B1"
-			(uuid "a73c4998-f329-41a5-9897-021dad50ab7f")
-		)
-		(pin "B4"
-			(uuid "7b95a480-81b1-4fc6-a4f5-5d3c0da9d38a")
-		)
-		(pin "B12"
-			(uuid "16960275-36e5-4c61-ad4c-21749b1e2cc8")
-		)
-		(pin "SH2"
-			(uuid "10b4bf15-eb56-4aee-ac33-47ca82802a94")
-		)
-		(instances
-			(project "pinbot-cm5"
-				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/97830544-5950-423e-b312-8fc5c82e5b23"
-					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -3535,7 +3798,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
+		(lib_id "pinbot-cm5:3V3_HUB")
 		(at 88.9 99.06 0)
 		(unit 1)
 		(body_style 1)
@@ -3544,10 +3807,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "68d213a9-23f7-47e2-9555-9088fa2182e2")
-		(property "Reference" "#PWR05"
-			(at 88.9 102.87 0)
+		(uuid "7d66c656-7399-448a-a702-dbe0bf74e901")
+		(property "Reference" "#PWR04158"
+			(at 88.9 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3557,19 +3819,18 @@
 				)
 			)
 		)
-		(property "Value" "5V"
-			(at 88.9 93.98 0)
+		(property "Value" "5V_USBC"
+			(at 88.9 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 			)
 		)
 		(property "Footprint" ""
 			(at 88.9 99.06 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3580,7 +3841,6 @@
 		)
 		(property "Datasheet" ""
 			(at 88.9 99.06 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3589,7 +3849,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+		(property "Description" "Sheet-local power net 3V3_HUB"
 			(at 88.9 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -3601,12 +3861,318 @@
 			)
 		)
 		(pin "1"
-			(uuid "ec95b2ac-1bbb-4c3f-905f-3a7c7e1a3c68")
+			(uuid "17f88d3f-6964-475f-9e78-97f0060ea7a0")
 		)
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/97830544-5950-423e-b312-8fc5c82e5b23"
-					(reference "#PWR05")
+					(reference "#PWR04158")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SamacSys_Parts:10168207-00011LF")
+		(at 175.26 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8bd91b25-c2e6-4fbb-b55c-4211e9436d77")
+		(property "Reference" "J6"
+			(at 191.77 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10168207-00011LF"
+			(at 191.77 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "1016820700011LF"
+			(at 204.47 213.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://www.amphenol-cs.com/product/1016820700011lf.html"
+			(at 204.47 313.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "USB C 2.0 Receptacle Vertical 16P G/F"
+			(at 175.26 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "6.6"
+			(at 204.47 513.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "Amphenol Communications Solutions"
+			(at 204.47 613.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "10168207-00011LF"
+			(at 204.47 713.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 204.47 813.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 204.47 913.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Part Number" "10168207-00011LF"
+			(at 204.47 1013.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/10168207-00011lf/amphenol-fci?utm_currency=USD&region=nac"
+			(at 204.47 1113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "LCSC Part #" "C22466648"
+			(at 175.26 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A1"
+			(uuid "8c5a3684-1efb-4bf8-b738-fca784412d42")
+		)
+		(pin "A9"
+			(uuid "75b50adc-1deb-4fa2-9288-b79ac11083fb")
+		)
+		(pin "B1"
+			(uuid "b72e34ef-1c27-457d-857a-d088453957b8")
+		)
+		(pin "2"
+			(uuid "53000ecd-7048-4318-a7df-16b6a12b9c8b")
+		)
+		(pin "A6"
+			(uuid "975d9d6d-0ef4-4042-9a6d-312ed8607960")
+		)
+		(pin "1"
+			(uuid "29e98a20-0962-4e69-bbb2-3ca2ef2f57f0")
+		)
+		(pin "3"
+			(uuid "2328f70f-e043-4275-9c19-113b8f9f74c6")
+		)
+		(pin "4"
+			(uuid "70a5ee09-3fed-48c7-b663-edd4126ded8f")
+		)
+		(pin "A4"
+			(uuid "b04aeb50-ce82-4d66-985c-546f4790be77")
+		)
+		(pin "A5"
+			(uuid "724533a4-b79c-4fdd-88da-800193d4f50f")
+		)
+		(pin "A7"
+			(uuid "550b7d97-5758-4c6f-8b98-6e2c3389038a")
+		)
+		(pin "A8"
+			(uuid "ec8e6920-2819-4415-8afb-da313e3b17e0")
+		)
+		(pin "A12"
+			(uuid "c22b5529-01e8-488b-a1f9-cdb1b155f340")
+		)
+		(pin "B5"
+			(uuid "1fc6405b-b369-4e4e-87d5-f9c6d125173f")
+		)
+		(pin "B8"
+			(uuid "66cdeb72-a2e4-4c26-ae57-5179440c7962")
+		)
+		(pin "B7"
+			(uuid "b283c3a3-6d87-49c2-97f0-87de21ad32e2")
+		)
+		(pin "B12"
+			(uuid "62f83eb6-95f8-4219-8267-8f2ffde22d2b")
+		)
+		(pin "B6"
+			(uuid "f602e1e9-1a20-4637-9c0f-f79e08fa7b47")
+		)
+		(pin "B9"
+			(uuid "3758754b-9f87-446e-adb2-35e67f63b9a8")
+		)
+		(pin "B4"
+			(uuid "9745f884-23e6-4905-8766-b410dc1f3446")
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/97830544-5950-423e-b312-8fc5c82e5b23"
+					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "pinbot-cm5:3V3_HUB")
+		(at 123.19 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "afd77841-474a-434c-8b5c-043179b7693d")
+		(property "Reference" "#PWR04156"
+			(at 123.19 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5V_USBC"
+			(at 123.19 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 123.19 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 123.19 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Sheet-local power net 3V3_HUB"
+			(at 123.19 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "539d0bcd-02c1-47f8-b0ce-998019c44df5")
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/97830544-5950-423e-b312-8fc5c82e5b23"
+					(reference "#PWR04156")
 					(unit 1)
 				)
 			)
@@ -4069,8 +4635,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 104.14 88.9 90)
+		(lib_id "pinbot-cm5:3V3_HUB")
+		(at 102.87 88.9 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4078,10 +4644,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "efa46b8b-a52c-42b1-9502-57d3308f0d4c")
-		(property "Reference" "#PWR09"
-			(at 107.95 88.9 0)
+		(uuid "ed8a1211-c60d-4417-8e74-15230782c4fa")
+		(property "Reference" "#PWR04159"
+			(at 102.87 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4091,20 +4656,18 @@
 				)
 			)
 		)
-		(property "Value" "5V"
-			(at 100.33 88.8999 90)
+		(property "Value" "5V_USBC"
+			(at 96.266 87.884 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 104.14 88.9 0)
-			(hide yes)
+			(at 102.87 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4114,8 +4677,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 104.14 88.9 0)
-			(hide yes)
+			(at 102.87 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4124,8 +4686,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 104.14 88.9 0)
+		(property "Description" "Sheet-local power net 3V3_HUB"
+			(at 102.87 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4136,12 +4698,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "c7aef6b0-67d3-485f-9586-bf8388329fae")
+			(uuid "0a32e286-5ef1-41e7-8eba-30e716acb3d1")
 		)
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/97830544-5950-423e-b312-8fc5c82e5b23"
-					(reference "#PWR09")
+					(reference "#PWR04159")
 					(unit 1)
 				)
 			)

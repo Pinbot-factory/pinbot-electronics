@@ -1073,10 +1073,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "fa2f4e4b-7098-4e0c-8295-9374fad94e54")
+			(uuid "88374ddf-50b5-4f75-9cc1-1c246ed43ba1")
 		)
 		(pin "2"
-			(uuid "83ba127f-a0cf-4f77-9cb1-7289c0641fff")
+			(uuid "c67afe0d-6da7-4f76-beac-d223ed49e332")
 		)
 		(instances
 			(project "pinbot-cm5"
@@ -1228,22 +1228,22 @@
 			)
 		)
 		(pin "3"
-			(uuid "589163e4-b472-4bad-9090-e794d5635221")
+			(uuid "204f9492-789d-4e87-b689-057076e80dcf")
 		)
 		(pin "1"
-			(uuid "8b7f7d35-41b1-407d-bb68-0daae30ebc3b")
+			(uuid "73517f2b-3bb5-4a05-9ae1-be58a56c830a")
 		)
 		(pin "2"
-			(uuid "3bb1159a-f2c6-498c-9c70-ae2dc48dfb83")
+			(uuid "e62892d1-4d1d-4241-9ced-82b6bc057afc")
 		)
 		(pin "4"
-			(uuid "45de44da-ea58-47ba-8f66-bad1f4c4542f")
+			(uuid "24ebf855-010a-447f-9b82-283d94b712d7")
 		)
 		(pin "5"
-			(uuid "e2acf094-00d9-47bd-9a14-12bf51bac44d")
+			(uuid "e641bd72-451c-440a-ace8-38d8fb08900e")
 		)
 		(pin "6"
-			(uuid "958532de-ae0e-4d14-be52-de5c103a1a85")
+			(uuid "c33cd5db-50ba-4bdb-b0fa-bc66e36a6014")
 		)
 		(instances
 			(project "pinbot-cm5"
@@ -1336,7 +1336,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "b71a1344-fa87-4a0d-8268-f59f12278c96")
+			(uuid "1ed5d438-733a-4014-920a-45da160450f7")
 		)
 		(instances
 			(project "pinbot-cm5"
