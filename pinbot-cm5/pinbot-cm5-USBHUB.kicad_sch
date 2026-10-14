@@ -4372,7 +4372,7 @@
 		)
 		(uuid "75ad6300-95d1-412e-8e67-3f59c23a4540")
 	)
-	(label "PRTPWR2"
+	(label "PRTPWR1"
 		(at 271.78 119.38 0)
 		(effects
 			(font

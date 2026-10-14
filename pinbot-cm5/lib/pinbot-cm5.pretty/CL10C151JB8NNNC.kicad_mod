@@ -1,0 +1,195 @@
+(footprint "CL10C151JB8NNNC"
+	(version 20241229)
+	(generator "JLCImport")
+	(generator_version "1.0")
+	(layer "F.Cu")
+	(descr "150pF (151) ±5% 50V")
+	(tags "C0603 C37298 CL10C151JB8NNNC SAMSUNG")
+	(property "Reference" "REF**"
+		(at 0 -1.710109 0)
+		(layer "F.SilkS")
+		(uuid "95e7771d-81d8-4096-96a2-537b758729aa")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "~"
+		(at 0 1.710033 0)
+		(layer "F.Fab")
+		(uuid "816080f6-947d-45cc-a74d-ccc54df6a84a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://item.szlcsc.com/362304.html"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7d0638aa-b7b8-46a4-aa0d-721ce02231b8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "150pF (151) ±5% 50V"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1f8b3228-a591-42f0-b981-aa3c0731c560")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC" "C37298"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "340263a0-da22-4718-b7f5-770f5d09efcf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -0.280188 0.709576)
+		(end -1.080163 0.709576)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "97e649d7-706b-4303-9ff3-15cfaed47eb5")
+	)
+	(fp_line
+		(start 0.280264 0.710033)
+		(end 1.080239 0.710033)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "52da87bc-ca0c-4263-974c-95f267528a2e")
+	)
+	(fp_line
+		(start -0.280188 -0.710109)
+		(end -1.080163 -0.710109)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a853c999-cf3b-4e1a-8580-8c938d98abcf")
+	)
+	(fp_line
+		(start 0.280264 -0.709627)
+		(end 1.080239 -0.709627)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1c444311-54e1-487e-95ba-fde8091836a7")
+	)
+	(fp_line
+		(start -1.389916 0.399746)
+		(end -1.389916 -0.400305)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d0e1684f-419f-40e6-b2da-6a3dc4ae9cc2")
+	)
+	(fp_line
+		(start 1.390018 -0.399771)
+		(end 1.390018 0.400254)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "dfc15c24-7228-42fc-8c73-af0d0954577d")
+	)
+	(fp_arc
+		(start 1.080188 -0.709627)
+		(mid 1.29928 -0.618871)
+		(end 1.390018 -0.399771)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bfdb9a44-3949-4bf9-898a-1e993496939f")
+	)
+	(fp_arc
+		(start 1.390018 0.400203)
+		(mid 1.299271 0.619286)
+		(end 1.080188 0.710033)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a056f075-73cf-4faa-b7a2-2f1c6f16e125")
+	)
+	(fp_arc
+		(start -1.080112 0.709576)
+		(mid -1.299178 0.61882)
+		(end -1.389916 0.399746)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "dce9f02d-bd3c-4225-a5a2-f48b751257df")
+	)
+	(fp_arc
+		(start -1.389916 -0.400229)
+		(mid -1.299196 -0.619335)
+		(end -1.080112 -0.710109)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "03526cf5-392d-4a0d-982c-dca1655e661f")
+	)
+	(pad "2" smd rect
+		(at 0.700025 0)
+		(size 0.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1c6c30ee-68e9-4f30-9af4-5e88ccdb3dd9")
+	)
+	(pad "1" smd rect
+		(at -0.700025 0)
+		(size 0.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0c88de1b-0ae7-4959-920e-7f6df2b68233")
+	)
+	(model "${KIPRJMOD}/lib/3dmodels/CL10C151JB8NNNC.wrl"
+		(offset
+			(xyz 0 0 0.4)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(embedded_fonts no)
+)

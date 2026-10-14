@@ -691,7 +691,7 @@
         "uuid": "45057a52-e3ca-4978-b07c-4cc0ba527cf8"
       }
     ],
-    "used_designators": "#PWR3-5,#PWR9-10,#PWR13,#PWR27,#PWR30,#PWR47,#PWR181,#PWR246-247,#PWR4131-4135,#PWR4162-4167,BT1,FID1-2,H1-10,J2,J10,J13,J17,J19,R11-12,R24,R164,SW1,TP1,TP8-11,USB1",
+    "used_designators": "#PWR3-5,#PWR9-10,#PWR12-13,#PWR15-17,#PWR27,#PWR30,#PWR47,#PWR181,#PWR246-247,#PWR4131-4135,#PWR4162-4167,BT1,C6,C8,C15-19,FID1-2,H1-10,J2,J10,J13,J17,J19,L1-2,R11-12,R24,R29,R68,R73-75,R164-166,SW1,TP1,TP8-11,U7,USB1",
     "variants": []
   },
   "sheets": [
@@ -794,6 +794,14 @@
     [
       "ec62b496-4013-4daf-a608-d8845e26f118",
       "USB power 2"
+    ],
+    [
+      "2c8c5969-1142-489d-9514-46358cebf3fe",
+      "BUCK 5V"
+    ],
+    [
+      "3dddd5f2-d80e-4572-bc27-72f5bff75f39",
+      "BUCK 3V3"
     ]
   ],
   "text_variables": {},

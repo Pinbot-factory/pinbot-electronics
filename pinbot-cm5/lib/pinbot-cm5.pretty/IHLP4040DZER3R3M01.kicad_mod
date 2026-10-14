@@ -1,0 +1,151 @@
+(footprint "IHLP4040DZER3R3M01"
+	(version 20241229)
+	(generator "JLCImport")
+	(generator_version "1.0")
+	(layer "F.Cu")
+	(descr "10A 14.4mО© 18.6A 3.3uH В±20% SMD,10.8x10.2mm Inductors (SMD) ROHS")
+	(tags "C845075 IHLP4040DZER3R3M01 IND-SMD_L10.2-W10.2-LS10.8 Vishay Intertech")
+	(property "Reference" "REF**"
+		(at 0 -6.1 0)
+		(layer "F.SilkS")
+		(uuid "528b0289-d15d-4cc5-8ed1-fce104c50b04")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "~"
+		(at 0 6.1 0)
+		(layer "F.Fab")
+		(uuid "235b8cbb-b169-40ea-8d69-2a5e58ca832e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121819_Vishay-Intertech-IHLP4040DZER3R3M01_C845075.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c0753abc-b826-4f42-9da8-05100cb8d03c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "10A 14.4mО© 18.6A 3.3uH В±20% SMD,10.8x10.2mm Inductors (SMD) ROHS"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "faae90d2-7a8e-4464-968e-39a49b9342ec")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC" "C845075"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "54b38d66-17b4-48ed-8074-2233ecfaba04")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -5.1 -5.1)
+		(end 5.1 -5.1)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "956aa9f8-0c0c-4c84-ae6a-e0c6b66f3f51")
+	)
+	(fp_line
+		(start -5.1 5.1)
+		(end 5.1 5.1)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3d709503-1317-4326-9883-3f6681a45159")
+	)
+	(fp_line
+		(start -5.1 5.1)
+		(end -5.1 2.431)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cef8ca74-cb6c-4982-9829-2f1377461a02")
+	)
+	(fp_line
+		(start -5.1 -2.431161)
+		(end -5.1 -5.1)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "936ebd11-2492-48d7-b94d-9d64745f114c")
+	)
+	(fp_line
+		(start 5.1 5.1)
+		(end 5.1 2.431)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "aad333f8-1606-4806-8e5a-dd4036c80965")
+	)
+	(fp_line
+		(start 5.1 -2.431161)
+		(end 5.1 -5.1)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ed596d6d-94d3-4481-b2cc-3862953471a6")
+	)
+	(pad "2" smd rect
+		(at 4.35 0)
+		(size 2.4 4.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "397781b9-3118-4cb7-9ae3-44fa0965834a")
+	)
+	(pad "1" smd rect
+		(at -4.35 0)
+		(size 2.4 4.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "96f7b17d-af23-46cc-ad21-e758169829cb")
+	)
+	(model "${KIPRJMOD}/lib/3dmodels/IHLP4040DZER3R3M01.wrl"
+		(offset
+			(xyz 0 0 0.025)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(embedded_fonts no)
+)

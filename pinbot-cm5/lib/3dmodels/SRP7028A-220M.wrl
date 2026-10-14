@@ -1,0 +1,8 @@
+#VRML V2.0 utf8
+# Simplified dimensional model; Bourns SRP7028A datasheet.
+# Nominal body and lead envelope, not manufacturer CAD. Units: 0.1 inch.
+Transform { translation 0 0 0.590551 children [ Shape { appearance Appearance { material Material { diffuseColor 0.16 0.16 0.18 } } geometry Box { size 2.6378 2.59843 1.02362 } } ] }
+Transform { translation -1.08268 0 0.0393701 children [ Shape { appearance Appearance { material Material { diffuseColor 0.75 0.76 0.78 } } geometry Box { size 0.708661 1.1811 0.0787402 } } ] }
+Transform { translation 1.08268 0 0.0393701 children [ Shape { appearance Appearance { material Material { diffuseColor 0.75 0.76 0.78 } } geometry Box { size 0.708661 1.1811 0.0787402 } } ] }
+Transform { translation -1.37795 0 0.19685 children [ Shape { appearance Appearance { material Material { diffuseColor 0.75 0.76 0.78 } } geometry Box { size 0.11811 1.1811 0.393701 } } ] }
+Transform { translation 1.37795 0 0.19685 children [ Shape { appearance Appearance { material Material { diffuseColor 0.75 0.76 0.78 } } geometry Box { size 0.11811 1.1811 0.393701 } } ] }
