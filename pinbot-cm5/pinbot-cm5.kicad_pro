@@ -613,6 +613,11 @@
       "sort_field": "Reference"
     },
     "bus_aliases": {
+      "D_PWR": [
+        "VIN_SW",
+        "+5V_SW",
+        "3V3_SW"
+      ],
       "ETH": [
         "TRD0_P",
         "TRD0_N",
@@ -788,8 +793,8 @@
       "PD sink"
     ],
     [
-      "60034a38-aeb1-474d-9060-ba244aab9eff",
-      "USB power 1"
+      "141881df-481e-4bf4-9d63-bae9f4c995b1",
+      "External power"
     ],
     [
       "ec62b496-4013-4daf-a608-d8845e26f118",
@@ -802,6 +807,10 @@
     [
       "3dddd5f2-d80e-4572-bc27-72f5bff75f39",
       "BUCK 3V3"
+    ],
+    [
+      "60034a38-aeb1-474d-9060-ba244aab9eff",
+      "USB power 1"
     ]
   ],
   "text_variables": {},

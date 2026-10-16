@@ -3744,16 +3744,6 @@
 		)
 		(uuid "5a1f4157-64fd-4e40-8dd5-de511ad4f615")
 	)
-	(label "GPIO13"
-		(at 156.21 72.39 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "5c7c8747-8bbf-484d-809c-17f21d8677bd")
-	)
 	(label "GPIO39"
 		(at 243.84 165.1 0)
 		(effects
@@ -4384,16 +4374,6 @@
 		)
 		(uuid "d867f45c-9f10-4b44-84d2-dfef45b668b3")
 	)
-	(label "GPIO12"
-		(at 156.21 69.85 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d8e40294-e0cf-4a7b-acf0-a5cff31fd950")
-	)
 	(label "BOOTSEL"
 		(at 85.09 72.39 180)
 		(effects
@@ -4533,6 +4513,50 @@
 			(justify left bottom)
 		)
 		(uuid "ff98b9a5-4a9a-46ab-93ba-af8ae726e394")
+	)
+	(global_label "PG_TPS"
+		(shape input)
+		(at 156.21 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1aaf3e28-f572-4436-b981-ff0d56609c28")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 156.21 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PWR_KILL"
+		(shape output)
+		(at 156.21 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d353d5d9-39e0-4cce-a6f2-aa1c03f0da87")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 156.21 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(hierarchical_label "HEARTBEAT"
 		(shape input)

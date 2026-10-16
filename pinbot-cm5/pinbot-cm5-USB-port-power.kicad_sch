@@ -1274,7 +1274,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00109bef-4934-4bbe-87e4-a1a93736a748")
-		(property "Reference" "R147"
+		(property "Reference" "R148"
 			(at 77.47 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1425,7 +1425,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "29f7e7e6-f671-4f92-b1e5-4a0947d42d60")
-		(property "Reference" "#PWR3005"
+		(property "Reference" "#PWR3006"
 			(at 133.35 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -1503,7 +1503,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "33880172-7e46-40d6-a3a3-13b679ae9dd7")
-		(property "Reference" "R149"
+		(property "Reference" "R150"
 			(at 101.6 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1654,7 +1654,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4caddf50-134e-4581-a176-a8a43d756be3")
-		(property "Reference" "C147"
+		(property "Reference" "C148"
 			(at 146.05 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1805,7 +1805,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4e6ffb98-1640-4926-a026-4181d3188d09")
-		(property "Reference" "#PWR3007"
+		(property "Reference" "#PWR3008"
 			(at 143.51 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -1883,7 +1883,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "60298bbd-2370-40e7-b088-764bad080a68")
-		(property "Reference" "#PWR3013"
+		(property "Reference" "#PWR3014"
 			(at 74.93 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -1961,7 +1961,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6588498a-a7dd-4ea7-b5a4-c354ed9c53b1")
-		(property "Reference" "C149"
+		(property "Reference" "C150"
 			(at 189.23 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2112,7 +2112,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7ecd7e77-a84f-4cac-b2a1-18a8e772c0af")
-		(property "Reference" "#PWR3001"
+		(property "Reference" "#PWR3002"
 			(at 139.7 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -2190,7 +2190,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "809ba275-6e8b-4785-b0e0-24685c2f77c7")
-		(property "Reference" "C145"
+		(property "Reference" "C146"
 			(at 135.89 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2341,7 +2341,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8a3cdae2-7a43-457a-9d08-fd6920d000f0")
-		(property "Reference" "#PWR3009"
+		(property "Reference" "#PWR3010"
 			(at 186.69 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -2419,7 +2419,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "907340a6-93d6-4326-8e50-f5a569b4332d")
-		(property "Reference" "U22"
+		(property "Reference" "U23"
 			(at 131.826 77.216 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2577,7 +2577,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9b4b8d16-7833-46f4-be8c-25c95dcc9048")
-		(property "Reference" "#PWR3011"
+		(property "Reference" "#PWR3012"
 			(at 205.74 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -2655,7 +2655,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9c0f0588-14dc-475a-94a6-d650a6dee01e")
-		(property "Reference" "#PWR3015"
+		(property "Reference" "#PWR3016"
 			(at 99.06 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -2733,7 +2733,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9fdec7fd-09cd-4b91-8acd-73d3a9c00355")
-		(property "Reference" "C151"
+		(property "Reference" "C152"
 			(at 208.28 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)

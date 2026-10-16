@@ -125,5 +125,69 @@
     "footprint": "USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.kicad_mod",
     "source": "C:\\Program Files\\KiCad\\10.0\\share\\kicad\\footprints\\Connector_USB.pretty\\USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.kicad_mod",
     "changes": "Shield pad number SH renamed to S1 to match existing symbols J1/J2; pad geometry and standard 3D model transform unchanged."
+  },
+  {
+    "symbol": "IHLP4040DZER3R3M01",
+    "source": "Installed JLCImport 1.6.7 / EasyEDA API",
+    "url": "https://easyeda.com/",
+    "import_plugin": "https://github.com/jvanderberg/kicad_jlcimport",
+    "footprint": "pinbot-cm5:IHLP4040DZER3R3M01",
+    "note": "Buck component staging only. Imported model transforms preserved; symbol/pad numbers checked. Inductor land pattern differs from Vishay recommendation and remains subject to review."
+  },
+  {
+    "symbol": "GRM32ER71E226KE15L",
+    "source": "Installed JLCImport 1.6.7 / EasyEDA API",
+    "url": "https://easyeda.com/",
+    "import_plugin": "https://github.com/jvanderberg/kicad_jlcimport",
+    "footprint": "Capacitor_SMD:C_1210_3225Metric",
+    "note": "Buck component staging only; passive symbol graphics normalized to project R_Small/C_Small conventions."
+  },
+  {
+    "symbol": "TPS56A37RPAR",
+    "source": "Installed JLCImport 1.6.7 / EasyEDA API",
+    "url": "https://easyeda.com/",
+    "import_plugin": "https://github.com/jvanderberg/kicad_jlcimport",
+    "footprint": "pinbot-cm5:TPS56A37RPAR",
+    "note": "Buck component staging only; passive symbol graphics normalized to project R_Small/C_Small conventions."
+  },
+  {
+    "symbol": "RC0603FR-0710KL",
+    "source": "Installed JLCImport 1.6.7 / EasyEDA API",
+    "url": "https://easyeda.com/",
+    "import_plugin": "https://github.com/jvanderberg/kicad_jlcimport",
+    "footprint": "pinbot-cm5:RC0603FR-0710KL",
+    "note": "Buck component staging only; passive symbol graphics normalized to project R_Small/C_Small conventions."
+  },
+  {
+    "symbol": "TCC0603X7R104K500CT",
+    "source": "Installed JLCImport 1.6.7 / EasyEDA API",
+    "url": "https://easyeda.com/",
+    "import_plugin": "https://github.com/jvanderberg/kicad_jlcimport",
+    "footprint": "pinbot-cm5:TCC0603X7R104K500CT",
+    "note": "Buck component staging only; passive symbol graphics normalized to project R_Small/C_Small conventions."
+  },
+  {
+    "symbol": "CL10C151JB8NNNC",
+    "source": "Installed JLCImport 1.6.7 / EasyEDA API",
+    "url": "https://easyeda.com/",
+    "import_plugin": "https://github.com/jvanderberg/kicad_jlcimport",
+    "footprint": "pinbot-cm5:CL10C151JB8NNNC",
+    "note": "Buck component staging only; passive symbol graphics normalized to project R_Small/C_Small conventions."
+  },
+  {
+    "symbol": "RC0603FR-0773K2L",
+    "source": "Installed JLCImport 1.6.7 / EasyEDA API",
+    "url": "https://easyeda.com/",
+    "import_plugin": "https://github.com/jvanderberg/kicad_jlcimport",
+    "footprint": "pinbot-cm5:RC0603FR-0773K2L",
+    "note": "Buck component staging only; passive symbol graphics normalized to project R_Small/C_Small conventions."
+  },
+  {
+    "symbol": "RC0603FR-0752K3L",
+    "source": "Installed JLCImport 1.6.7 / EasyEDA API",
+    "url": "https://easyeda.com/",
+    "import_plugin": "https://github.com/jvanderberg/kicad_jlcimport",
+    "footprint": "pinbot-cm5:RC0603FR-0752K3L",
+    "note": "Buck component staging only; passive symbol graphics normalized to project R_Small/C_Small conventions."
   }
 ]

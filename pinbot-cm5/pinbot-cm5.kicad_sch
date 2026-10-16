@@ -1714,7 +1714,7 @@
 				(justify left top)
 			)
 		)
-		(pin "DTR{D_PWR}" bidirectional
+		(pin "{D_PWR}" bidirectional
 			(at 124.46 111.76 0)
 			(uuid "5dcf0a99-040c-4c57-a1b5-f1ed93c746e7")
 			(effects
