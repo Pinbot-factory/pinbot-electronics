@@ -6,7 +6,9 @@
 	(paper "A3")
 	(title_block
 		(title "Pinbot carrier CM5")
+		(date "2026-10-16")
 		(rev "0.1")
+		(company "Pinbot")
 	)
 	(lib_symbols
 		(symbol "Power_Protection:TPD4E05U06DQA"
@@ -6483,7 +6485,7 @@
 		)
 		(uuid "fe5144b5-411d-41dd-a5ed-afb3e7635f3c")
 	)
-	(hierarchical_label "GPIO[40:47]"
+	(hierarchical_label "GPIO[40..47]"
 		(shape bidirectional)
 		(at 53.34 119.38 0)
 		(effects

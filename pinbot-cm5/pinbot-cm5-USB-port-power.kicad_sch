@@ -4,6 +4,12 @@
 	(generator_version "10.0")
 	(uuid "02f71ea4-fe53-47b4-b06f-7aa12f45156f")
 	(paper "A4")
+	(title_block
+		(title "Pinbot carrier CM5")
+		(date "2026-10-16")
+		(rev "0.1")
+		(company "Pinbot")
+	)
 	(lib_symbols
 		(symbol "Device:C_Polarized_Small"
 			(pin_numbers
@@ -1983,7 +1989,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D"
 			(at 186.69 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -1994,7 +2000,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C249876.pdf"
+		(property "Datasheet" "https://yageogroup.com/download/specsheet/T520D227M010ATE018"
 			(at 186.69 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -2005,7 +2011,7 @@
 				)
 			)
 		)
-		(property "Description" "220uF +/-20%, low impedance, USB port bulk"
+		(property "Description" "220uF +/-20%, 10V polymer tantalum, ESR 18mOhm, USB port bulk"
 			(at 186.69 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -2016,7 +2022,7 @@
 				)
 			)
 		)
-		(property "MP" "VZH221M1ATR-0607"
+		(property "MP" "T520D227M010ATE018"
 			(at 186.69 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -2027,7 +2033,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Lelon"
+		(property "Manufacturer" "KEMET"
 			(at 186.69 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -2038,7 +2044,7 @@
 				)
 			)
 		)
-		(property "MF" "Lelon"
+		(property "MF" "KEMET"
 			(at 186.69 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -2049,7 +2055,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C249876"
+		(property "LCSC Part #" "C116742"
 			(at 186.69 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -2071,8 +2077,19 @@
 				)
 			)
 		)
-		(property "Package" "D6.3x7.7mm"
+		(property "Package" "7343-31 (KEMET D)"
 			(at 186.69 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DigiKey" "399-4045-1-ND"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2755,7 +2772,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D"
 			(at 205.74 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -2766,7 +2783,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C249876.pdf"
+		(property "Datasheet" "https://yageogroup.com/download/specsheet/T520D227M010ATE018"
 			(at 205.74 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -2777,7 +2794,7 @@
 				)
 			)
 		)
-		(property "Description" "220uF +/-20%, low impedance, USB port bulk"
+		(property "Description" "220uF +/-20%, 10V polymer tantalum, ESR 18mOhm, USB port bulk"
 			(at 205.74 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -2788,7 +2805,7 @@
 				)
 			)
 		)
-		(property "MP" "VZH221M1ATR-0607"
+		(property "MP" "T520D227M010ATE018"
 			(at 205.74 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -2799,7 +2816,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Lelon"
+		(property "Manufacturer" "KEMET"
 			(at 205.74 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -2810,7 +2827,7 @@
 				)
 			)
 		)
-		(property "MF" "Lelon"
+		(property "MF" "KEMET"
 			(at 205.74 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -2821,7 +2838,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C249876"
+		(property "LCSC Part #" "C116742"
 			(at 205.74 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -2843,8 +2860,19 @@
 				)
 			)
 		)
-		(property "Package" "D6.3x7.7mm"
+		(property "Package" "7343-31 (KEMET D)"
 			(at 205.74 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DigiKey" "399-4045-1-ND"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

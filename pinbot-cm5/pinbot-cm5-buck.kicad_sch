@@ -6,7 +6,9 @@
 	(paper "A4")
 	(title_block
 		(title "Pinbot carrier CM5")
+		(date "2026-10-16")
 		(rev "0.1")
+		(company "Pinbot")
 	)
 	(lib_symbols
 		(symbol "pinbot-cm5:CL10C151JB8NNNC"

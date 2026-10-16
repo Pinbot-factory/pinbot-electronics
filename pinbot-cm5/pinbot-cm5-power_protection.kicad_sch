@@ -6,7 +6,9 @@
 	(paper "A4")
 	(title_block
 		(title "Pinbot carrier CM5")
+		(date "2026-10-16")
 		(rev "0.1")
+		(company "Pinbot")
 	)
 	(lib_symbols
 		(symbol "Connector:TestPoint"
@@ -4029,6 +4031,16 @@
 		)
 		(uuid "fe5b4c36-7eda-4ecb-8724-3ff5f4e0b306")
 	)
+	(label "PG_TPS"
+		(at 133.35 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "220173c8-784b-466a-a1a7-961fbf93475e")
+	)
 	(label "EFUSE_EN"
 		(at 160.02 114.3 0)
 		(effects
@@ -4058,6 +4070,16 @@
 			(justify left bottom)
 		)
 		(uuid "8d3bffe5-4911-4bec-bf33-6e89ddc405dc")
+	)
+	(label "PG_TPS"
+		(at 49.53 123.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "96ebe0f8-ab3d-40df-bd3c-cec746bd9aa0")
 	)
 	(label "EFUSE_EN"
 		(at 91.44 66.04 0)
@@ -4098,72 +4120,6 @@
 			(justify left bottom)
 		)
 		(uuid "d0b1198e-ce58-4297-b386-3718bc1bb01b")
-	)
-	(global_label "PG_TPS"
-		(shape output)
-		(at 133.35 78.74 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "220173c8-784b-466a-a1a7-961fbf93475e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 133.35 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PG_TPS"
-		(shape output)
-		(at 49.53 123.19 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "96ebe0f8-ab3d-40df-bd3c-cec746bd9aa0")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 49.53 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PWR_KILL"
-		(shape input)
-		(at 160.02 139.7 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d1624897-61ef-49c2-8296-665913c6b6fa")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 160.02 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 	)
 	(hierarchical_label "IMON"
 		(shape output)
@@ -4208,6 +4164,17 @@
 			(justify right)
 		)
 		(uuid "ba583660-69e7-4215-957e-8fb773e43737")
+	)
+	(hierarchical_label "PWR_KILL"
+		(shape input)
+		(at 160.02 139.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d1624897-61ef-49c2-8296-665913c6b6fa")
 	)
 	(hierarchical_label "VUSB_PWR"
 		(shape input)

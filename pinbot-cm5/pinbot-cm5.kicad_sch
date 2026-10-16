@@ -6,6 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "Pinbot carrier CM5")
+		(date "2026-10-16")
 		(rev "0.1")
 		(company "Pinbot")
 	)
@@ -170,6 +171,28 @@
 		(color 0 0 0 0)
 		(uuid "65abb3de-6895-4d2a-8813-9a3fc9cdd37a")
 	)
+	(junction
+		(at 220.98 134.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "68941bb3-9300-4fdd-b668-d84285b40724")
+	)
+	(junction
+		(at 151.13 220.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "afe7ce86-a42b-4cb6-b317-2675e72db93b")
+	)
+	(wire
+		(pts
+			(xy 124.46 220.98) (xy 151.13 220.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "056b3c0f-a919-4dbd-a08d-789e2b8a5f96")
+	)
 	(wire
 		(pts
 			(xy 160.02 129.54) (xy 147.32 129.54)
@@ -179,6 +202,26 @@
 			(type default)
 		)
 		(uuid "05a52223-b4d0-4ad8-8cb9-66c02766550a")
+	)
+	(wire
+		(pts
+			(xy 124.46 205.74) (xy 160.02 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0679a642-de3f-4506-9540-4300938e8ab5")
+	)
+	(wire
+		(pts
+			(xy 124.46 195.58) (xy 160.02 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "076f08b6-c6bb-4811-bcd9-8642fdb78baa")
 	)
 	(bus
 		(pts
@@ -212,6 +255,16 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 224.79) (xy 151.13 224.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2153d01a-9956-4258-8aec-3a7cc5f5d423")
+	)
+	(wire
+		(pts
 			(xy 307.34 181.61) (xy 314.96 181.61)
 		)
 		(stroke
@@ -229,6 +282,16 @@
 			(type default)
 		)
 		(uuid "25eaaf6a-f887-430c-a7be-ba39666debd9")
+	)
+	(wire
+		(pts
+			(xy 124.46 210.82) (xy 160.02 210.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31c0b0f2-aa50-4038-b15f-76c7b41a63f1")
 	)
 	(bus
 		(pts
@@ -250,35 +313,15 @@
 		)
 		(uuid "3d3d3a79-4417-4d74-a203-db30c4156398")
 	)
-	(bus
-		(pts
-			(xy 294.64 252.73) (xy 137.16 252.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "40afb244-96ff-4270-a5f6-f24115d733e7")
-	)
-	(bus
-		(pts
-			(xy 137.16 111.76) (xy 124.46 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "430e1831-8fdf-4aa8-9bd9-f1065d49c479")
-	)
 	(wire
 		(pts
-			(xy 160.02 186.69) (xy 144.78 186.69)
+			(xy 220.98 134.62) (xy 220.98 148.59)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "45f64efd-9fd3-469d-b29c-906ff987cbc3")
+		(uuid "449f53bd-b195-4b7d-a415-b1fc5ac56e63")
 	)
 	(bus
 		(pts
@@ -319,6 +362,16 @@
 			(type default)
 		)
 		(uuid "54b4ade9-44db-40b4-85c0-f0b29a6aeee5")
+	)
+	(wire
+		(pts
+			(xy 187.96 148.59) (xy 187.96 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "580bd959-4f99-4812-91a2-8dd3418a0c56")
 	)
 	(wire
 		(pts
@@ -420,6 +473,16 @@
 		)
 		(uuid "7e7ef9bf-5569-461c-a753-f3d1697a2300")
 	)
+	(wire
+		(pts
+			(xy 124.46 215.9) (xy 160.02 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87f89469-53e6-40db-a419-987f14ccccff")
+	)
 	(bus
 		(pts
 			(xy 212.09 193.04) (xy 314.96 193.04)
@@ -429,6 +492,26 @@
 			(type default)
 		)
 		(uuid "8ad0205c-dd8b-4d85-8680-27abbe451dc2")
+	)
+	(wire
+		(pts
+			(xy 130.81 123.19) (xy 130.81 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "910ad4cb-d964-4d83-b0ef-7d106492f278")
+	)
+	(wire
+		(pts
+			(xy 212.09 161.29) (xy 240.03 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92f3ff66-c343-4c85-8eb7-40d7dfaab138")
 	)
 	(wire
 		(pts
@@ -452,6 +535,16 @@
 	)
 	(wire
 		(pts
+			(xy 220.98 148.59) (xy 187.96 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a80f227b-2524-48c3-b322-3c2b1ae07db7")
+	)
+	(wire
+		(pts
 			(xy 314.96 184.15) (xy 299.72 184.15)
 		)
 		(stroke
@@ -462,7 +555,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 123.19) (xy 125.73 123.19)
+			(xy 124.46 123.19) (xy 130.81 123.19)
 		)
 		(stroke
 			(width 0)
@@ -522,6 +615,16 @@
 	)
 	(bus
 		(pts
+			(xy 106.68 252.73) (xy 294.64 252.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d17aaf46-f00a-4791-b932-e4bbd896560e")
+	)
+	(bus
+		(pts
 			(xy 275.59 115.57) (xy 346.71 115.57)
 		)
 		(stroke
@@ -529,6 +632,16 @@
 			(type default)
 		)
 		(uuid "d2ab254f-723f-4293-824a-ce5f132602c0")
+	)
+	(wire
+		(pts
+			(xy 151.13 224.79) (xy 151.13 220.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d68b758d-b682-420e-95be-074f67d31372")
 	)
 	(bus
 		(pts
@@ -540,15 +653,25 @@
 		)
 		(uuid "d7e7476c-4dd0-44d2-9100-064c0d5e888b")
 	)
-	(bus
+	(wire
 		(pts
-			(xy 137.16 252.73) (xy 137.16 111.76)
+			(xy 124.46 200.66) (xy 160.02 200.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e459ccfe-6843-4d38-b1e1-b8f4ae0c1d81")
+		(uuid "d8873716-e154-4506-a047-ef50ed002f7f")
+	)
+	(wire
+		(pts
+			(xy 151.13 220.98) (xy 160.02 220.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dcc283f6-77ef-446a-b15c-349b32269032")
 	)
 	(bus
 		(pts
@@ -560,6 +683,16 @@
 		)
 		(uuid "e5192c9d-0d50-4fb3-8f15-4ea2de201aa0")
 	)
+	(bus
+		(pts
+			(xy 106.68 228.6) (xy 106.68 252.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb42aa16-7ddb-4b96-8a8a-b09634680397")
+	)
 	(wire
 		(pts
 			(xy 149.86 133.35) (xy 160.02 133.35)
@@ -569,6 +702,16 @@
 			(type default)
 		)
 		(uuid "eed3f7ae-3ab5-410f-ad9a-f8ded0996279")
+	)
+	(wire
+		(pts
+			(xy 130.81 186.69) (xy 160.02 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efb8b007-3fb3-4f9c-a028-2820ae4d1db5")
 	)
 	(bus
 		(pts
@@ -609,16 +752,6 @@
 			(type default)
 		)
 		(uuid "f8d29ba5-1833-4b9f-a62b-f01871aaf0f0")
-	)
-	(wire
-		(pts
-			(xy 144.78 186.69) (xy 144.78 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f9b6b5b8-65a7-4bb4-a443-07b907b3d936")
 	)
 	(symbol
 		(lib_id "power:+3V3")
@@ -857,85 +990,6 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 125.73 123.19 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b2bfc718-569f-46c7-8c95-cf82033218fb")
-		(property "Reference" "#PWR012"
-			(at 121.92 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "3V3AO"
-			(at 129.54 123.1899 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 125.73 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 125.73 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 125.73 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6bca06ea-5a27-482f-ac39-7c22b6b08e7d")
-		)
-		(instances
-			(project "pinbot-cm5"
-				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8"
-					(reference "#PWR012")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
 		(at 124.46 104.14 270)
 		(unit 1)
 		(body_style 1)
@@ -1087,84 +1141,6 @@
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8"
 					(reference "#PWR016")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 144.78 184.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f977906d-c528-4d2e-a368-f96081564d22")
-		(property "Reference" "#PWR05"
-			(at 144.78 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "3V3AO"
-			(at 144.78 179.07 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 144.78 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 144.78 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 144.78 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "28705b3b-e4ea-4965-a81a-09034532abd8")
-		)
-		(instances
-			(project "pinbot-cm5"
-				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8"
-					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -1678,7 +1654,7 @@
 	)
 	(sheet
 		(at 88.9 101.6)
-		(size 35.56 24.765)
+		(size 35.56 127)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1704,7 +1680,7 @@
 			)
 		)
 		(property "Sheetfile" "pinbot-cm5-power.kicad_sch"
-			(at 88.9 126.9496 0)
+			(at 88.9 229.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1714,8 +1690,8 @@
 				(justify left top)
 			)
 		)
-		(pin "{D_PWR}" bidirectional
-			(at 124.46 111.76 0)
+		(pin "{D_PWR}" output
+			(at 106.68 228.6 270)
 			(uuid "5dcf0a99-040c-4c57-a1b5-f1ed93c746e7")
 			(effects
 				(font
@@ -1765,8 +1741,68 @@
 			)
 		)
 		(pin "PG_TPS" output
-			(at 124.46 116.84 0)
+			(at 124.46 200.66 0)
 			(uuid "44f98f99-9627-49c8-afb3-9e3bdc5e7abd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWR_KILL" input
+			(at 124.46 195.58 0)
+			(uuid "87373608-e81c-4b14-82c5-63a73204a326")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VIN_EN" input
+			(at 124.46 205.74 0)
+			(uuid "70b78372-0388-442c-9edf-9cec58abac2e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V_EN" input
+			(at 124.46 210.82 0)
+			(uuid "95aba489-9e15-46b4-a7a3-577cb8c03d5d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "3V3_EN" input
+			(at 124.46 215.9 0)
+			(uuid "7a1dd60a-2c74-45b9-96f9-ed552776368a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "nVIN_FAULT" output
+			(at 124.46 220.98 0)
+			(uuid "0e2f5b7b-e7b9-40df-9b26-2b438f9a8296")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "n5V_FAULT" output
+			(at 124.46 224.79 0)
+			(uuid "ce425f8a-61f7-48aa-9dc2-3e3b17df546e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1918,7 +1954,7 @@
 				(justify left)
 			)
 		)
-		(pin "GPIO[40:47]" bidirectional
+		(pin "GPIO[40..47]" bidirectional
 			(at 314.96 234.95 180)
 			(uuid "81cb22c9-e8c5-425a-95ca-d7b4851aa0dd")
 			(effects
@@ -2110,7 +2146,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO[40:47]" bidirectional
+		(pin "GPIO[40..47]" bidirectional
 			(at 212.09 234.95 0)
 			(uuid "ef0bcf47-c475-4960-8a4a-3d23f6833cfc")
 			(effects
@@ -2140,9 +2176,89 @@
 				(justify right)
 			)
 		)
-		(pin "3V3" input
+		(pin "3V3_MCU" input
 			(at 160.02 186.69 180)
 			(uuid "34252df9-da86-4d67-b1a4-9610a4769a88")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "nHUB_RESET" output
+			(at 212.09 161.29 0)
+			(uuid "2b0bd836-a40d-4a41-ac3d-378998d5261a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CM5_3V3" input
+			(at 187.96 153.67 90)
+			(uuid "de1c7d58-b40c-4a54-8308-3b37b9c83970")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWR_KILL" output
+			(at 160.02 195.58 180)
+			(uuid "7641ce8b-8f9a-46d1-9910-6dc706cbf412")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PG_TPS" input
+			(at 160.02 200.66 180)
+			(uuid "3bab027b-a50c-4bc2-a4db-66cab3bc2919")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VIN_EN" output
+			(at 160.02 205.74 180)
+			(uuid "a79a12b7-9c95-4dba-899d-107f5061aec3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "5V_EN" output
+			(at 160.02 210.82 180)
+			(uuid "acfa900f-dc5a-4575-8e0d-d3d457e05800")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "3V3_EN" output
+			(at 160.02 215.9 180)
+			(uuid "e6eadcc8-b85c-4042-b61e-ea64ad6f1f5d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "nDUT_FAULT" input
+			(at 160.02 220.98 180)
+			(uuid "17288859-870b-45af-81eb-48ba8393574d")
 			(effects
 				(font
 					(size 1.27 1.27)

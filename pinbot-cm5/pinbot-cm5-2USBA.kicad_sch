@@ -6,10 +6,12 @@
 	(paper "A4")
 	(title_block
 		(title "Pinbot carrier CM5")
+		(date "2026-10-16")
 		(rev "0.1")
+		(company "Pinbot")
 	)
 	(lib_symbols
-		(symbol "JLCImport:UB1112C-8FDH-4F"
+		(symbol "JLCImport:USB-226-BRW"
 			(pin_names
 				(offset 1.016)
 			)
@@ -18,8 +20,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 14.7 0)
+			(property "Reference" "USB"
+				(at 0 8.35 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -28,8 +30,8 @@
 					)
 				)
 			)
-			(property "Value" "UB1112C-8FDH-4F"
-				(at 0 -14.224 0)
+			(property "Value" "USB-226-BRW"
+				(at 0 -8.35 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -38,7 +40,7 @@
 					)
 				)
 			)
-			(property "Footprint" "JLCImport:UB1112C-8FDH-4F"
+			(property "Footprint" "JLCImport:USB-226-BRW"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -49,7 +51,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2106062106_FOXCONN-UB1112C-8FDH-4F_C2761461.pdf"
+			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2310231710_XUNPU-USB-226-BRW_C720524.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -60,7 +62,7 @@
 					)
 				)
 			)
-			(property "Description" "-55℃~+85℃ 1.5A 1500 Cycles 17mm 2 4Px2 Female Right Angle Type-A USB 2.0 弯插 USB Connectors ROHS"
+			(property "Description" "-20℃~+70℃ 1 1.5A 19.4mm 30V 4P Female Type-A USB 2.0 Vertical, Flag White 插件 USB Connectors ROHS"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -71,7 +73,7 @@
 					)
 				)
 			)
-			(property "LCSC" "C2761461"
+			(property "LCSC" "C720524"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -82,7 +84,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "FOXCONN"
+			(property "Manufacturer" "XUNPU"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -93,7 +95,7 @@
 					)
 				)
 			)
-			(property "Manufacturer Part" "UB1112C-8FDH-4F"
+			(property "Manufacturer Part" "USB-226-BRW"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -104,7 +106,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "C2761461 FOXCONN UB1112C-8FDH-4F USB-A-TH_UB1112C-8FDE-4F"
+			(property "ki_keywords" "C720524 USB-226-BRW USB-A-TH_USB-226-BRW XUNPU"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -115,22 +117,40 @@
 					)
 				)
 			)
-			(symbol "UB1112C-8FDH-4F_0_1"
-				(rectangle
-					(start -10.16 12.7)
-					(end 10.16 -12.7)
+			(symbol "USB-226-BRW_0_1"
+				(circle
+					(center -6.35 5.08)
+					(radius 0.381)
 					(stroke
-						(width 0)
-						(type default)
+						(width 0.254)
+						(type solid)
 					)
 					(fill
-						(type none)
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.112 -6.35) (xy 7.2111 -6.3402) (xy 7.3064 -6.3113) (xy 7.3942 -6.2644) (xy 7.4712 -6.2012)
+						(xy 7.5344 -6.1242) (xy 7.5813 -6.0364) (xy 7.6102 -5.9411) (xy 7.62 -5.842) (xy 7.6102 5.9411)
+						(xy 7.5813 6.0364) (xy 7.5344 6.1242) (xy 7.4712 6.2012) (xy 7.3942 6.2644) (xy 7.3064 6.3113)
+						(xy 7.2111 6.3402) (xy 7.112 6.35) (xy -7.2111 6.3402) (xy -7.3064 6.3113) (xy -7.3942 6.2644)
+						(xy -7.4712 6.2012) (xy -7.5344 6.1242) (xy -7.5813 6.0364) (xy -7.6102 5.9411) (xy -7.62 5.842)
+						(xy -7.6102 -5.9411) (xy -7.5813 -6.0364) (xy -7.5344 -6.1242) (xy -7.4712 -6.2012) (xy -7.3942 -6.2644)
+						(xy -7.3064 -6.3113) (xy -7.2111 -6.3402) (xy -7.112 -6.35) (xy 7.112 -6.35)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type background)
 					)
 				)
 				(pin unspecified line
-					(at -12.7 10.16 0)
+					(at -10.16 3.81 0)
 					(length 2.54)
-					(name "U-VCC"
+					(name "VBUS"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -146,9 +166,9 @@
 					)
 				)
 				(pin unspecified line
-					(at -12.7 7.62 0)
+					(at -10.16 1.27 0)
 					(length 2.54)
-					(name "U-D-"
+					(name "D-"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -164,9 +184,9 @@
 					)
 				)
 				(pin unspecified line
-					(at -12.7 5.08 0)
+					(at -10.16 -1.27 0)
 					(length 2.54)
-					(name "U-D+"
+					(name "D+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -182,9 +202,9 @@
 					)
 				)
 				(pin unspecified line
-					(at -12.7 2.54 0)
+					(at -10.16 -3.81 0)
 					(length 2.54)
-					(name "U-GND"
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -200,9 +220,9 @@
 					)
 				)
 				(pin unspecified line
-					(at -12.7 0 0)
+					(at 10.16 -3.81 180)
 					(length 2.54)
-					(name "D-VCC"
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -218,9 +238,9 @@
 					)
 				)
 				(pin unspecified line
-					(at -12.7 -2.54 0)
+					(at 10.16 -1.27 180)
 					(length 2.54)
-					(name "D-D-"
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -236,9 +256,9 @@
 					)
 				)
 				(pin unspecified line
-					(at -12.7 -5.08 0)
+					(at 10.16 1.27 180)
 					(length 2.54)
-					(name "D-D+"
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -254,9 +274,9 @@
 					)
 				)
 				(pin unspecified line
-					(at -12.7 -7.62 0)
+					(at 10.16 3.81 180)
 					(length 2.54)
-					(name "D-GND"
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -264,81 +284,6 @@
 						)
 					)
 					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at -12.7 -10.16 0)
-					(length 2.54)
-					(name "SHELL"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at -12.7 -10.16 0)
-					(length 2.54)
-					(hide yes)
-					(name "SHELL"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at -12.7 -10.16 0)
-					(length 2.54)
-					(hide yes)
-					(name "SHELL"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at -12.7 -10.16 0)
-					(length 2.54)
-					(hide yes)
-					(name "SHELL"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -466,16 +411,40 @@
 		)
 	)
 	(junction
-		(at 128.27 95.25)
+		(at 153.67 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "0ac6555d-15a1-4345-b1bc-6c7efb7fa0a5")
+		(uuid "774cf0a7-f094-4e81-a994-d9a02a798f15")
 	)
 	(junction
-		(at 128.27 92.71)
+		(at 153.67 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "0fcd8a83-d064-4718-8cf8-84e2ce8e439f")
+		(uuid "780db50e-58ec-4313-a793-7cc62770701a")
+	)
+	(junction
+		(at 153.67 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8762693b-e1f9-4f2e-8116-ee89ac5d09db")
+	)
+	(junction
+		(at 153.67 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "950340da-1e12-4fe8-888d-52d9f8ea939b")
+	)
+	(junction
+		(at 153.67 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "df8b86c8-51fc-418a-803e-49020c68c835")
+	)
+	(junction
+		(at 153.67 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e3ecd763-5731-4d1c-9f84-9d26689de679")
 	)
 	(bus_entry
 		(at 45.72 99.06)
@@ -533,17 +502,37 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 96.52) (xy 115.57 96.52)
+			(xy 153.67 99.06) (xy 153.67 101.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "14e7591b-a459-47c4-be58-be0b822e84d7")
+		(uuid "10ba955a-08ff-4fd5-bfe7-dc906f1b0778")
 	)
 	(wire
 		(pts
-			(xy 120.65 85.09) (xy 130.81 85.09)
+			(xy 83.82 99.06) (xy 130.81 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "118462d6-5c7f-4a47-901c-d7a2a5621f46")
+	)
+	(wire
+		(pts
+			(xy 153.67 93.98) (xy 151.13 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "171ff018-6f9b-4d86-9f4d-2cf0788c8117")
+	)
+	(wire
+		(pts
+			(xy 120.65 93.98) (xy 130.81 93.98)
 		)
 		(stroke
 			(width 0)
@@ -553,43 +542,13 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 71.12) (xy 118.11 77.47)
+			(xy 153.67 96.52) (xy 153.67 99.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1b0f36a5-6b46-4a0b-b65e-8bc88cc04ced")
-	)
-	(wire
-		(pts
-			(xy 118.11 77.47) (xy 130.81 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1b79dfe0-7c1c-4d75-8afe-831bdd928ebd")
-	)
-	(wire
-		(pts
-			(xy 130.81 92.71) (xy 128.27 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1d98cab3-aa1a-4afd-9450-253aa1562451")
-	)
-	(wire
-		(pts
-			(xy 115.57 96.52) (xy 115.57 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "292341ed-c728-489c-88cd-7df137f2d40c")
+		(uuid "2e6faef9-66c2-447f-9b2d-a637e4bd344c")
 	)
 	(wire
 		(pts
@@ -603,17 +562,27 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 73.66) (xy 115.57 80.01)
+			(xy 153.67 71.12) (xy 151.13 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3f708641-64bd-447e-876f-756abfe709d5")
+		(uuid "3a767a35-80d2-4a5d-bae5-ea316515ccf1")
 	)
 	(wire
 		(pts
-			(xy 83.82 73.66) (xy 115.57 73.66)
+			(xy 130.81 101.6) (xy 128.27 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43cb49d7-7a23-4fc1-bffb-396fa0df0c7a")
+	)
+	(wire
+		(pts
+			(xy 83.82 73.66) (xy 130.81 73.66)
 		)
 		(stroke
 			(width 0)
@@ -633,7 +602,17 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 74.93) (xy 130.81 74.93)
+			(xy 153.67 93.98) (xy 153.67 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57b92cf7-3546-4646-935c-9c7e924b96aa")
+	)
+	(wire
+		(pts
+			(xy 120.65 68.58) (xy 130.81 68.58)
 		)
 		(stroke
 			(width 0)
@@ -643,13 +622,13 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 90.17) (xy 118.11 90.17)
+			(xy 153.67 71.12) (xy 153.67 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "733f2a5d-0d82-401f-9910-ab11200fee76")
+		(uuid "70625a31-0a75-4d91-9ca2-38b7ab454eed")
 	)
 	(wire
 		(pts
@@ -683,37 +662,37 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 87.63) (xy 130.81 87.63)
+			(xy 153.67 96.52) (xy 151.13 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "86d6c644-7ac2-4d40-86ef-034585a9d330")
+		(uuid "8a5f4e0f-c0e9-488c-8ea1-1f81fbf2b7a2")
 	)
 	(wire
 		(pts
-			(xy 118.11 90.17) (xy 118.11 99.06)
+			(xy 153.67 76.2) (xy 151.13 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "894cc87f-adc2-4adc-a80c-1e6244be1e32")
+		(uuid "9212ede2-21a9-496d-9c6b-b141b33d9546")
 	)
 	(wire
 		(pts
-			(xy 128.27 82.55) (xy 128.27 92.71)
+			(xy 83.82 96.52) (xy 130.81 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8a8e3239-6b57-426c-8512-63f2c5da2f26")
+		(uuid "96042282-cadd-418a-a67b-705e9aac16ad")
 	)
 	(wire
 		(pts
-			(xy 83.82 71.12) (xy 118.11 71.12)
+			(xy 83.82 71.12) (xy 130.81 71.12)
 		)
 		(stroke
 			(width 0)
@@ -753,23 +732,33 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 95.25) (xy 130.81 95.25)
+			(xy 153.67 101.6) (xy 151.13 101.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "bc06c864-3e0f-4c0b-af13-9e7655dd5935")
+		(uuid "ab59f023-2534-44ca-b949-1e0ea26f2c24")
 	)
 	(wire
 		(pts
-			(xy 128.27 92.71) (xy 128.27 95.25)
+			(xy 153.67 68.58) (xy 153.67 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c2fde90f-3d4c-4635-ac49-fd01559588f7")
+		(uuid "ad094a8e-b1ab-412f-8abe-5e6948ad8e01")
+	)
+	(wire
+		(pts
+			(xy 153.67 99.06) (xy 151.13 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "baa2f86b-4867-4b71-a6fd-74007396e7c0")
 	)
 	(wire
 		(pts
@@ -783,7 +772,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 82.55) (xy 128.27 82.55)
+			(xy 130.81 76.2) (xy 128.27 76.2)
 		)
 		(stroke
 			(width 0)
@@ -793,33 +782,33 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 99.06) (xy 118.11 99.06)
+			(xy 153.67 68.58) (xy 151.13 68.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d7ac4f05-dc29-4655-bf2a-d88b9990df40")
+		(uuid "da2faadc-08b8-4a15-8021-7c330cc33dfd")
 	)
 	(wire
 		(pts
-			(xy 115.57 80.01) (xy 130.81 80.01)
+			(xy 153.67 73.66) (xy 153.67 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d9c91507-378b-4a8c-ac55-7f4de89ddbd3")
+		(uuid "ee08bd15-1290-41b3-9fa6-56ce13d17fc0")
 	)
 	(wire
 		(pts
-			(xy 128.27 99.06) (xy 128.27 95.25)
+			(xy 153.67 73.66) (xy 151.13 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "dca706dc-99af-450d-a5e3-7fd2798d72b1")
+		(uuid "f00081f3-499d-4f36-813b-5239f32747f3")
 	)
 	(bus
 		(pts
@@ -872,7 +861,7 @@
 		(uuid "33639248-20e5-4c32-8597-e0a694ef8074")
 	)
 	(label "1.VBUS"
-		(at 120.65 74.93 0)
+		(at 120.65 68.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -892,7 +881,7 @@
 		(uuid "d58bd0a2-d111-4614-99a8-c7fac7cd84b1")
 	)
 	(label "2.VBUS"
-		(at 120.65 85.09 0)
+		(at 120.65 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -935,7 +924,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 128.27 99.06 0)
+		(at 128.27 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -944,9 +933,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "8a8b93f4-a997-4c19-b7d1-8ca7e573b172")
-		(property "Reference" "#PWR013"
-			(at 128.27 105.41 0)
+		(uuid "07c79d91-4a73-4987-9093-07844015ddf8")
+		(property "Reference" "#PWR019"
+			(at 128.27 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -957,7 +946,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 128.27 104.14 0)
+			(at 128.27 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -967,7 +956,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 128.27 99.06 0)
+			(at 128.27 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -978,7 +967,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 128.27 99.06 0)
+			(at 128.27 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -989,7 +978,293 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 128.27 99.06 0)
+			(at 128.27 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "be28ee31-6e1b-4eed-a2dd-87dc351e7342")
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/bdb8139e-33bb-4099-8497-341980c3d91e"
+					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "JLCImport:USB-226-BRW")
+		(at 140.97 97.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4a553382-5cad-4bd6-9a63-4a4055cf6f73")
+		(property "Reference" "J2"
+			(at 140.97 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "USB-226-BRW"
+			(at 140.97 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "JLCImport:USB-226-BRW"
+			(at 140.97 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2310231710_XUNPU-USB-226-BRW_C720524.pdf"
+			(at 140.97 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "-20℃~+70℃ 1 1.5A 19.4mm 30V 4P Female Type-A USB 2.0 Vertical, Flag White 插件 USB Connectors ROHS"
+			(at 140.97 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C720524"
+			(at 140.97 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XUNPU"
+			(at 140.97 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "USB-226-BRW"
+			(at 140.97 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "6"
+			(uuid "28012f49-48ba-4570-9861-24626794e4f1")
+		)
+		(pin "2"
+			(uuid "1e0f5326-a2df-4644-a2c3-b009fb40e1f1")
+		)
+		(pin "7"
+			(uuid "1df05f5c-e1d2-4fc9-955b-43b3fdb2e61a")
+		)
+		(pin "8"
+			(uuid "b245dec0-00ed-4ee5-b8fa-00332267e7cf")
+		)
+		(pin "5"
+			(uuid "1dbd9186-8270-4371-90ec-9b0cacd1c959")
+		)
+		(pin "4"
+			(uuid "d8d8d25c-b92b-464e-9265-368539aa9125")
+		)
+		(pin "3"
+			(uuid "3be54c1e-2443-4219-ad83-d07d4d4c4dc4")
+		)
+		(pin "1"
+			(uuid "d5ac4a98-658f-47ff-99b3-975c5419cbc7")
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/bdb8139e-33bb-4099-8497-341980c3d91e"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 153.67 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "84940782-6a37-4609-93fe-eb46db418f46")
+		(property "Reference" "#PWR01"
+			(at 153.67 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 153.67 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 153.67 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 153.67 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "627d7185-e0c7-4e54-965e-4f4c65d7ca22")
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/bdb8139e-33bb-4099-8497-341980c3d91e"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 128.27 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8a8b93f4-a997-4c19-b7d1-8ca7e573b172")
+		(property "Reference" "#PWR013"
+			(at 128.27 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 128.27 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 128.27 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128.27 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 128.27 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1012,8 +1287,8 @@
 		)
 	)
 	(symbol
-		(lib_id "JLCImport:UB1112C-8FDH-4F")
-		(at 143.51 85.09 0)
+		(lib_id "JLCImport:USB-226-BRW")
+		(at 140.97 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1022,31 +1297,29 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "f751c7e8-098f-4a89-a2ea-f6c48382c6d4")
-		(property "Reference" "J44"
-			(at 154.94 83.8199 0)
+		(uuid "a886cd4b-5d3f-476e-b1c9-7948e99e48be")
+		(property "Reference" "J1"
+			(at 140.97 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "UB1112C-8FDH-4F"
-			(at 154.94 86.3599 0)
+		(property "Value" "USB-226-BRW"
+			(at 140.97 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "JLCImport:UB1112C-8FDH-4F"
-			(at 143.51 85.09 0)
+		(property "Footprint" "JLCImport:USB-226-BRW"
+			(at 140.97 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1056,8 +1329,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2106062106_FOXCONN-UB1112C-8FDH-4F_C2761461.pdf"
-			(at 143.51 85.09 0)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2310231710_XUNPU-USB-226-BRW_C720524.pdf"
+			(at 140.97 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1067,8 +1340,8 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+85℃ 1.5A 1500 Cycles 17mm 2 4Px2 Female Right Angle Type-A USB 2.0 弯插 USB Connectors ROHS"
-			(at 143.51 85.09 0)
+		(property "Description" "-20℃~+70℃ 1 1.5A 19.4mm 30V 4P Female Type-A USB 2.0 Vertical, Flag White 插件 USB Connectors ROHS"
+			(at 140.97 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1078,8 +1351,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C2761461"
-			(at 143.51 85.09 0)
+		(property "LCSC" "C720524"
+			(at 140.97 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1089,8 +1362,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FOXCONN"
-			(at 143.51 85.09 0)
+		(property "Manufacturer" "XUNPU"
+			(at 140.97 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1100,8 +1373,8 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "UB1112C-8FDH-4F"
-			(at 143.51 85.09 0)
+		(property "Manufacturer Part" "USB-226-BRW"
+			(at 140.97 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1110,47 +1383,113 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "3"
-			(uuid "9724e19e-a9da-4ef2-9d2b-92ac327b48aa")
-		)
-		(pin "1"
-			(uuid "a6203af8-5517-406a-8cb4-4ff88e23d127")
-		)
-		(pin "2"
-			(uuid "8f376c00-fbe8-4aa4-89a3-cdaadbcd82f0")
-		)
-		(pin "10"
-			(uuid "dc5a6e8d-7c45-40a5-8614-e1165f93babb")
-		)
-		(pin "4"
-			(uuid "2ce65726-8df8-4a87-9c92-df32db848507")
-		)
-		(pin "11"
-			(uuid "7f04f4e7-b2bb-4b42-ac5a-724b38a00ff9")
 		)
 		(pin "6"
-			(uuid "98f179be-6cbe-4275-af72-54a40c62cccf")
+			(uuid "eec8ef8f-0c64-42a9-bab8-bcc2ac0362a1")
+		)
+		(pin "2"
+			(uuid "61fcf927-e200-4a9c-a1ed-c49d55056d89")
 		)
 		(pin "7"
-			(uuid "05349569-2f22-4091-9bd9-3f2ea5f50884")
+			(uuid "725fde00-c278-4634-a043-f85bdf2a33ae")
 		)
 		(pin "8"
-			(uuid "c71b2beb-126f-4756-a020-e317501a196c")
-		)
-		(pin "9"
-			(uuid "b04fa7f5-e5cf-4eb0-8e19-6d290a280693")
-		)
-		(pin "12"
-			(uuid "329462b9-b4ea-40fe-89d9-b347cfe1863f")
+			(uuid "80d21eaf-80a3-4298-b19e-e3fc8889e62b")
 		)
 		(pin "5"
-			(uuid "1c3c1bf3-825d-47c1-aa4f-ab1ef31566d2")
+			(uuid "f33adb51-fd7c-45f8-be45-df4b2eb47844")
+		)
+		(pin "4"
+			(uuid "8031b027-0cbd-4034-8d9a-c7dd588326cf")
+		)
+		(pin "3"
+			(uuid "ae94982d-b8bb-497c-b277-af93884a3eee")
+		)
+		(pin "1"
+			(uuid "f158961f-3813-4437-b285-a6c824d82610")
 		)
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/bdb8139e-33bb-4099-8497-341980c3d91e"
-					(reference "J44")
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 153.67 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f75a72db-da07-4e48-8af9-6aedd80be487")
+		(property "Reference" "#PWR018"
+			(at 153.67 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 153.67 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 153.67 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 153.67 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7947a578-91ab-4dbc-a026-46913da00f40")
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/bdb8139e-33bb-4099-8497-341980c3d91e"
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)

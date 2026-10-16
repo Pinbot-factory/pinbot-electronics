@@ -6,7 +6,9 @@
 	(paper "A3")
 	(title_block
 		(title "Pinbot carrier CM5")
+		(date "2026-10-16")
 		(rev "0.1")
+		(company "Pinbot")
 	)
 	(lib_symbols
 		(symbol "Device:C_Small"
@@ -4501,16 +4503,6 @@
 			(justify right bottom)
 		)
 		(uuid "f0d8be2f-c619-42bc-8797-1b76f89e53ac")
-	)
-	(label "nOCS4"
-		(at 250.19 236.22 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "f42e2b09-ac45-45a1-b86f-c6303111f253")
 	)
 	(label "nOCS1"
 		(at 271.78 121.92 0)
