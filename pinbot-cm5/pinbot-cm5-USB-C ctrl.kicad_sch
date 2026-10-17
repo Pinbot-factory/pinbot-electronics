@@ -1947,7 +1947,7 @@
 		)
 		(uuid "f98f5db3-aeb8-458a-8b47-941c5c69b4b8")
 	)
-	(label "D_N"
+	(label "CG.D_N"
 		(at 209.55 85.09 0)
 		(effects
 			(font
@@ -1957,7 +1957,7 @@
 		)
 		(uuid "0619b425-d905-415f-b119-8821c3775221")
 	)
-	(label "CC1"
+	(label "CG.CC1"
 		(at 209.55 90.17 0)
 		(effects
 			(font
@@ -1967,7 +1967,7 @@
 		)
 		(uuid "264b7511-0497-4e05-a9db-56a07021d202")
 	)
-	(label "CC2"
+	(label "CG.CC2"
 		(at 209.55 92.71 0)
 		(effects
 			(font
@@ -2017,7 +2017,7 @@
 		)
 		(uuid "77cb5450-017e-4376-857c-d52dabd5a727")
 	)
-	(label "VBUS"
+	(label "CG.VBUS"
 		(at 209.55 82.55 0)
 		(effects
 			(font
@@ -2037,7 +2037,7 @@
 		)
 		(uuid "a3ad3d7a-0273-4eff-9125-8afeb8e6c828")
 	)
-	(label "D_P"
+	(label "CG.D_P"
 		(at 209.55 87.63 0)
 		(effects
 			(font
@@ -2057,7 +2057,7 @@
 		)
 		(uuid "e8c68ef9-e074-4162-8843-60d9a0a52731")
 	)
-	(hierarchical_label "{USB}"
+	(hierarchical_label "CG{USB}"
 		(shape bidirectional)
 		(at 237.49 76.2 0)
 		(effects

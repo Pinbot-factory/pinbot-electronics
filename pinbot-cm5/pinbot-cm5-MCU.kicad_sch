@@ -4656,6 +4656,12 @@
 		(uuid "1f793458-76f7-4570-a00e-10ae884f7252")
 	)
 	(junction
+		(at 336.55 25.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "210b0d3b-3969-4218-98c9-5be00fd209c1")
+	)
+	(junction
 		(at 200.66 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5302,6 +5308,16 @@
 	)
 	(wire
 		(pts
+			(xy 340.36 33.02) (xy 340.36 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "130ef65f-583d-47b9-b189-35f789f7bf64")
+	)
+	(wire
+		(pts
 			(xy 166.37 96.52) (xy 177.8 96.52)
 		)
 		(stroke
@@ -5769,6 +5785,16 @@
 			(type default)
 		)
 		(uuid "3ecc1867-de06-4cb4-8932-a05876b505ed")
+	)
+	(wire
+		(pts
+			(xy 336.55 25.4) (xy 340.36 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f4cbb1d-17b9-4ca4-8952-2c84e151192c")
 	)
 	(wire
 		(pts
@@ -6372,6 +6398,16 @@
 	)
 	(wire
 		(pts
+			(xy 331.47 25.4) (xy 336.55 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82af09c2-25d2-48cb-840f-8fd2bbf68a69")
+	)
+	(wire
+		(pts
 			(xy 78.74 83.82) (xy 71.12 83.82)
 		)
 		(stroke
@@ -6872,6 +6908,16 @@
 	)
 	(wire
 		(pts
+			(xy 336.55 24.13) (xy 336.55 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2efa99b-5a62-4fce-a5e7-661d1855305b")
+	)
+	(wire
+		(pts
 			(xy 177.8 142.24) (xy 170.18 142.24)
 		)
 		(stroke
@@ -7092,6 +7138,16 @@
 	)
 	(wire
 		(pts
+			(xy 331.47 33.02) (xy 331.47 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c63984c5-8bdc-40fd-93f9-ff499b83b5dd")
+	)
+	(wire
+		(pts
 			(xy 129.54 104.14) (xy 130.81 104.14)
 		)
 		(stroke
@@ -7259,16 +7315,6 @@
 			(type default)
 		)
 		(uuid "db8dffe2-5a02-4e17-b33f-f2515ab51201")
-	)
-	(wire
-		(pts
-			(xy 340.36 38.1) (xy 351.79 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dc5107ff-f959-4f1c-831c-83bcb3e58986")
 	)
 	(wire
 		(pts
@@ -7549,6 +7595,16 @@
 			(type default)
 		)
 		(uuid "f10ae8e5-2a70-4bf8-bffc-536971a4f9c7")
+	)
+	(wire
+		(pts
+			(xy 331.47 38.1) (xy 351.79 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1310c75-bedd-4247-9cfd-f143b893d4e1")
 	)
 	(wire
 		(pts
@@ -8948,12 +9004,12 @@
 	)
 	(hierarchical_label "CM5_3V3"
 		(shape input)
-		(at 346.71 60.96 0)
+		(at 346.71 60.96 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "5ae45605-3852-40b2-8077-646cdec3d629")
 	)
@@ -13456,6 +13512,205 @@
 		)
 	)
 	(symbol
+		(lib_id "pinbot-cm5:CM5_3V3")
+		(at 336.55 24.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "5d3ed670-bb9e-4085-a944-3b90773e2c49")
+		(property "Reference" "#PWR02"
+			(at 336.55 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CM5_3V3"
+			(at 336.55 20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 336.55 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 336.55 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 336.55 24.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "85d6d2c8-817f-4e31-8b04-b46af4aa4393")
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/b477999a-1ac1-4740-868f-1185419ebf9f"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 331.47 29.21 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6119dc3c-0838-4acd-bb93-431925297a08")
+		(property "Reference" "R?"
+			(at 326.39 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 326.39 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 331.47 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C60490.html"
+			(at 331.47 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10k 1% 0402"
+			(at 331.47 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "RC0402FR-0710KL"
+			(at 331.47 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Yageo"
+			(at 331.47 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 331.47 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C60490"
+			(at 331.47 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "43d966da-3c59-4398-9557-2604dc4c165e")
+		)
+		(pin "2"
+			(uuid "e61dd131-4849-4fc2-b50b-072a3389adb6")
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/b477999a-1ac1-4740-868f-1185419ebf9f"
+					(reference "R?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 166.37 134.62 90)
 		(unit 1)
@@ -14783,6 +15038,129 @@
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/b477999a-1ac1-4740-868f-1185419ebf9f"
 					(reference "#PWR9021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 340.36 29.21 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8677fb8f-e2d0-4417-90eb-90767c3f7b8a")
+		(property "Reference" "R?"
+			(at 335.28 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 335.28 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 340.36 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C60490.html"
+			(at 340.36 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10k 1% 0402"
+			(at 340.36 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "RC0402FR-0710KL"
+			(at 340.36 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Yageo"
+			(at 340.36 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 340.36 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C60490"
+			(at 340.36 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0cc5e6b8-6d42-46f9-818b-6e6a2c5b1916")
+		)
+		(pin "2"
+			(uuid "402bf555-b887-45c2-82a2-77360a9ea1ab")
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/b477999a-1ac1-4740-868f-1185419ebf9f"
+					(reference "R?")
 					(unit 1)
 				)
 			)

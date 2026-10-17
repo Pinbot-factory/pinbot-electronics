@@ -473,6 +473,16 @@
 		)
 		(uuid "7e7ef9bf-5569-461c-a753-f3d1697a2300")
 	)
+	(bus
+		(pts
+			(xy 124.46 240.03) (xy 147.32 240.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e8c80c3-a39f-474e-8c81-9087ac3af67a")
+	)
 	(wire
 		(pts
 			(xy 124.46 215.9) (xy 160.02 215.9)
@@ -615,7 +625,7 @@
 	)
 	(bus
 		(pts
-			(xy 106.68 252.73) (xy 294.64 252.73)
+			(xy 147.32 252.73) (xy 294.64 252.73)
 		)
 		(stroke
 			(width 0)
@@ -675,6 +685,16 @@
 	)
 	(bus
 		(pts
+			(xy 147.32 240.03) (xy 147.32 252.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4b634b8-9d32-4138-b11a-40a925c4b7a8")
+	)
+	(bus
+		(pts
 			(xy 153.67 139.7) (xy 160.02 139.7)
 		)
 		(stroke
@@ -682,16 +702,6 @@
 			(type default)
 		)
 		(uuid "e5192c9d-0d50-4fb3-8f15-4ea2de201aa0")
-	)
-	(bus
-		(pts
-			(xy 106.68 228.6) (xy 106.68 252.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eb42aa16-7ddb-4b96-8a8a-b09634680397")
 	)
 	(wire
 		(pts
@@ -1654,7 +1664,7 @@
 	)
 	(sheet
 		(at 88.9 101.6)
-		(size 35.56 127)
+		(size 35.56 143.51)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1680,7 +1690,7 @@
 			)
 		)
 		(property "Sheetfile" "pinbot-cm5-power.kicad_sch"
-			(at 88.9 229.87 0)
+			(at 88.9 245.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1691,7 +1701,7 @@
 			)
 		)
 		(pin "{D_PWR}" output
-			(at 106.68 228.6 270)
+			(at 124.46 240.03 0)
 			(uuid "5dcf0a99-040c-4c57-a1b5-f1ed93c746e7")
 			(effects
 				(font

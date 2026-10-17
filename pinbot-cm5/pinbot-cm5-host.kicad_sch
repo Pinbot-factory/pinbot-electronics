@@ -10987,7 +10987,7 @@
 		(uuid "bd130d24-0a77-4d4f-adec-f09d221e4d04")
 	)
 	(label "GADGET.VBUS"
-		(at 53.34 35.56 180)
+		(at 54.61 35.56 180)
 		(effects
 			(font
 				(size 1.27 1.27)
