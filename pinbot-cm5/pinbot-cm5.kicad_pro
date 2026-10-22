@@ -526,7 +526,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.125,
+        "clearance": 0.1,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.13,
@@ -537,17 +537,17 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.13,
+        "track_width": 0.1,
         "tuning_profile": "",
-        "via_diameter": 0.45,
+        "via_diameter": 0.4,
         "via_drill": 0.2,
         "wire_width": 6
       },
       {
         "bus_width": 12,
-        "clearance": 0.13,
-        "diff_pair_gap": 0.253,
-        "diff_pair_width": 0.127,
+        "clearance": 0.1,
+        "diff_pair_gap": 0.2,
+        "diff_pair_width": 0.11,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
@@ -555,99 +555,27 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.127,
+        "track_width": 0.1,
         "tuning_profile": "",
-        "via_diameter": 0.45,
+        "via_diameter": 0.4,
         "via_drill": 0.2,
         "wire_width": 6
       },
       {
         "bus_width": 12,
-        "clearance": 0.13,
-        "diff_pair_gap": 0.25,
-        "diff_pair_width": 0.178,
-        "line_style": 0,
-        "microvia_diameter": 0.3,
-        "microvia_drill": 0.1,
-        "name": "50R",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.13,
-        "tuning_profile": "",
-        "via_diameter": 0.45,
-        "via_drill": 0.2,
-        "wire_width": 6
-      },
-      {
-        "bus_width": 12,
-        "clearance": 0.13,
-        "diff_pair_gap": 0.25,
-        "diff_pair_width": 0.13,
-        "line_style": 0,
-        "microvia_diameter": 0.3,
-        "microvia_drill": 0.1,
-        "name": "75R",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 2,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.13,
-        "tuning_profile": "",
-        "via_diameter": 0.45,
-        "via_drill": 0.2,
-        "wire_width": 6
-      },
-      {
-        "bus_width": 12,
-        "clearance": 0.13,
-        "diff_pair_gap": 0.253,
-        "diff_pair_width": 0.147,
+        "clearance": 0.1,
+        "diff_pair_gap": 0.2,
+        "diff_pair_width": 0.14,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
         "name": "90R",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 3,
+        "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.147,
+        "track_width": 0.1,
         "tuning_profile": "",
-        "via_diameter": 0.45,
-        "via_drill": 0.2,
-        "wire_width": 6
-      },
-      {
-        "bus_width": 12,
-        "clearance": 0.13,
-        "diff_pair_gap": 0.253,
-        "diff_pair_width": 0.127,
-        "line_style": 0,
-        "microvia_diameter": 0.3,
-        "microvia_drill": 0.1,
-        "name": "HDMI",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 4,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.127,
-        "tuning_profile": "",
-        "via_diameter": 0.45,
-        "via_drill": 0.2,
-        "wire_width": 6
-      },
-      {
-        "bus_width": 12,
-        "clearance": 1.0,
-        "diff_pair_gap": 0.25,
-        "diff_pair_width": 0.13,
-        "line_style": 0,
-        "microvia_diameter": 0.3,
-        "microvia_drill": 0.1,
-        "name": "POE TAPS",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 5,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.3,
-        "tuning_profile": "",
-        "via_diameter": 0.45,
+        "via_diameter": 0.4,
         "via_drill": 0.2,
         "wire_width": 6
       }
@@ -656,43 +584,60 @@
       "version": 5
     },
     "net_colors": {},
-    "netclass_assignments": {},
+    "netclass_assignments": {
+      "/2 USBA/1.D_N": [
+        "90R"
+      ],
+      "/2 USBA/1.D_P": [
+        "90R"
+      ],
+      "/2 USBA/2.D_N": [
+        "90R"
+      ],
+      "/2 USBA/2.D_P": [
+        "90R"
+      ],
+      "/2 USBA/USB protection1/D_N": [
+        "90R"
+      ],
+      "/2 USBA/USB protection1/D_P": [
+        "90R"
+      ],
+      "/2 USBA/USB protection2/D_N": [
+        "90R"
+      ],
+      "/2 USBA/USB protection2/D_P": [
+        "90R"
+      ],
+      "/USB A2/D_N": [
+        "90R"
+      ],
+      "/USB A2/D_P": [
+        "90R"
+      ],
+      "/USB A2/USB protection1/D_N": [
+        "90R"
+      ],
+      "/USB A2/USB protection1/D_P": [
+        "90R"
+      ],
+      "/USB-C gadget/CG.D_N": [
+        "90R"
+      ],
+      "/USB-C gadget/CG.D_P": [
+        "90R"
+      ],
+      "/USB-C gadget/USB2_IN_N": [
+        "90R"
+      ],
+      "/USB-C gadget/USB2_IN_P": [
+        "90R"
+      ]
+    },
     "netclass_patterns": [
-      {
-        "netclass": "90R",
-        "pattern": "/CM5_HighSpeed/USB3*"
-      },
       {
         "netclass": "100R",
         "pattern": "/pinbot-cm5-ethernet/TRD*"
-      },
-      {
-        "netclass": "HDMI",
-        "pattern": "/CM5_HighSpeed/HDMI*_D*"
-      },
-      {
-        "netclass": "HDMI",
-        "pattern": "/CM5_HighSpeed/HDMI*_CK*"
-      },
-      {
-        "netclass": "POE TAPS",
-        "pattern": "/CM5_GPIO ( Ethernet, GPIO, SDCARD)/TR*_TAP"
-      },
-      {
-        "netclass": "100R",
-        "pattern": "/CM5_GPIO ( Ethernet, GPIO, SDCARD)/TRD*"
-      },
-      {
-        "netclass": "90R",
-        "pattern": "/CM5_HighSpeed/PCIE_*X_*"
-      },
-      {
-        "netclass": "90R",
-        "pattern": "/CM5_HighSpeed/PCIE_*CLK_*"
-      },
-      {
-        "netclass": "90R",
-        "pattern": "/USB2*"
       }
     ]
   },

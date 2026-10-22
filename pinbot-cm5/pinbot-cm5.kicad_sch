@@ -743,27 +743,6 @@
 		)
 		(uuid "f8d29ba5-1833-4b9f-a62b-f01871aaf0f0")
 	)
-	(rule_area
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(polyline
-			(pts
-				(xy 227.33 146.05) (xy 287.02 146.05) (xy 290.83 149.86) (xy 290.83 193.04) (xy 289.56 194.31) (xy 223.52 194.31)
-				(xy 223.52 149.86)
-			)
-			(stroke
-				(width 0)
-				(type dash)
-				(color 101 62 255 1)
-			)
-			(fill
-				(type none)
-			)
-			(uuid "622d7e3b-fcc1-4183-80b3-a105610cd3b5")
-		)
-	)
 	(symbol
 		(lib_id "power:+3V3")
 		(at 240.03 137.16 90)

@@ -1407,7 +1407,7 @@
 	)
 	(text "5V / 1A load budget"
 		(exclude_from_sim no)
-		(at 228.6 20.32 0)
+		(at 228.092 47.498 0)
 		(effects
 			(font
 				(size 2.032 2.032)
