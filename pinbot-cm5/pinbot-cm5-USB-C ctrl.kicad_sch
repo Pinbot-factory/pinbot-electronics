@@ -1573,7 +1573,7 @@
 		(uuid "ede42695-87da-4012-8531-fe74a16a5f3e")
 	)
 	(bus_entry
-		(at 229.87 85.09)
+		(at 231.14 87.63)
 		(size -2.54 2.54)
 		(stroke
 			(width 0)
@@ -1582,7 +1582,7 @@
 		(uuid "50330de8-618c-4b99-8c12-22844ba8ebac")
 	)
 	(bus_entry
-		(at 229.87 80.01)
+		(at 231.14 82.55)
 		(size -2.54 2.54)
 		(stroke
 			(width 0)
@@ -1591,7 +1591,7 @@
 		(uuid "611efbd0-05ca-43d7-8f2b-c45266c296d6")
 	)
 	(bus_entry
-		(at 229.87 82.55)
+		(at 231.14 85.09)
 		(size -2.54 2.54)
 		(stroke
 			(width 0)
@@ -1600,7 +1600,7 @@
 		(uuid "9bd374d8-5437-4f54-aacf-95aa651c50e0")
 	)
 	(bus_entry
-		(at 229.87 87.63)
+		(at 231.14 90.17)
 		(size -2.54 2.54)
 		(stroke
 			(width 0)
@@ -1609,7 +1609,7 @@
 		(uuid "af1778b1-3a76-495f-a1ba-56c35a3b867f")
 	)
 	(bus_entry
-		(at 229.87 90.17)
+		(at 231.14 92.71)
 		(size -2.54 2.54)
 		(stroke
 			(width 0)
@@ -1629,7 +1629,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 90.17) (xy 227.33 90.17)
+			(xy 210.82 92.71) (xy 228.6 92.71)
 		)
 		(stroke
 			(width 0)
@@ -1669,7 +1669,7 @@
 	)
 	(bus
 		(pts
-			(xy 229.87 76.2) (xy 237.49 76.2)
+			(xy 231.14 78.74) (xy 238.76 78.74)
 		)
 		(stroke
 			(width 0)
@@ -1699,7 +1699,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 82.55) (xy 227.33 82.55)
+			(xy 203.2 85.09) (xy 228.6 85.09)
 		)
 		(stroke
 			(width 0)
@@ -1729,7 +1729,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 86.36) (xy 191.77 85.09)
+			(xy 191.77 87.63) (xy 191.77 86.36)
 		)
 		(stroke
 			(width 0)
@@ -1779,7 +1779,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 87.63) (xy 227.33 87.63)
+			(xy 191.77 90.17) (xy 228.6 90.17)
 		)
 		(stroke
 			(width 0)
@@ -1819,7 +1819,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 92.71) (xy 227.33 92.71)
+			(xy 210.82 95.25) (xy 228.6 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1899,7 +1899,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 85.09) (xy 227.33 85.09)
+			(xy 191.77 87.63) (xy 228.6 87.63)
 		)
 		(stroke
 			(width 0)
@@ -1919,7 +1919,7 @@
 	)
 	(bus
 		(pts
-			(xy 229.87 90.17) (xy 229.87 76.2)
+			(xy 231.14 92.71) (xy 231.14 78.74)
 		)
 		(stroke
 			(width 0)
@@ -1929,7 +1929,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 87.63) (xy 191.77 91.44)
+			(xy 191.77 90.17) (xy 191.77 91.44)
 		)
 		(stroke
 			(width 0)
@@ -1948,7 +1948,7 @@
 		(uuid "f98f5db3-aeb8-458a-8b47-941c5c69b4b8")
 	)
 	(label "CG.D_N"
-		(at 209.55 85.09 0)
+		(at 210.82 87.63 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1958,7 +1958,7 @@
 		(uuid "0619b425-d905-415f-b119-8821c3775221")
 	)
 	(label "CG.CC1"
-		(at 209.55 90.17 0)
+		(at 210.82 92.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1968,7 +1968,7 @@
 		(uuid "264b7511-0497-4e05-a9db-56a07021d202")
 	)
 	(label "CG.CC2"
-		(at 209.55 92.71 0)
+		(at 210.82 95.25 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2018,7 +2018,7 @@
 		(uuid "77cb5450-017e-4376-857c-d52dabd5a727")
 	)
 	(label "CG.VBUS"
-		(at 209.55 82.55 0)
+		(at 210.82 85.09 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2038,7 +2038,7 @@
 		(uuid "a3ad3d7a-0273-4eff-9125-8afeb8e6c828")
 	)
 	(label "CG.D_P"
-		(at 209.55 87.63 0)
+		(at 210.82 90.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2059,7 +2059,7 @@
 	)
 	(hierarchical_label "CG{USB}"
 		(shape bidirectional)
-		(at 237.49 76.2 0)
+		(at 238.76 78.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2522,7 +2522,7 @@
 	)
 	(symbol
 		(lib_id "pinbot-cm5:3V3_HUB")
-		(at 201.93 82.55 0)
+		(at 203.2 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2532,7 +2532,7 @@
 		(dnp no)
 		(uuid "5bcc8973-f46d-4141-97bd-97350e03a9ba")
 		(property "Reference" "#PWR04157"
-			(at 201.93 82.55 0)
+			(at 203.2 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2543,7 +2543,7 @@
 			)
 		)
 		(property "Value" "5V_USBC"
-			(at 201.93 78.74 0)
+			(at 203.2 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2553,7 +2553,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 201.93 82.55 0)
+			(at 203.2 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2563,7 +2563,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 201.93 82.55 0)
+			(at 203.2 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2573,7 +2573,7 @@
 			)
 		)
 		(property "Description" "Sheet-local power net 3V3_HUB"
-			(at 201.93 82.55 0)
+			(at 203.2 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

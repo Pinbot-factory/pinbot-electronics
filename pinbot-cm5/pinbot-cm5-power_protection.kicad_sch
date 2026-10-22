@@ -3193,7 +3193,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 78.74) (xy 143.51 78.74)
+			(xy 129.54 78.74) (xy 143.51 78.74)
 		)
 		(stroke
 			(width 0)
@@ -4032,12 +4032,12 @@
 		(uuid "fe5b4c36-7eda-4ecb-8724-3ff5f4e0b306")
 	)
 	(label "PG_TPS"
-		(at 133.35 78.74 0)
+		(at 129.54 78.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify left bottom)
 		)
 		(uuid "220173c8-784b-466a-a1a7-961fbf93475e")
 	)

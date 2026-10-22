@@ -6365,7 +6365,7 @@
 		)
 		(uuid "e22fbb6a-f1e4-40eb-991b-b843c6e8435f")
 	)
-	(label "+5V_SW"
+	(label "5V_SW"
 		(at 52.07 185.42 180)
 		(effects
 			(font
@@ -9355,7 +9355,7 @@
 				)
 			)
 		)
-		(property "Value" "+5V_SW"
+		(property "Value" "5V_SW"
 			(at 306.07 160.02 90)
 			(show_name no)
 			(do_not_autoplace no)

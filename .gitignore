@@ -17,3 +17,5 @@ CLAUDE.md
 .llm/tmp
 /pinbot-cm5/pinbot-cm5-backups
 .history_trim/
+/analysis
+/bom

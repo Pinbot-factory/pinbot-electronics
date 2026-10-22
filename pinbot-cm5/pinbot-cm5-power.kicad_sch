@@ -752,7 +752,7 @@
 	)
 	(bus
 		(pts
-			(xy 43.18 46.99) (xy 43.18 71.12)
+			(xy 43.18 43.18) (xy 43.18 71.12)
 		)
 		(stroke
 			(width 0)
@@ -779,16 +779,6 @@
 			(type default)
 		)
 		(uuid "4f4d68b3-8ac1-43aa-89ad-1014412565b8")
-	)
-	(bus
-		(pts
-			(xy 38.1 43.18) (xy 38.1 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "59b1677b-4d34-4644-bf11-f6572ff0f80a")
 	)
 	(wire
 		(pts
@@ -960,6 +950,16 @@
 		)
 		(uuid "93b2c7fb-10d3-4305-8e9b-7281739774cb")
 	)
+	(bus
+		(pts
+			(xy 43.18 43.18) (xy 29.21 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94f99733-6656-4df4-b9d5-9fcf42c0f670")
+	)
 	(wire
 		(pts
 			(xy 242.57 128.27) (xy 231.14 128.27)
@@ -1049,16 +1049,6 @@
 			(type default)
 		)
 		(uuid "b6956ada-b7a0-434c-a4bc-b4646c80a450")
-	)
-	(bus
-		(pts
-			(xy 38.1 46.99) (xy 43.18 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c9eae942-176e-47af-8ef2-eb5dafe7c4af")
 	)
 	(wire
 		(pts
@@ -1260,7 +1250,7 @@
 		)
 		(uuid "4f4766e1-bb6c-47b6-9fb6-4d8e19be86da")
 	)
-	(label "+5V_SW"
+	(label "5V_SW"
 		(at 62.23 139.7 180)
 		(effects
 			(font
@@ -1276,7 +1266,7 @@
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify left bottom)
 		)
 		(uuid "5f102962-faa7-4153-966c-d5934158660b")
 	)
@@ -1455,7 +1445,7 @@
 	)
 	(hierarchical_label "SYS{I2C}"
 		(shape bidirectional)
-		(at 38.1 43.18 180)
+		(at 29.21 43.18 180)
 		(effects
 			(font
 				(size 1.27 1.27)

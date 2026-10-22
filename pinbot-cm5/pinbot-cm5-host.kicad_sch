@@ -15482,7 +15482,7 @@
 				)
 			)
 		)
-		(property "Value" "PWR"
+		(property "Value" "BOOT"
 			(at 153.67 233.68 0)
 			(show_name no)
 			(do_not_autoplace no)

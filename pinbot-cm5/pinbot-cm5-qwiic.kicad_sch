@@ -11,129 +11,6 @@
 		(company "Pinbot")
 	)
 	(lib_symbols
-		(symbol "Connector:TestPoint"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.762)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "TP"
-				(at 0 6.858 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TestPoint"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "test point"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "test point tp"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Pin* Test*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TestPoint_0_1"
-				(circle
-					(center 0 3.302)
-					(radius 0.762)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "TestPoint_1_1"
-				(pin passive line
-					(at 0 0 90)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector_Generic:Conn_01x04"
 			(pin_names
 				(offset 1.016)
@@ -1055,16 +932,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "R2 : Pullup added for Fans that don't \nhave a strong internal pullup "
-		(exclude_from_sim no)
-		(at 208.788 74.676 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "02d7b360-d155-4885-9049-b610cc78b9f0")
-	)
 	(text "Qwiic connector"
 		(exclude_from_sim no)
 		(at 116.84 74.676 0)
@@ -1089,10 +956,22 @@
 		(uuid "689c4a55-1376-4704-b5eb-f9bb05640aae")
 	)
 	(junction
-		(at 182.88 90.17)
+		(at 114.3 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "31831854-d1be-45aa-83a6-832511595a18")
+		(uuid "7687d1f6-9adc-4124-ac48-87aa0db51b7d")
+	)
+	(junction
+		(at 78.74 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "816b31f0-a259-4f4e-9b60-e2a870938afb")
+	)
+	(junction
+		(at 110.49 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8c832011-a97a-414b-8824-f1422283cfc6")
 	)
 	(bus_entry
 		(at 40.64 105.41)
@@ -1201,6 +1080,16 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 96.52) (xy 114.3 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43ba147c-1335-4654-8654-cc797828ded6")
+	)
+	(wire
+		(pts
 			(xy 44.45 86.36) (xy 49.53 86.36)
 		)
 		(stroke
@@ -1208,6 +1097,16 @@
 			(type default)
 		)
 		(uuid "5054d102-7659-4d8e-b8f5-4dffb1c529a7")
+	)
+	(wire
+		(pts
+			(xy 43.18 110.49) (xy 60.96 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "536bfd7c-712e-4103-8e2a-2eedfeb7292e")
 	)
 	(bus
 		(pts
@@ -1231,23 +1130,13 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 90.17) (xy 196.85 90.17)
+			(xy 83.82 82.55) (xy 83.82 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "79a7b3c1-8d56-4d54-b29d-67172938bc45")
-	)
-	(wire
-		(pts
-			(xy 60.96 110.49) (xy 43.18 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7fda1e3e-1876-43b9-b1ca-225588eeb258")
+		(uuid "794b0aef-2991-4156-8a4b-05b530fd536c")
 	)
 	(wire
 		(pts
@@ -1291,23 +1180,23 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 90.17) (xy 182.88 90.17)
+			(xy 73.66 82.55) (xy 83.82 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "91e24a87-fd57-453a-a97c-7ed7b0f0af32")
+		(uuid "93221150-8b17-4698-b8a3-6e80bbcf4638")
 	)
 	(wire
 		(pts
-			(xy 182.88 81.28) (xy 182.88 90.17)
+			(xy 73.66 91.44) (xy 73.66 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9ce6ee32-6df4-42b0-a48a-279102f3671e")
+		(uuid "9ae2ed9c-f34d-4e84-b7e5-db3354da2639")
 	)
 	(bus
 		(pts
@@ -1331,36 +1220,6 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 73.66) (xy 182.88 72.39)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "aa560741-6fee-44ef-8754-030d90f31b50")
-	)
-	(wire
-		(pts
-			(xy 114.3 99.06) (xy 114.3 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b2a96034-2b0c-4e46-a791-33512aee5d50")
-	)
-	(wire
-		(pts
-			(xy 38.1 120.65) (xy 55.88 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b35b18be-d8d8-4fe6-9be6-2424da0c4d18")
-	)
-	(wire
-		(pts
 			(xy 114.3 96.52) (xy 120.65 96.52)
 		)
 		(stroke
@@ -1371,7 +1230,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 91.44) (xy 102.87 91.44)
+			(xy 104.14 91.44) (xy 95.25 91.44)
 		)
 		(stroke
 			(width 0)
@@ -1381,23 +1240,33 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 97.79) (xy 185.42 95.25)
+			(xy 83.82 91.44) (xy 83.82 93.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c8b432ed-56c7-4532-9637-cbee8f8a8be6")
+		(uuid "cc56673e-6241-4651-b30c-bdde6218064c")
 	)
 	(wire
 		(pts
-			(xy 182.88 72.39) (xy 179.07 72.39)
+			(xy 114.3 96.52) (xy 73.66 96.52)
 		)
 		(stroke
 			(width 0)
-			(type solid)
+			(type default)
 		)
-		(uuid "e1a81f79-5456-4310-8aab-0f38a6e5acbd")
+		(uuid "d34b28ea-9909-44dc-a5d4-7ce6614887b8")
+	)
+	(wire
+		(pts
+			(xy 185.42 90.17) (xy 196.85 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d45fffb0-881f-43f0-bca1-20420a27aba4")
 	)
 	(wire
 		(pts
@@ -1411,13 +1280,23 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 97.79) (xy 185.42 97.79)
+			(xy 78.74 81.28) (xy 78.74 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e5ea0a84-b73d-48d9-8ea6-413bca1feb8d")
+		(uuid "e81b1e9f-ff2c-4a89-acda-fdc6492e1da1")
+	)
+	(wire
+		(pts
+			(xy 83.82 93.98) (xy 110.49 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e896e282-0030-417f-8889-e282c8bb01a7")
 	)
 	(wire
 		(pts
@@ -1449,7 +1328,17 @@
 		)
 		(uuid "f24fc5c2-e68a-4ad3-8be0-0697d18201fc")
 	)
-	(label "+5V_SW"
+	(wire
+		(pts
+			(xy 73.66 83.82) (xy 73.66 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff25faa1-1ff4-433f-a2d3-bd8c25493153")
+	)
+	(label "5V_SW"
 		(at 60.96 107.95 180)
 		(effects
 			(font
@@ -1470,7 +1359,7 @@
 		(uuid "221f543f-e54d-47c5-99fb-0ea0f0caf6a7")
 	)
 	(label "TACHO"
-		(at 186.055 95.25 0)
+		(at 185.42 95.25 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1478,6 +1367,16 @@
 			(justify left bottom)
 		)
 		(uuid "24dc7cef-d54c-45ad-8df8-c7f041d25cef")
+	)
+	(label "3V3_SW"
+		(at 102.87 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "60cd133d-71a2-4532-bb52-2e20a56fc048")
 	)
 	(label "3V3_SW"
 		(at 60.96 110.49 180)
@@ -1489,16 +1388,6 @@
 		)
 		(uuid "6418e8df-678b-478b-a71e-610dcad918c8")
 	)
-	(label "3V3"
-		(at 182.88 72.39 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "750be59a-413f-4eff-98c9-c399153a97d8")
-	)
 	(label "PWM"
 		(at 55.88 125.73 180)
 		(effects
@@ -1508,6 +1397,16 @@
 			(justify right bottom)
 		)
 		(uuid "7a8ed20d-9e87-4cc3-8de9-4be4e27c5cbe")
+	)
+	(label "3V3_SW"
+		(at 78.74 81.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "80936eea-c481-40ab-956c-bc154171e2fa")
 	)
 	(label "SDA"
 		(at 49.53 86.36 180)
@@ -1520,7 +1419,7 @@
 		(uuid "8b0d01fa-bbcc-400b-aae3-951707ba1543")
 	)
 	(label "PWM"
-		(at 186.055 90.17 0)
+		(at 185.42 90.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1559,18 +1458,8 @@
 		)
 		(uuid "9a5bca28-5c40-4d9d-99b1-7371ff979e8f")
 	)
-	(label "+3.3v"
-		(at 102.87 91.44 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "9b0f1036-6221-4f43-b972-85d8ac67d568")
-	)
 	(label "5V"
-		(at 186.69 87.63 0)
+		(at 185.42 87.63 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1588,16 +1477,6 @@
 			(justify right bottom)
 		)
 		(uuid "d988735b-af03-4bdd-b241-b05f8b4ce244")
-	)
-	(label "3V3"
-		(at 55.88 120.65 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "da768fbd-c251-4ef6-9d38-bed11fcfbbc3")
 	)
 	(label "SCL"
 		(at 49.53 88.9 180)
@@ -1663,286 +1542,6 @@
 			(justify right)
 		)
 		(uuid "c80a0407-a5e9-4f85-b279-01799e328556")
-	)
-	(hierarchical_label "3V3"
-		(shape input)
-		(at 38.1 120.65 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ffb1ad7a-fd49-44a4-bb93-a50a71179e66")
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 179.07 97.79 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "04c65f2d-87ab-4807-91d8-735de343bb6d")
-		(property "Reference" "TP11"
-			(at 176.7078 95.123 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 181.7878 100.203 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_2.0x2.0mm"
-			(at 179.07 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 179.07 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 179.07 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field4" "nf"
-			(at 179.07 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field5" "nf"
-			(at 179.07 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field6" "nf"
-			(at 179.07 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field7" "nf"
-			(at 179.07 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Description" "Test point"
-			(at 179.07 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1f9bcedc-0e98-41f3-af13-207b6f2356da")
-		)
-		(instances
-			(project "pinbot-cm5"
-				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/ef56fa50-81c0-4694-9b6a-3176662301a1"
-					(reference "TP11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 182.88 77.47 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1099295e-a29b-41a2-a46c-05d56012b6ca")
-		(property "Reference" "R12"
-			(at 184.658 76.3016 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10K 1%"
-			(at 184.658 78.613 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 181.102 77.47 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/passive/resistor/chip_resistor/mcr-e.pdf"
-			(at 182.88 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 182.88 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field4" "Farnell"
-			(at 182.88 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field5" ""
-			(at 182.88 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field7" "Rohm"
-			(at 182.88 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field6" "MCR01MZPF1002"
-			(at 182.88 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Description" "Resistor 10K M1005 1% 63mW"
-			(at 182.88 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dfd4ebbe-1cc9-46d8-b73b-fa0591516c27")
-		)
-		(pin "2"
-			(uuid "919c442b-9e6c-4b6c-b882-28cfa80451a6")
-		)
-		(instances
-			(project "pinbot-cm5"
-				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/ef56fa50-81c0-4694-9b6a-3176662301a1"
-					(reference "R12")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
@@ -2159,6 +1758,129 @@
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/ef56fa50-81c0-4694-9b6a-3176662301a1"
 					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 83.82 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "802ec50f-5412-447b-908d-f382857a6650")
+		(property "Reference" "R318"
+			(at 88.9 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 88.9 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 83.82 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C23162.html"
+			(at 83.82 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4.7k 1% 0603"
+			(at 83.82 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "RC0603FR-074K7L"
+			(at 83.82 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Yageo"
+			(at 83.82 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 83.82 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C23162"
+			(at 83.82 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "22b16db4-04c3-419d-a4ac-06a421f1ce15")
+		)
+		(pin "2"
+			(uuid "b633b0d3-7458-4b0d-bf31-8c82fcb3534f")
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/ef56fa50-81c0-4694-9b6a-3176662301a1"
+					(reference "R318")
 					(unit 1)
 				)
 			)
@@ -2719,6 +2441,129 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 73.66 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "afc4eab7-47e3-41f4-b8a8-11bbdabf526b")
+		(property "Reference" "R317"
+			(at 78.74 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 78.74 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 73.66 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C23162.html"
+			(at 73.66 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4.7k 1% 0603"
+			(at 73.66 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "RC0603FR-074K7L"
+			(at 73.66 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Yageo"
+			(at 73.66 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 73.66 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C23162"
+			(at 73.66 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ddab187d-e175-44ff-b3a7-5808673c6d52")
+		)
+		(pin "2"
+			(uuid "81f9afe5-9473-46d0-8439-c42f0092c8bf")
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/ef56fa50-81c0-4694-9b6a-3176662301a1"
+					(reference "R317")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
 		(at 125.73 91.44 0)
 		(unit 1)
@@ -3111,139 +2956,6 @@
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/ef56fa50-81c0-4694-9b6a-3176662301a1"
 					(reference "#PWR036")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 179.07 90.17 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "deb6ffa8-e52e-4d4f-92f8-4d7565b71cc2")
-		(property "Reference" "TP10"
-			(at 176.7078 87.503 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 181.7878 92.583 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_2.0x2.0mm"
-			(at 179.07 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 179.07 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 179.07 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field4" "nf"
-			(at 179.07 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field5" "nf"
-			(at 179.07 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field6" "nf"
-			(at 179.07 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field7" "nf"
-			(at 179.07 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Description" "Test point"
-			(at 179.07 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "277469be-94f7-469c-b7c4-e9c6798b2cf3")
-		)
-		(instances
-			(project "pinbot-cm5"
-				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/ef56fa50-81c0-4694-9b6a-3176662301a1"
-					(reference "TP10")
 					(unit 1)
 				)
 			)

@@ -523,16 +523,6 @@
 		)
 		(uuid "92f3ff66-c343-4c85-8eb7-40d7dfaab138")
 	)
-	(wire
-		(pts
-			(xy 299.72 184.15) (xy 299.72 181.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9ee26a28-3b12-452b-8359-77eed71d642c")
-	)
 	(bus
 		(pts
 			(xy 294.64 240.03) (xy 294.64 252.73)
@@ -552,16 +542,6 @@
 			(type default)
 		)
 		(uuid "a80f227b-2524-48c3-b322-3c2b1ae07db7")
-	)
-	(wire
-		(pts
-			(xy 314.96 184.15) (xy 299.72 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "accb6588-60ba-47ba-9570-614169dd15e1")
 	)
 	(wire
 		(pts
@@ -763,6 +743,27 @@
 		)
 		(uuid "f8d29ba5-1833-4b9f-a62b-f01871aaf0f0")
 	)
+	(rule_area
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(polyline
+			(pts
+				(xy 227.33 146.05) (xy 287.02 146.05) (xy 290.83 149.86) (xy 290.83 193.04) (xy 289.56 194.31) (xy 223.52 194.31)
+				(xy 223.52 149.86)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+				(color 101 62 255 1)
+			)
+			(fill
+				(type none)
+			)
+			(uuid "622d7e3b-fcc1-4183-80b3-a105610cd3b5")
+		)
+	)
 	(symbol
 		(lib_id "power:+3V3")
 		(at 240.03 137.16 90)
@@ -837,84 +838,6 @@
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8"
 					(reference "#PWR017")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 299.72 181.61 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "172254a1-b740-48e6-b834-1611b8fef4c0")
-		(property "Reference" "#PWR04"
-			(at 299.72 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "3V3AO"
-			(at 299.72 176.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 299.72 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 299.72 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 299.72 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b1f01858-77ab-40ae-bdf1-20d493c835a3")
-		)
-		(instances
-			(project "pinbot-cm5"
-				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8"
-					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -2468,16 +2391,6 @@
 		(pin "{D_PWR}" bidirectional
 			(at 314.96 196.85 180)
 			(uuid "9954e225-579b-4cf2-b5b7-3388d62e94ad")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "3V3" input
-			(at 314.96 184.15 180)
-			(uuid "7cb639d2-3966-482a-a51b-71990156eb34")
 			(effects
 				(font
 					(size 1.27 1.27)
