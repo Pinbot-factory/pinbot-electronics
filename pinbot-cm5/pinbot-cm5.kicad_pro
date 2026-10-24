@@ -148,7 +148,7 @@
         "max_error": 0.005,
         "min_clearance": 0.125,
         "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.01,
+        "min_copper_edge_clearance": 0.4,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.19,
         "min_hole_to_hole": 0.24,
@@ -161,7 +161,7 @@
         "min_through_hole_diameter": 0.2,
         "min_track_width": 0.1,
         "min_via_annular_width": 0.1,
-        "min_via_diameter": 0.45,
+        "min_via_diameter": 0.4,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
       },
@@ -545,14 +545,14 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.1,
+        "clearance": 0.2,
         "diff_pair_gap": 0.2,
         "diff_pair_width": 0.11,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
         "name": "100R",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "pcb_color": "rgb(30, 28, 255)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.1,
@@ -562,15 +562,24 @@
         "wire_width": 6
       },
       {
-        "bus_width": 12,
         "clearance": 0.1,
+        "name": "50R",
+        "pcb_color": "rgb(14, 249, 255)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.138,
+        "tuning_profile": ""
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
         "diff_pair_gap": 0.2,
         "diff_pair_width": 0.14,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
         "name": "90R",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "pcb_color": "rgb(226, 45, 255)",
         "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.1,
@@ -583,7 +592,9 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
+    "net_colors": {
+      "5V": "rgb(255, 238, 18)"
+    },
     "netclass_assignments": {
       "/2 USBA/1.D_N": [
         "90R"
@@ -632,6 +643,69 @@
       ],
       "/USB-C gadget/USB2_IN_P": [
         "90R"
+      ],
+      "/pinbot-cm5-HDMI/HDMI0_CK_N": [
+        "100R"
+      ],
+      "/pinbot-cm5-HDMI/HDMI0_CK_P": [
+        "100R"
+      ],
+      "/pinbot-cm5-HDMI/HDMI0_D0_N": [
+        "100R"
+      ],
+      "/pinbot-cm5-HDMI/HDMI0_D0_P": [
+        "100R"
+      ],
+      "/pinbot-cm5-HDMI/HDMI0_D1_N": [
+        "100R"
+      ],
+      "/pinbot-cm5-HDMI/HDMI0_D1_P": [
+        "100R"
+      ],
+      "/pinbot-cm5-HDMI/HDMI0_D2_N": [
+        "100R"
+      ],
+      "/pinbot-cm5-HDMI/HDMI0_D2_P": [
+        "100R"
+      ],
+      "/pinbot-cm5-host/MicroSD/SD_CLK": [
+        "50R"
+      ],
+      "/pinbot-cm5-host/MicroSD/SD_CMD": [
+        "50R"
+      ],
+      "/pinbot-cm5-host/MicroSD/SD_DAT0": [
+        "50R"
+      ],
+      "/pinbot-cm5-host/MicroSD/SD_DAT1": [
+        "50R"
+      ],
+      "/pinbot-cm5-host/MicroSD/SD_DAT2": [
+        "50R"
+      ],
+      "/pinbot-cm5-host/MicroSD/SD_DAT3": [
+        "50R"
+      ],
+      "/pinbot-cm5-host/MicroSD/{MicroSD}": [
+        "50R"
+      ],
+      "Net-(FL1-CLK_EX)": [
+        "50R"
+      ],
+      "Net-(FL1-CMD_EX)": [
+        "50R"
+      ],
+      "Net-(FL1-DAT0_EX)": [
+        "50R"
+      ],
+      "Net-(FL1-DAT1_EX)": [
+        "50R"
+      ],
+      "Net-(FL1-DAT2_EX)": [
+        "50R"
+      ],
+      "Net-(FL1-DAT3_EX)": [
+        "50R"
       ]
     },
     "netclass_patterns": [
@@ -821,7 +895,7 @@
         "uuid": "45057a52-e3ca-4978-b07c-4cc0ba527cf8"
       }
     ],
-    "used_designators": "#PWR1-5,#PWR9-10,#PWR12-13,#PWR15-19,#PWR27,#PWR30,#PWR47,#PWR181,#PWR246-247,#PWR4131-4135,#PWR4162-4167,#PWR9005,#PWR9034-9036,#PWR9055,BT1,C6,C8,C15-19,C317-318,FID1-2,H1-11,J1-2,J10,J13,J17,J19,L1-2,R11-12,R24,R29,R68,R73-75,R164-166,R317-319,SW1-2,TP1,TP8-11,TP50-52,TP54,U7,USB1",
+    "used_designators": "#PWR1-5,#PWR9-10,#PWR12-13,#PWR15-19,#PWR27,#PWR30,#PWR47,#PWR181,#PWR246-247,#PWR4131-4135,#PWR4162-4167,#PWR4182,#PWR6106-6110,#PWR9005,#PWR9034-9036,#PWR9051-9053,#PWR9055-9058,BT1,C6,C8,C15-19,C317-318,D51-57,FID1-2,H1-11,J1-2,J10,J13,J17,J19,L1-2,R11-12,R24,R29,R43,R68,R73-75,R164-166,R172-174,R317-323,SW1-2,TP1,TP8-11,TP50-52,TP54,U7,USB1",
     "variants": []
   },
   "sheets": [

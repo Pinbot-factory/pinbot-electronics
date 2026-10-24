@@ -2590,6 +2590,12 @@
 		(uuid "39b19c3a-93cc-4f96-bf13-fee9c8e4ef5b")
 	)
 	(junction
+		(at 107.95 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4559c2df-f365-415f-af20-23f500e1c20a")
+	)
+	(junction
 		(at 189.23 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3343,6 +3349,16 @@
 	)
 	(wire
 		(pts
+			(xy 107.95 66.04) (xy 143.51 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7adcbb5b-483c-481a-b452-94da77bc70bc")
+	)
+	(wire
+		(pts
 			(xy 69.85 50.8) (xy 57.15 50.8)
 		)
 		(stroke
@@ -3803,7 +3819,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 66.04) (xy 143.51 66.04)
+			(xy 69.85 66.04) (xy 107.95 66.04)
 		)
 		(stroke
 			(width 0)
@@ -5522,6 +5538,85 @@
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2/0b6a642a-8f84-457b-9c72-78c0b1249811"
 					(reference "#PWR7004")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 107.95 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "647100e7-e6aa-4d65-88b3-c258866cc5e2")
+		(property "Reference" "TP8"
+			(at 110.49 61.4679 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "EF_EN"
+			(at 110.49 64.0079 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 113.03 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 113.03 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 107.95 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "165a9fb0-c8de-492e-a979-62e51e92f71c")
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2/0b6a642a-8f84-457b-9c72-78c0b1249811"
+					(reference "TP8")
 					(unit 1)
 				)
 			)

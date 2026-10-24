@@ -166,13 +166,19 @@
 		(uuid "8645c144-2288-4190-8b1c-d348392e1d9b")
 	)
 	(junction
+		(at 227.33 161.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4ab562e4-2919-45b5-84bc-9025c4caf643")
+	)
+	(junction
 		(at 294.64 240.03)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "65abb3de-6895-4d2a-8813-9a3fc9cdd37a")
 	)
 	(junction
-		(at 220.98 134.62)
+		(at 223.52 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "68941bb3-9300-4fdd-b668-d84285b40724")
@@ -315,7 +321,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 134.62) (xy 220.98 148.59)
+			(xy 223.52 134.62) (xy 223.52 157.48)
 		)
 		(stroke
 			(width 0)
@@ -365,7 +371,17 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 148.59) (xy 187.96 153.67)
+			(xy 227.33 139.7) (xy 227.33 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "580af92c-8be5-46b0-b41e-909ff42f7fe6")
+	)
+	(wire
+		(pts
+			(xy 212.09 157.48) (xy 223.52 157.48)
 		)
 		(stroke
 			(width 0)
@@ -475,7 +491,7 @@
 	)
 	(bus
 		(pts
-			(xy 124.46 240.03) (xy 147.32 240.03)
+			(xy 124.46 242.57) (xy 132.08 242.57)
 		)
 		(stroke
 			(width 0)
@@ -515,7 +531,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 161.29) (xy 240.03 161.29)
+			(xy 212.09 161.29) (xy 227.33 161.29)
 		)
 		(stroke
 			(width 0)
@@ -525,23 +541,13 @@
 	)
 	(bus
 		(pts
-			(xy 294.64 240.03) (xy 294.64 252.73)
+			(xy 294.64 240.03) (xy 294.64 250.19)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "a7c3dec3-fa47-422a-aa0d-028b33233b12")
-	)
-	(wire
-		(pts
-			(xy 220.98 148.59) (xy 187.96 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a80f227b-2524-48c3-b322-3c2b1ae07db7")
 	)
 	(wire
 		(pts
@@ -583,6 +589,16 @@
 		)
 		(uuid "c51e9db6-3b67-49a2-9e1c-0cbf150d88b8")
 	)
+	(wire
+		(pts
+			(xy 227.33 161.29) (xy 240.03 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cce489f1-1671-4179-9c62-dbba4cb11ae3")
+	)
 	(bus
 		(pts
 			(xy 143.51 173.99) (xy 160.02 173.99)
@@ -605,7 +621,7 @@
 	)
 	(bus
 		(pts
-			(xy 147.32 252.73) (xy 294.64 252.73)
+			(xy 132.08 250.19) (xy 294.64 250.19)
 		)
 		(stroke
 			(width 0)
@@ -665,7 +681,7 @@
 	)
 	(bus
 		(pts
-			(xy 147.32 240.03) (xy 147.32 252.73)
+			(xy 132.08 242.57) (xy 132.08 250.19)
 		)
 		(stroke
 			(width 0)
@@ -682,6 +698,16 @@
 			(type default)
 		)
 		(uuid "e5192c9d-0d50-4fb3-8f15-4ea2de201aa0")
+	)
+	(wire
+		(pts
+			(xy 213.36 139.7) (xy 227.33 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6e4ac3f-00f9-41ed-91d8-297d061f71ca")
 	)
 	(wire
 		(pts
@@ -1215,8 +1241,8 @@
 		)
 	)
 	(sheet
-		(at 160.02 38.1)
-		(size 53.34 103.505)
+		(at 160.02 52.07)
+		(size 53.34 91.44)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1231,7 +1257,7 @@
 		)
 		(uuid "221f15d0-f971-4383-b08e-d349f5322bda")
 		(property "Sheetname" "pinbot-cm5-host"
-			(at 160.02 37.3884 0)
+			(at 160.02 51.3584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1242,7 +1268,7 @@
 			)
 		)
 		(property "Sheetfile" "pinbot-cm5-host.kicad_sch"
-			(at 160.02 142.1896 0)
+			(at 160.02 144.0946 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1282,34 +1308,14 @@
 				(justify right)
 			)
 		)
-		(pin "SCL0" output
-			(at 213.36 102.87 0)
-			(uuid "1b2c7b65-6369-4c9c-9186-0c33192e824f")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "SDA0" bidirectional
-			(at 213.36 106.68 0)
-			(uuid "e8e7fed4-baa9-40be-b06e-29bc8252cc50")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "VBUS_EN" output
-			(at 160.02 100.33 180)
+			(at 213.36 139.7 0)
 			(uuid "8fed3088-ba63-4a47-9b46-845e5886451c")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(pin "{ETH}" bidirectional
@@ -1330,46 +1336,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-		(pin "USB_OTG_ID" input
-			(at 160.02 110.49 180)
-			(uuid "d5530c37-0cb0-4717-bcdf-4313c54c917a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "CAM_GPIO0" output
-			(at 160.02 123.19 180)
-			(uuid "8936cefe-359f-4e38-8023-a97234422ccb")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "CAM_GPIO1" output
-			(at 160.02 125.73 180)
-			(uuid "4306cc74-cb41-4ea2-a505-2be4c7345d43")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "SD_PWR_ON" output
-			(at 160.02 115.57 180)
-			(uuid "e5f15946-99ad-4d2b-9d6f-43591ff66b10")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 		(pin "3V3_CM5" input
@@ -1603,7 +1569,7 @@
 			)
 		)
 		(pin "{D_PWR}" output
-			(at 124.46 240.03 0)
+			(at 124.46 242.57 0)
 			(uuid "5dcf0a99-040c-4c57-a1b5-f1ed93c746e7")
 			(effects
 				(font
@@ -2109,7 +2075,7 @@
 			)
 		)
 		(pin "CM5_3V3" input
-			(at 187.96 153.67 90)
+			(at 212.09 157.48 0)
 			(uuid "de1c7d58-b40c-4a54-8308-3b37b9c83970")
 			(effects
 				(font
