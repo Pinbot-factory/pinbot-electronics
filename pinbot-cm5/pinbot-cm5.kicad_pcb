@@ -17817,14 +17817,6 @@
 		(path "/97830544-5950-423e-b312-8fc5c82e5b23/62fcf7bd-db62-4f58-8599-8c3659d6bfc1")
 		(sheetname "/USB-C gadget/")
 		(sheetfile "pinbot-cm5-USB-C ctrl.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "A8" "B8" "A4" "A9" "B4" "B9" "A5" "B5" "A7" "B7" "A6" "B6" "SH1"
-					"SH2" "A1" "A12" "B1" "B12"
-				)
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18196,13 +18188,13 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/lib/3dmodels/USB-SMD_HC-TYPE-C-16P-FLS7.2-5A-11.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.22 1.66 2.7)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
@@ -23249,14 +23241,6 @@
 		(path "/494a200d-bd4e-43b6-88a4-8c39f75dc67b/d9598cc4-0fd0-4ee5-abd0-56995ce5d1c7")
 		(sheetname "/USB-C power/")
 		(sheetfile "pinbot-cm5-USB power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "A8" "B8" "A4" "A9" "B4" "B9" "A5" "B5" "A7" "B7" "A6" "B6" "SH1"
-					"SH2" "A1" "A12" "B1" "B12"
-				)
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23628,13 +23612,13 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/lib/3dmodels/USB-SMD_HC-TYPE-C-16P-FLS7.2-5A-11.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.22 1.66 2.7)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
