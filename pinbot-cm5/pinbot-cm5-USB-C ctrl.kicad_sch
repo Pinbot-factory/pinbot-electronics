@@ -429,649 +429,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "pinbot-cm5:HC-TYPE-C-16P-FLS7.2-5A-11"
-	(pin_names
-		(offset 1.016)
-	)
-	(exclude_from_sim no)
-	(in_bom yes)
-	(on_board yes)
-	(in_pos_files yes)
-	(duplicate_pin_numbers_are_jumpers no)
-	(property "Reference" "J"
-		(at 0 22.32 0)
-		(show_name no)
-		(do_not_autoplace no)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
-	(property "Value" "HC-TYPE-C-16P-FLS7.2-5A-11"
-		(at 0 -19.78 0)
-		(show_name no)
-		(do_not_autoplace no)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
-	(property "Footprint" "pinbot-cm5:USB-SMD_HC-TYPE-C-16P-FLS7.2-5A-11"
-		(at 0 0 0)
-		(show_name no)
-		(do_not_autoplace no)
-		(hide yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
-	(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/70bc4a1dab5c6e461810e57186015aca.pdf?productCode=C5379115"
-		(at 0 0 0)
-		(show_name no)
-		(do_not_autoplace no)
-		(hide yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
-	(property "Description" "USB Type-C receptacle, 16 contacts, 5A, side-mount SMD, center height 7.2mm"
-		(at 0 0 0)
-		(show_name no)
-		(do_not_autoplace no)
-		(hide yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
-	(property "LCSC" "C5379115"
-		(at 0 0 0)
-		(show_name no)
-		(do_not_autoplace no)
-		(hide yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
-	(property "Manufacturer" "HCTL"
-		(at 0 0 0)
-		(show_name no)
-		(do_not_autoplace no)
-		(hide yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
-	(property "Manufacturer Part" "HC-TYPE-C-16P-FLS7.2-5A-11"
-		(at 0 0 0)
-		(show_name no)
-		(do_not_autoplace no)
-		(hide yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
-	(property "ki_keywords" "USB Type-C C5379115 HCTL"
-		(at 0 0 0)
-		(show_name no)
-		(do_not_autoplace no)
-		(hide yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
-	(symbol "HC-TYPE-C-16P-FLS7.2-5A-11_0_1"
-		(rectangle
-			(start -11.43 17.78)
-			(end 10.16 -15.24)
-			(stroke
-				(width 0.254)
-				(type default)
-			)
-			(fill
-				(type background)
-			)
-		)
-		(polyline
-			(pts
-				(xy -8.89 -1.27) (xy -8.89 6.35)
-			)
-			(stroke
-				(width 0.508)
-				(type default)
-			)
-			(fill
-				(type none)
-			)
-		)
-		(rectangle
-			(start -7.62 -1.27)
-			(end -6.35 6.35)
-			(stroke
-				(width 0.254)
-				(type default)
-			)
-			(fill
-				(type outline)
-			)
-		)
-		(arc
-			(start -7.62 6.35)
-			(mid -6.985 6.9823)
-			(end -6.35 6.35)
-			(stroke
-				(width 0.254)
-				(type default)
-			)
-			(fill
-				(type none)
-			)
-		)
-		(arc
-			(start -7.62 6.35)
-			(mid -6.985 6.9823)
-			(end -6.35 6.35)
-			(stroke
-				(width 0.254)
-				(type default)
-			)
-			(fill
-				(type outline)
-			)
-		)
-		(arc
-			(start -8.89 6.35)
-			(mid -6.985 8.2467)
-			(end -5.08 6.35)
-			(stroke
-				(width 0.508)
-				(type default)
-			)
-			(fill
-				(type none)
-			)
-		)
-		(arc
-			(start -5.08 -1.27)
-			(mid -6.985 -3.1667)
-			(end -8.89 -1.27)
-			(stroke
-				(width 0.508)
-				(type default)
-			)
-			(fill
-				(type none)
-			)
-		)
-		(arc
-			(start -6.35 -1.27)
-			(mid -6.985 -1.9023)
-			(end -7.62 -1.27)
-			(stroke
-				(width 0.254)
-				(type default)
-			)
-			(fill
-				(type none)
-			)
-		)
-		(arc
-			(start -6.35 -1.27)
-			(mid -6.985 -1.9023)
-			(end -7.62 -1.27)
-			(stroke
-				(width 0.254)
-				(type default)
-			)
-			(fill
-				(type outline)
-			)
-		)
-		(polyline
-			(pts
-				(xy -5.08 6.35) (xy -5.08 -1.27)
-			)
-			(stroke
-				(width 0.508)
-				(type default)
-			)
-			(fill
-				(type none)
-			)
-		)
-		(circle
-			(center -2.54 3.683)
-			(radius 0.635)
-			(stroke
-				(width 0.254)
-				(type default)
-			)
-			(fill
-				(type outline)
-			)
-		)
-		(polyline
-			(pts
-				(xy -1.27 6.858) (xy 0 9.398) (xy 1.27 6.858) (xy -1.27 6.858)
-			)
-			(stroke
-				(width 0.254)
-				(type default)
-			)
-			(fill
-				(type outline)
-			)
-		)
-		(polyline
-			(pts
-				(xy 0 0.508) (xy 2.54 3.048) (xy 2.54 4.318)
-			)
-			(stroke
-				(width 0.508)
-				(type default)
-			)
-			(fill
-				(type none)
-			)
-		)
-		(polyline
-			(pts
-				(xy 0 -0.762) (xy -2.54 1.778) (xy -2.54 3.048)
-			)
-			(stroke
-				(width 0.508)
-				(type default)
-			)
-			(fill
-				(type none)
-			)
-		)
-		(polyline
-			(pts
-				(xy 0 -3.302) (xy 0 6.858)
-			)
-			(stroke
-				(width 0.508)
-				(type default)
-			)
-			(fill
-				(type none)
-			)
-		)
-		(circle
-			(center 0 -3.302)
-			(radius 1.27)
-			(stroke
-				(width 0)
-				(type default)
-			)
-			(fill
-				(type outline)
-			)
-		)
-		(rectangle
-			(start 1.905 4.318)
-			(end 3.175 5.588)
-			(stroke
-				(width 0.254)
-				(type default)
-			)
-			(fill
-				(type outline)
-			)
-		)
-		(pin power_in line
-			(at 12.7 -12.7 180)
-			(length 2.54)
-			(hide yes)
-			(name "GND"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(number "A1"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-		)
-		(pin unspecified line
-			(at 12.7 11.43 180)
-			(length 2.54)
-			(name "CC1"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(number "A5"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-		)
-		(pin unspecified line
-			(at 12.7 -2.54 180)
-			(length 2.54)
-			(name "DP1"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(number "A6"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-		)
-		(pin unspecified line
-			(at 12.7 5.08 180)
-			(length 2.54)
-			(name "DN1"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(number "A7"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-		)
-		(pin power_in line
-			(at 12.7 -12.7 180)
-			(length 2.54)
-			(hide yes)
-			(name "GND"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(number "A12"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-		)
-		(pin power_in line
-			(at 12.7 -12.7 180)
-			(length 2.54)
-			(name "GND"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(number "B1"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-		)
-		(pin unspecified line
-			(at 12.7 8.89 180)
-			(length 2.54)
-			(name "CC2"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(number "B5"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-		)
-		(pin unspecified line
-			(at 12.7 -5.08 180)
-			(length 2.54)
-			(name "DP2"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(number "B6"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-		)
-		(pin unspecified line
-			(at 12.7 2.54 180)
-			(length 2.54)
-			(name "DN2"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(number "B7"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-		)
-		(pin power_in line
-			(at 12.7 -12.7 180)
-			(length 2.54)
-			(hide yes)
-			(name "GND"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(number "B12"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-		)
-		(pin unspecified line
-			(at 12.7 -10.16 180)
-			(length 2.54)
-			(name "SH1"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(number "SH1"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-		)
-		(pin unspecified line
-			(at 12.7 -10.16 180)
-			(length 2.54)
-			(hide yes)
-			(name "SH2"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(number "SH2"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-		)
-		(pin passive line
-			(at -13.97 12.7 0)
-			(length 2.54)
-			(name "SBU1"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(number "A8"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-		)
-		(pin passive line
-			(at -13.97 10.16 0)
-			(length 2.54)
-			(name "SBU2"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(number "B8"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-		)
-	)
-	(symbol "HC-TYPE-C-16P-FLS7.2-5A-11_1_1"
-		(pin unspecified line
-			(at 12.7 15.24 180)
-			(length 2.54)
-			(hide yes)
-			(name "VB"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(number "A4"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-		)
-		(pin unspecified line
-			(at 12.7 15.24 180)
-			(length 2.54)
-			(hide yes)
-			(name "VB"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(number "A9"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-		)
-		(pin unspecified line
-			(at 12.7 15.24 180)
-			(length 2.54)
-			(name "VB"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(number "B4"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-		)
-		(pin unspecified line
-			(at 12.7 15.24 180)
-			(length 2.54)
-			(hide yes)
-			(name "VB"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(number "B9"
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-		)
-	)
-	(embedded_fonts no)
-)
-
 		(symbol "SamacSys_Parts:0685T6000-01"
 			(pin_names
 				(hide yes)
@@ -1424,6 +781,648 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "pinbot-cm5:HC-TYPE-C-16P-FLS7.2-5A-11"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 22.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "HC-TYPE-C-16P-FLS7.2-5A-11"
+				(at 0 -19.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "pinbot-cm5:USB-SMD_HC-TYPE-C-16P-FLS7.2-5A-11"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/70bc4a1dab5c6e461810e57186015aca.pdf?productCode=C5379115"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "USB Type-C receptacle, 16 contacts, 5A, side-mount SMD, center height 7.2mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C5379115"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "HCTL"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer Part" "HC-TYPE-C-16P-FLS7.2-5A-11"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "USB Type-C C5379115 HCTL"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "HC-TYPE-C-16P-FLS7.2-5A-11_0_1"
+				(rectangle
+					(start -11.43 17.78)
+					(end 10.16 -15.24)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -8.89 -1.27) (xy -8.89 6.35)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -7.62 -1.27)
+					(end -6.35 6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start -7.62 6.35)
+					(mid -6.985 6.9823)
+					(end -6.35 6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -7.62 6.35)
+					(mid -6.985 6.9823)
+					(end -6.35 6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start -8.89 6.35)
+					(mid -6.985 8.2467)
+					(end -5.08 6.35)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -5.08 -1.27)
+					(mid -6.985 -3.1667)
+					(end -8.89 -1.27)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -6.35 -1.27)
+					(mid -6.985 -1.9023)
+					(end -7.62 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -6.35 -1.27)
+					(mid -6.985 -1.9023)
+					(end -7.62 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 6.35) (xy -5.08 -1.27)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.54 3.683)
+					(radius 0.635)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 6.858) (xy 0 9.398) (xy 1.27 6.858) (xy -1.27 6.858)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.508) (xy 2.54 3.048) (xy 2.54 4.318)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.762) (xy -2.54 1.778) (xy -2.54 3.048)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -3.302) (xy 0 6.858)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -3.302)
+					(radius 1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 1.905 4.318)
+					(end 3.175 5.588)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin power_in line
+					(at 12.7 -12.7 180)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 12.7 11.43 180)
+					(length 2.54)
+					(name "CC1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 12.7 -2.54 180)
+					(length 2.54)
+					(name "DP1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 12.7 5.08 180)
+					(length 2.54)
+					(name "DN1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -13.97 12.7 0)
+					(length 2.54)
+					(name "SBU1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 12.7 -12.7 180)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 12.7 -12.7 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 12.7 8.89 180)
+					(length 2.54)
+					(name "CC2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 12.7 -5.08 180)
+					(length 2.54)
+					(name "DP2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 12.7 2.54 180)
+					(length 2.54)
+					(name "DN2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -13.97 10.16 0)
+					(length 2.54)
+					(name "SBU2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 12.7 -12.7 180)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 12.7 -10.16 180)
+					(length 2.54)
+					(name "SH1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "SH1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 12.7 -10.16 180)
+					(length 2.54)
+					(hide yes)
+					(name "SH2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "SH2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "HC-TYPE-C-16P-FLS7.2-5A-11_1_1"
+				(pin unspecified line
+					(at 12.7 15.24 180)
+					(length 2.54)
+					(hide yes)
+					(name "VB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 12.7 15.24 180)
+					(length 2.54)
+					(hide yes)
+					(name "VB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 12.7 15.24 180)
+					(length 2.54)
+					(name "VB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 12.7 15.24 180)
+					(length 2.54)
+					(hide yes)
+					(name "VB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -1568,6 +1567,12 @@
 		(uuid "0b635c5d-f74f-438f-a8ca-1a1267a35bb5")
 	)
 	(junction
+		(at 115.57 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "139964b7-a2ec-4e4a-b132-7fa1e1593ca8")
+	)
+	(junction
 		(at 76.2 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1609,6 +1614,14 @@
 		(color 0 0 0 0)
 		(uuid "ede42695-87da-4012-8531-fe74a16a5f3e")
 	)
+	(no_connect
+		(at 30.48 76.2)
+		(uuid "1a6acba1-8fce-4ed1-afd5-efac2ad3b5db")
+	)
+	(no_connect
+		(at 30.48 78.74)
+		(uuid "d71e66b7-f074-4f3a-b5b9-68fcfa22dbd5")
+	)
 	(bus_entry
 		(at 231.14 87.63)
 		(size -2.54 2.54)
@@ -1617,15 +1630,6 @@
 			(type default)
 		)
 		(uuid "50330de8-618c-4b99-8c12-22844ba8ebac")
-	)
-	(bus_entry
-		(at 231.14 82.55)
-		(size -2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "611efbd0-05ca-43d7-8f2b-c45266c296d6")
 	)
 	(bus_entry
 		(at 231.14 85.09)
@@ -1656,7 +1660,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 73.66) (xy 123.19 73.66)
+			(xy 114.3 73.66) (xy 115.57 73.66)
 		)
 		(stroke
 			(width 0)
@@ -1736,16 +1740,6 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 85.09) (xy 228.6 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4337ba5b-f40b-4f14-8185-6de9fa80b101")
-	)
-	(wire
-		(pts
 			(xy 118.11 91.44) (xy 191.77 91.44)
 		)
 		(stroke
@@ -1763,6 +1757,16 @@
 			(type default)
 		)
 		(uuid "52254171-cf08-4eef-8b62-d7bada484d6d")
+	)
+	(wire
+		(pts
+			(xy 115.57 73.66) (xy 123.19 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ac7c40c-1535-41cd-9397-e7ddbf5de5a1")
 	)
 	(wire
 		(pts
@@ -2053,16 +2057,6 @@
 			(justify right bottom)
 		)
 		(uuid "77cb5450-017e-4376-857c-d52dabd5a727")
-	)
-	(label "CG.VBUS"
-		(at 210.82 85.09 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7e8a2fe8-04b4-4a42-a943-1835d485df97")
 	)
 	(label "USB2_IN_N"
 		(at 97.79 86.36 180)
@@ -2558,8 +2552,8 @@
 		)
 	)
 	(symbol
-		(lib_id "pinbot-cm5:3V3_HUB")
-		(at 203.2 85.09 0)
+		(lib_id "pinbot-cm5:HC-TYPE-C-16P-FLS7.2-5A-11")
+		(at 44.45 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2567,9 +2561,30 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "5bcc8973-f46d-4141-97bd-97350e03a9ba")
-		(property "Reference" "#PWR04157"
-			(at 203.2 85.09 0)
+		(fields_autoplaced yes)
+		(uuid "62fcf7bd-db62-4f58-8599-8c3659d6bfc1")
+		(property "Reference" "J10"
+			(at 43.815 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "HC-TYPE-C-16P-FLS7.2-5A-11"
+			(at 43.815 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "pinbot-cm5:USB-SMD_HC-TYPE-C-16P-FLS7.2-5A-11"
+			(at 44.45 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2579,38 +2594,8 @@
 				)
 			)
 		)
-		(property "Value" "5V_USBC"
-			(at 203.2 81.28 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 203.2 85.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 203.2 85.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Sheet-local power net 3V3_HUB"
-			(at 203.2 85.09 0)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/70bc4a1dab5c6e461810e57186015aca.pdf?productCode=C5379115"
+			(at 44.45 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2620,184 +2605,113 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "caf030d3-5355-4b47-a9ce-3a8ab42e8141")
+		(property "Description" "USB Type-C receptacle, 16 contacts, 5A, side-mount SMD, center height 7.2mm"
+			(at 44.45 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5379115"
+			(at 44.45 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "HCTL"
+			(at 44.45 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "HC-TYPE-C-16P-FLS7.2-5A-11"
+			(at 44.45 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A6"
+			(uuid "2f6d02ba-e0d5-482f-abfd-7d4bbea8bb7d")
+		)
+		(pin "B6"
+			(uuid "87771e23-c42e-4d93-92d3-37f244873665")
+		)
+		(pin "B7"
+			(uuid "38f153ae-b97c-4af9-ac21-7487a298dc2b")
+		)
+		(pin "A5"
+			(uuid "498eae89-47f6-4bfb-aca7-f431b220a9db")
+		)
+		(pin "A4"
+			(uuid "1f7a2d87-59a3-4a51-a5be-32c6ba74d024")
+		)
+		(pin "A1"
+			(uuid "6e92c7a7-fe22-49ce-b439-931d388ba733")
+		)
+		(pin "A12"
+			(uuid "1f2ca740-fc98-4667-b69a-fdee5c186126")
+		)
+		(pin "B9"
+			(uuid "6ca55dcc-86c0-4912-8738-faac51bc41bb")
+		)
+		(pin "SH1"
+			(uuid "9f33ab57-dd24-4e46-9639-aec5ea076a35")
+		)
+		(pin "B5"
+			(uuid "586c3b07-d7fd-4e49-81bc-bb858acab319")
+		)
+		(pin "A9"
+			(uuid "05e8cd49-1712-4111-96d0-cc22d830dba4")
+		)
+		(pin "A7"
+			(uuid "edd5470a-21f7-424f-9d17-d6e40347696d")
+		)
+		(pin "B1"
+			(uuid "90783423-8f1e-4bc6-b820-b6d2c54d2e22")
+		)
+		(pin "B4"
+			(uuid "6fd15591-53d4-4b17-8852-fcf4d1b42bd8")
+		)
+		(pin "B12"
+			(uuid "64fa4282-78b8-4fca-943d-3be62fe80b53")
+		)
+		(pin "SH2"
+			(uuid "c0456094-f552-427b-82b2-4a8f23cfa1d3")
+		)
+		(pin "A8"
+			(uuid "b457d36e-cece-434e-99e1-8c22ef97e37b")
+		)
+		(pin "B8"
+			(uuid "4eac3ae8-e74e-4832-89ea-c39f4d84556d")
 		)
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/97830544-5950-423e-b312-8fc5c82e5b23"
-					(reference "#PWR04157")
+					(reference "J10")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(symbol
-	(lib_id "pinbot-cm5:HC-TYPE-C-16P-FLS7.2-5A-11")
-	(at 44.45 88.9 0)
-	(unit 1)
-	(body_style 1)
-	(exclude_from_sim no)
-	(in_bom yes)
-	(on_board yes)
-	(in_pos_files yes)
-	(dnp no)
-	(fields_autoplaced yes)
-	(uuid "62fcf7bd-db62-4f58-8599-8c3659d6bfc1")
-	(property "Reference" "J10"
-		(at 43.815 66.04 0)
-		(show_name no)
-		(do_not_autoplace no)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
-	(property "Value" "HC-TYPE-C-16P-FLS7.2-5A-11"
-		(at 43.815 68.58 0)
-		(show_name no)
-		(do_not_autoplace no)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
-	(property "Footprint" "pinbot-cm5:USB-SMD_HC-TYPE-C-16P-FLS7.2-5A-11"
-		(at 44.45 88.9 0)
-		(hide yes)
-		(show_name no)
-		(do_not_autoplace no)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
-	(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/70bc4a1dab5c6e461810e57186015aca.pdf?productCode=C5379115"
-		(at 44.45 88.9 0)
-		(hide yes)
-		(show_name no)
-		(do_not_autoplace no)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
-	(property "Description" "USB Type-C receptacle, 16 contacts, 5A, side-mount SMD, center height 7.2mm"
-		(at 44.45 88.9 0)
-		(hide yes)
-		(show_name no)
-		(do_not_autoplace no)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
-	(property "LCSC" "C5379115"
-		(at 44.45 88.9 0)
-		(hide yes)
-		(show_name no)
-		(do_not_autoplace no)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
-	(property "Manufacturer" "HCTL"
-		(at 44.45 88.9 0)
-		(hide yes)
-		(show_name no)
-		(do_not_autoplace no)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
-	(property "Manufacturer Part" "HC-TYPE-C-16P-FLS7.2-5A-11"
-		(at 44.45 88.9 0)
-		(hide yes)
-		(show_name no)
-		(do_not_autoplace no)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
-	(pin "A6"
-		(uuid "2f6d02ba-e0d5-482f-abfd-7d4bbea8bb7d")
-	)
-	(pin "B6"
-		(uuid "87771e23-c42e-4d93-92d3-37f244873665")
-	)
-	(pin "B7"
-		(uuid "38f153ae-b97c-4af9-ac21-7487a298dc2b")
-	)
-	(pin "A5"
-		(uuid "498eae89-47f6-4bfb-aca7-f431b220a9db")
-	)
-	(pin "A4"
-		(uuid "1f7a2d87-59a3-4a51-a5be-32c6ba74d024")
-	)
-	(pin "A1"
-		(uuid "6e92c7a7-fe22-49ce-b439-931d388ba733")
-	)
-	(pin "A12"
-		(uuid "1f2ca740-fc98-4667-b69a-fdee5c186126")
-	)
-	(pin "B9"
-		(uuid "6ca55dcc-86c0-4912-8738-faac51bc41bb")
-	)
-	(pin "SH1"
-		(uuid "9f33ab57-dd24-4e46-9639-aec5ea076a35")
-	)
-	(pin "B5"
-		(uuid "586c3b07-d7fd-4e49-81bc-bb858acab319")
-	)
-	(pin "A9"
-		(uuid "05e8cd49-1712-4111-96d0-cc22d830dba4")
-	)
-	(pin "A7"
-		(uuid "edd5470a-21f7-424f-9d17-d6e40347696d")
-	)
-	(pin "B1"
-		(uuid "90783423-8f1e-4bc6-b820-b6d2c54d2e22")
-	)
-	(pin "B4"
-		(uuid "6fd15591-53d4-4b17-8852-fcf4d1b42bd8")
-	)
-	(pin "B12"
-		(uuid "64fa4282-78b8-4fca-943d-3be62fe80b53")
-	)
-	(pin "SH2"
-		(uuid "c0456094-f552-427b-82b2-4a8f23cfa1d3")
-	)
-	(instances
-		(project "pinbot-cm5"
-			(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/97830544-5950-423e-b312-8fc5c82e5b23"
-				(reference "J10")
-				(unit 1)
-			)
-		)
-	)
-	(pin "A8"
-		(uuid "b457d36e-cece-434e-99e1-8c22ef97e37b")
-	)
-	(pin "B8"
-		(uuid "4eac3ae8-e74e-4832-89ea-c39f4d84556d")
-	)
-)
-
-(no_connect (at 30.48 76.2) (uuid "1a6acba1-8fce-4ed1-afd5-efac2ad3b5db"))
-
-(no_connect (at 30.48 78.74) (uuid "d71e66b7-f074-4f3a-b5b9-68fcfa22dbd5"))
-
 	(symbol
 		(lib_id "Device:C")
 		(at 101.6 102.87 0)
@@ -3399,6 +3313,172 @@
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/97830544-5950-423e-b312-8fc5c82e5b23"
 					(reference "F2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 115.57 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bceec5a7-404c-4f9d-9500-a0073283c674")
+		(property "Reference" "TP10"
+			(at 113.284 65.786 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5VCG"
+			(at 113.284 68.072 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 120.65 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 120.65 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 115.57 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field4" "nf"
+			(at 115.57 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field5" "nf"
+			(at 115.57 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "nf"
+			(at 115.57 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "nf"
+			(at 115.57 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "Test point"
+			(at 115.57 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer part number" ""
+			(at 115.57 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 115.57 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 115.57 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f57e72f7-c7f7-4758-a278-249573ad6d06")
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/97830544-5950-423e-b312-8fc5c82e5b23"
+					(reference "TP10")
 					(unit 1)
 				)
 			)

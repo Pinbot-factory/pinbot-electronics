@@ -4675,6 +4675,74 @@
 		)
 		(uuid "dbad7c1c-e1e9-427a-8c2f-d7351787c757")
 	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape dot)
+		(at 59.69 134.62 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6999574c-a5a6-4b15-8761-f95fdc62ae27")
+		(property "Netclass" "90R"
+			(at 62.23 133.9215 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -62.23 7.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape dot)
+		(at 59.69 132.08 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c7a55447-9097-4cb7-879e-7d97f8c09a25")
+		(property "Netclass" "90R"
+			(at 62.23 131.3815 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -62.23 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 149.86 193.04 0)
@@ -9070,7 +9138,7 @@
 			)
 		)
 		(property "Value" "3V3_HUB"
-			(at 63.5 137.16 0)
+			(at 67.31 136.906 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
