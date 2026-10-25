@@ -3958,4 +3958,648 @@
 		)
 		(embedded_fonts no)
 	)
+
+(symbol "HC-TYPE-C-16P-FLS7.2-5A-11"
+	(pin_names
+		(offset 1.016)
+	)
+	(exclude_from_sim no)
+	(in_bom yes)
+	(on_board yes)
+	(in_pos_files yes)
+	(duplicate_pin_numbers_are_jumpers no)
+	(property "Reference" "J"
+		(at 0 22.32 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "HC-TYPE-C-16P-FLS7.2-5A-11"
+		(at 0 -19.78 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Footprint" "pinbot-cm5:USB-SMD_HC-TYPE-C-16P-FLS7.2-5A-11"
+		(at 0 0 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(hide yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/70bc4a1dab5c6e461810e57186015aca.pdf?productCode=C5379115"
+		(at 0 0 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(hide yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "USB Type-C receptacle, 16 contacts, 5A, side-mount SMD, center height 7.2mm"
+		(at 0 0 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(hide yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC" "C5379115"
+		(at 0 0 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(hide yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Manufacturer" "HCTL"
+		(at 0 0 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(hide yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Manufacturer Part" "HC-TYPE-C-16P-FLS7.2-5A-11"
+		(at 0 0 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(hide yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "ki_keywords" "USB Type-C C5379115 HCTL"
+		(at 0 0 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(hide yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(symbol "HC-TYPE-C-16P-FLS7.2-5A-11_0_1"
+		(rectangle
+			(start -11.43 17.78)
+			(end 10.16 -15.24)
+			(stroke
+				(width 0.254)
+				(type default)
+			)
+			(fill
+				(type background)
+			)
+		)
+		(polyline
+			(pts
+				(xy -8.89 -1.27) (xy -8.89 6.35)
+			)
+			(stroke
+				(width 0.508)
+				(type default)
+			)
+			(fill
+				(type none)
+			)
+		)
+		(rectangle
+			(start -7.62 -1.27)
+			(end -6.35 6.35)
+			(stroke
+				(width 0.254)
+				(type default)
+			)
+			(fill
+				(type outline)
+			)
+		)
+		(arc
+			(start -7.62 6.35)
+			(mid -6.985 6.9823)
+			(end -6.35 6.35)
+			(stroke
+				(width 0.254)
+				(type default)
+			)
+			(fill
+				(type none)
+			)
+		)
+		(arc
+			(start -7.62 6.35)
+			(mid -6.985 6.9823)
+			(end -6.35 6.35)
+			(stroke
+				(width 0.254)
+				(type default)
+			)
+			(fill
+				(type outline)
+			)
+		)
+		(arc
+			(start -8.89 6.35)
+			(mid -6.985 8.2467)
+			(end -5.08 6.35)
+			(stroke
+				(width 0.508)
+				(type default)
+			)
+			(fill
+				(type none)
+			)
+		)
+		(arc
+			(start -5.08 -1.27)
+			(mid -6.985 -3.1667)
+			(end -8.89 -1.27)
+			(stroke
+				(width 0.508)
+				(type default)
+			)
+			(fill
+				(type none)
+			)
+		)
+		(arc
+			(start -6.35 -1.27)
+			(mid -6.985 -1.9023)
+			(end -7.62 -1.27)
+			(stroke
+				(width 0.254)
+				(type default)
+			)
+			(fill
+				(type none)
+			)
+		)
+		(arc
+			(start -6.35 -1.27)
+			(mid -6.985 -1.9023)
+			(end -7.62 -1.27)
+			(stroke
+				(width 0.254)
+				(type default)
+			)
+			(fill
+				(type outline)
+			)
+		)
+		(polyline
+			(pts
+				(xy -5.08 6.35) (xy -5.08 -1.27)
+			)
+			(stroke
+				(width 0.508)
+				(type default)
+			)
+			(fill
+				(type none)
+			)
+		)
+		(circle
+			(center -2.54 3.683)
+			(radius 0.635)
+			(stroke
+				(width 0.254)
+				(type default)
+			)
+			(fill
+				(type outline)
+			)
+		)
+		(polyline
+			(pts
+				(xy -1.27 6.858) (xy 0 9.398) (xy 1.27 6.858) (xy -1.27 6.858)
+			)
+			(stroke
+				(width 0.254)
+				(type default)
+			)
+			(fill
+				(type outline)
+			)
+		)
+		(polyline
+			(pts
+				(xy 0 0.508) (xy 2.54 3.048) (xy 2.54 4.318)
+			)
+			(stroke
+				(width 0.508)
+				(type default)
+			)
+			(fill
+				(type none)
+			)
+		)
+		(polyline
+			(pts
+				(xy 0 -0.762) (xy -2.54 1.778) (xy -2.54 3.048)
+			)
+			(stroke
+				(width 0.508)
+				(type default)
+			)
+			(fill
+				(type none)
+			)
+		)
+		(polyline
+			(pts
+				(xy 0 -3.302) (xy 0 6.858)
+			)
+			(stroke
+				(width 0.508)
+				(type default)
+			)
+			(fill
+				(type none)
+			)
+		)
+		(circle
+			(center 0 -3.302)
+			(radius 1.27)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill
+				(type outline)
+			)
+		)
+		(rectangle
+			(start 1.905 4.318)
+			(end 3.175 5.588)
+			(stroke
+				(width 0.254)
+				(type default)
+			)
+			(fill
+				(type outline)
+			)
+		)
+		(pin power_in line
+			(at 12.7 -12.7 180)
+			(length 2.54)
+			(hide yes)
+			(name "GND"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(number "A1"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+		)
+		(pin unspecified line
+			(at 12.7 11.43 180)
+			(length 2.54)
+			(name "CC1"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(number "A5"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+		)
+		(pin unspecified line
+			(at 12.7 -2.54 180)
+			(length 2.54)
+			(name "DP1"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(number "A6"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+		)
+		(pin unspecified line
+			(at 12.7 5.08 180)
+			(length 2.54)
+			(name "DN1"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(number "A7"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+		)
+		(pin power_in line
+			(at 12.7 -12.7 180)
+			(length 2.54)
+			(hide yes)
+			(name "GND"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(number "A12"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+		)
+		(pin power_in line
+			(at 12.7 -12.7 180)
+			(length 2.54)
+			(name "GND"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(number "B1"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+		)
+		(pin unspecified line
+			(at 12.7 8.89 180)
+			(length 2.54)
+			(name "CC2"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(number "B5"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+		)
+		(pin unspecified line
+			(at 12.7 -5.08 180)
+			(length 2.54)
+			(name "DP2"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(number "B6"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+		)
+		(pin unspecified line
+			(at 12.7 2.54 180)
+			(length 2.54)
+			(name "DN2"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(number "B7"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+		)
+		(pin power_in line
+			(at 12.7 -12.7 180)
+			(length 2.54)
+			(hide yes)
+			(name "GND"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(number "B12"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+		)
+		(pin unspecified line
+			(at 12.7 -10.16 180)
+			(length 2.54)
+			(name "SH1"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(number "SH1"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+		)
+		(pin unspecified line
+			(at 12.7 -10.16 180)
+			(length 2.54)
+			(hide yes)
+			(name "SH2"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(number "SH2"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+		)
+		(pin passive line
+			(at -13.97 12.7 0)
+			(length 2.54)
+			(name "SBU1"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(number "A8"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+		)
+		(pin passive line
+			(at -13.97 10.16 0)
+			(length 2.54)
+			(name "SBU2"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(number "B8"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+		)
+	)
+	(symbol "HC-TYPE-C-16P-FLS7.2-5A-11_1_1"
+		(pin unspecified line
+			(at 12.7 15.24 180)
+			(length 2.54)
+			(hide yes)
+			(name "VB"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(number "A4"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+		)
+		(pin unspecified line
+			(at 12.7 15.24 180)
+			(length 2.54)
+			(hide yes)
+			(name "VB"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(number "A9"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+		)
+		(pin unspecified line
+			(at 12.7 15.24 180)
+			(length 2.54)
+			(name "VB"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(number "B4"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+		)
+		(pin unspecified line
+			(at 12.7 15.24 180)
+			(length 2.54)
+			(hide yes)
+			(name "VB"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(number "B9"
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+		)
+	)
+	(embedded_fonts no)
+)
+
 )
