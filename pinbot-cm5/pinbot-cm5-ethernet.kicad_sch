@@ -1501,8 +1501,8 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+5V"
-			(power global)
+		(symbol "pinbot-cm5:3V3_HUB"
+			(power local)
 			(pin_numbers
 				(hide yes)
 			)
@@ -1526,7 +1526,7 @@
 					)
 				)
 			)
-			(property "Value" "+5V"
+			(property "Value" "3V3_HUB"
 				(at 0 3.556 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1558,7 +1558,7 @@
 					)
 				)
 			)
-			(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(property "Description" "Sheet-local power net 3V3_HUB"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1580,7 +1580,7 @@
 					)
 				)
 			)
-			(symbol "+5V_0_1"
+			(symbol "3V3_HUB_0_1"
 				(polyline
 					(pts
 						(xy -0.762 1.27) (xy 0 2.54)
@@ -1618,7 +1618,7 @@
 					)
 				)
 			)
-			(symbol "+5V_1_1"
+			(symbol "3V3_HUB_1_1"
 				(pin power_in line
 					(at 0 0 90)
 					(length 0)
@@ -2077,6 +2077,16 @@
 			(type default)
 		)
 		(uuid "37ce1705-8b3a-4c7f-b006-4c03e44b869e")
+	)
+	(wire
+		(pts
+			(xy 109.22 64.77) (xy 120.65 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3da620b1-4419-4c9b-9c79-10a4cb1d6410")
 	)
 	(wire
 		(pts
@@ -2687,6 +2697,17 @@
 			(justify right bottom)
 		)
 		(uuid "f6df14fb-1e1c-4893-bad5-494923bd5c7d")
+	)
+	(hierarchical_label "3V3"
+		(shape input)
+		(at 109.22 64.77 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c8331f9f-61f1-4017-bef8-ed17bab64b25")
 	)
 	(hierarchical_label "{ETH}"
 		(shape bidirectional)
@@ -3585,6 +3606,81 @@
 		)
 	)
 	(symbol
+		(lib_id "pinbot-cm5:3V3_HUB")
+		(at 198.12 80.01 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "79752edb-b4c9-485d-8088-67fb381a8f3d")
+		(property "Reference" "#PWR04157"
+			(at 198.12 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3V3_ETH"
+			(at 198.12 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 198.12 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Sheet-local power net 3V3_HUB"
+			(at 198.12 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a93217bb-aaab-49c2-9d48-2db74aab20b7")
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/f202068e-3cbc-4e11-ac2c-7822312338f3"
+					(reference "#PWR04157")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 137.16 107.95 0)
 		(mirror y)
@@ -3663,6 +3759,81 @@
 		)
 	)
 	(symbol
+		(lib_id "pinbot-cm5:3V3_HUB")
+		(at 120.65 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "87c83536-060e-465c-bfe0-bd22d33ae4f0")
+		(property "Reference" "#PWR04166"
+			(at 120.65 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3V3_ETH"
+			(at 120.65 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 120.65 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 120.65 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Sheet-local power net 3V3_HUB"
+			(at 120.65 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9b238496-c90b-4a30-b3ad-afa21f2631fe")
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/f202068e-3cbc-4e11-ac2c-7822312338f3"
+					(reference "#PWR04166")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 170.18 66.04 0)
 		(mirror y)
@@ -3735,84 +3906,6 @@
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/f202068e-3cbc-4e11-ac2c-7822312338f3"
 					(reference "#PWR0171")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 198.12 80.01 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b6fc4067-8ff9-4619-be1d-74f4e1b3ab25")
-		(property "Reference" "#PWR0174"
-			(at 198.12 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "3V3"
-			(at 198.12 74.93 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 198.12 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 198.12 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 198.12 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "71007b10-0dab-46ea-b257-06b0e8d205b8")
-		)
-		(instances
-			(project "pinbot-cm5"
-				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/f202068e-3cbc-4e11-ac2c-7822312338f3"
-					(reference "#PWR0174")
 					(unit 1)
 				)
 			)

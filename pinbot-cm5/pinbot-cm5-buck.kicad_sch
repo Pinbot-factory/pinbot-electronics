@@ -2900,6 +2900,7 @@
 	(symbol
 		(lib_id "pinbot-cm5:CL10C151JB8NNNC")
 		(at 200.66 110.49 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2909,7 +2910,7 @@
 		(dnp no)
 		(uuid "0f80ff9d-08b0-438f-a97f-63ea697575da")
 		(property "Reference" "C168"
-			(at 203.2 109.22 0)
+			(at 198.12 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2920,7 +2921,7 @@
 			)
 		)
 		(property "Value" "150pF"
-			(at 203.2 111.76 0)
+			(at 198.12 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
