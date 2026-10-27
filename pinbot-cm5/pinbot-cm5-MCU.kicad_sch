@@ -15156,7 +15156,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 193.04 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -15167,7 +15167,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C82453.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C71631.html"
 			(at 193.04 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -15178,7 +15178,7 @@
 				)
 			)
 		)
-		(property "Description" "4.7uF 6.3V X5R 0402; Raspberry Pi reference VREG capacitor"
+		(property "Description" "4.7uF 6.3V X5R 0603 10%; VREG capacitor"
 			(at 193.04 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -15189,7 +15189,7 @@
 				)
 			)
 		)
-		(property "MP" "GRM155R60J475ME47D"
+		(property "MP" "GRM188R60J475KE19D"
 			(at 193.04 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -15222,7 +15222,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C82453"
+		(property "LCSC Part #" "C71631"
 			(at 193.04 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -16578,7 +16578,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 233.68 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -16589,7 +16589,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C82453.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C71631.html"
 			(at 233.68 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -16600,7 +16600,7 @@
 				)
 			)
 		)
-		(property "Description" "4.7uF 6.3V X5R 0402; Raspberry Pi reference VREG capacitor"
+		(property "Description" "4.7uF 6.3V X5R 0603 10%; VREG capacitor"
 			(at 233.68 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -16611,7 +16611,7 @@
 				)
 			)
 		)
-		(property "MP" "GRM155R60J475ME47D"
+		(property "MP" "GRM188R60J475KE19D"
 			(at 233.68 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -16644,7 +16644,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C82453"
+		(property "LCSC Part #" "C71631"
 			(at 233.68 49.53 0)
 			(hide yes)
 			(show_name no)
