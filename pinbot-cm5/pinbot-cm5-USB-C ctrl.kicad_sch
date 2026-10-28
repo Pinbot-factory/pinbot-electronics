@@ -2649,6 +2649,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C5379115"
+			(at 44.45 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "A6"
 			(uuid "2f6d02ba-e0d5-482f-abfd-7d4bbea8bb7d")
 		)

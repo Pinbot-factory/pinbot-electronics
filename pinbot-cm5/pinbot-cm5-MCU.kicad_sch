@@ -4430,7 +4430,7 @@
 	)
 	(text "TEST PADS"
 		(exclude_from_sim no)
-		(at 20.32 191.77 0)
+		(at 26.924 220.98 0)
 		(effects
 			(font
 				(size 1.6 1.6)
@@ -6037,16 +6037,6 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 138.43) (xy 379.73 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6f347272-a968-4d92-afb0-12f1b5ba9054")
-	)
-	(wire
-		(pts
 			(xy 123.19 213.36) (xy 123.19 217.17)
 		)
 		(stroke
@@ -6344,16 +6334,6 @@
 			(type default)
 		)
 		(uuid "91f61b8d-68c2-47cf-9331-2310c0c73945")
-	)
-	(wire
-		(pts
-			(xy 355.6 140.97) (xy 379.73 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "944250a9-def6-4ccd-abd3-21e466e8132b")
 	)
 	(wire
 		(pts
@@ -7975,16 +7955,6 @@
 		)
 		(uuid "6ca7d1a1-b472-461f-9970-de9c2a81cd83")
 	)
-	(label "TACHO"
-		(at 248.92 109.22 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "6d510ed0-8cac-41d2-801e-b2452d5b6bbc")
-	)
 	(label "GPIO31"
 		(at 246.38 149.86 180)
 		(effects
@@ -8475,16 +8445,6 @@
 		)
 		(uuid "e7401c15-e11d-406d-ac36-3fa817fbe701")
 	)
-	(label "PWM"
-		(at 248.92 106.68 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e842b08a-a06b-4438-849a-3c2e55b9da34")
-	)
 	(label "GPIO43"
 		(at 165.1 160.02 0)
 		(effects
@@ -8792,17 +8752,6 @@
 		)
 		(uuid "cc76f74e-45ee-497e-ba48-9ffab815a6b4")
 	)
-	(hierarchical_label "TACHO"
-		(shape input)
-		(at 379.73 140.97 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e5964aa8-2eac-4860-a79d-48c8c29aa3eb")
-	)
 	(hierarchical_label "3V3_EN"
 		(shape output)
 		(at 379.73 156.21 0)
@@ -8813,17 +8762,6 @@
 			(justify left bottom)
 		)
 		(uuid "f626b69c-2abb-4c88-9173-f8b06e144caf")
-	)
-	(hierarchical_label "PWM"
-		(shape output)
-		(at 379.73 138.43 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f6d0be2e-06ae-4928-8c63-5567c95789c1")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -13623,6 +13561,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 204.47 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "358dadd7-9f28-4780-891b-7ffa8311f044")
 		)
@@ -15233,6 +15182,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 193.04 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2595f2a9-3689-4e64-bf1e-122dc21440c9")
 		)
@@ -16655,6 +16615,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 233.68 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cecac237-3dab-4427-bb10-94134e922a11")
 		)
@@ -17414,6 +17385,17 @@
 			)
 		)
 		(property "Decouples" "U2.60"
+			(at 215.9 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 215.9 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -18759,129 +18741,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 355.6 134.62 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f22b3b5e-d83f-4383-b722-cc9091f94867")
-		(property "Reference" "R319"
-			(at 360.68 133.35 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 360.68 135.89 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 355.6 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C60490.html"
-			(at 355.6 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10k 1% 0402"
-			(at 355.6 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MP" "RC0402FR-0710KL"
-			(at 355.6 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MF" "Yageo"
-			(at 355.6 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Yageo"
-			(at 355.6 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C60490"
-			(at 355.6 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "48e0a582-82e2-4356-8d8b-eea74b696979")
-		)
-		(pin "2"
-			(uuid "cc388cdb-80ab-484d-8283-eb25edb933e0")
-		)
-		(instances
-			(project "pinbot-cm5"
-				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/b477999a-1ac1-4740-868f-1185419ebf9f"
-					(reference "R319")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "pinbot-cm5:3V3_MCU")
 		(at 355.6 101.6 0)
 		(unit 1)
@@ -19426,82 +19285,6 @@
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/b477999a-1ac1-4740-868f-1185419ebf9f"
 					(reference "#PWR9008")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "pinbot-cm5:3V3_MCU")
-		(at 355.6 130.81 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "fd016ddb-3375-4743-b688-2aebaef57c5c")
-		(property "Reference" "#PWR09034"
-			(at 355.6 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "3V3_MCU"
-			(at 355.6 127 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 355.6 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 355.6 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 355.6 130.81 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bcceeca2-9090-4f81-ab55-efd6f107f448")
-		)
-		(instances
-			(project "pinbot-cm5"
-				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/b477999a-1ac1-4740-868f-1185419ebf9f"
-					(reference "#PWR09034")
 					(unit 1)
 				)
 			)

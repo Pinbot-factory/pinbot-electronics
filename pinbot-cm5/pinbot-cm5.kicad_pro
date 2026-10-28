@@ -39,14 +39,14 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.8,
-          "height": 1.27,
-          "width": 2.54
+          "drill": 1.0,
+          "height": 1.5,
+          "width": 1.5
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
-        "silk_text_size_h": 1.0,
-        "silk_text_size_v": 1.0,
+        "silk_text_size_h": 0.8,
+        "silk_text_size_v": 0.8,
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
@@ -555,7 +555,7 @@
         "pcb_color": "rgb(30, 28, 255)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.1,
+        "track_width": 0.11,
         "tuning_profile": "",
         "via_diameter": 0.4,
         "via_drill": 0.2,
@@ -582,7 +582,7 @@
         "pcb_color": "rgb(226, 45, 255)",
         "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.1,
+        "track_width": 0.14,
         "tuning_profile": "",
         "via_diameter": 0.4,
         "via_drill": 0.2,
@@ -901,7 +901,7 @@
         "uuid": "45057a52-e3ca-4978-b07c-4cc0ba527cf8"
       }
     ],
-    "used_designators": "#PWR1-5,#PWR9-10,#PWR12-13,#PWR15-23,#PWR27,#PWR30,#PWR47,#PWR142-143,#PWR181,#PWR246-247,#PWR4131-4135,#PWR4157,#PWR4162-4167,#PWR4182-4185,#PWR6106-6110,#PWR9005,#PWR9034-9036,#PWR9051-9053,#PWR9055-9058,BT1,C6,C8,C15-19,C317-318,D7,D51-57,FID1-2,H1-11,J1-2,J10,J13,J17,J19,L1-2,R11-12,R16,R24,R29,R43,R68,R73-75,R164-166,R172-174,R317-323,SW1-2,TP1,TP8-11,TP50-52,TP54,U7,USB1",
+    "used_designators": "#PWR1-5,#PWR9-10,#PWR12-13,#PWR15-23,#PWR27,#PWR30-31,#PWR47,#PWR142-145,#PWR181,#PWR246-247,#PWR4131-4135,#PWR4157,#PWR4162-4167,#PWR4182-4187,#PWR5072-5075,#PWR6106-6110,#PWR9005,#PWR9034-9036,#PWR9051-9053,#PWR9055-9059,BT1,C6,C8,C15-19,C317-318,D7,D51-57,FID1-2,H1-12,J1-2,J4,J10,J13,J17,J19,L1-2,Q52,R11-12,R16-17,R24,R29,R43,R68,R73-75,R164-166,R172-174,R317-324,SW1-2,TP1,TP8-17,TP50-52,TP54,U7,USB1",
     "variants": []
   },
   "sheets": [
