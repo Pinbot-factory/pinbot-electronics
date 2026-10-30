@@ -1691,12 +1691,6 @@
 		(uuid "e42f6780-eb18-404c-b2e7-7c4d16becbd5")
 	)
 	(junction
-		(at 331.47 66.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ec81eae0-c304-4e1f-b283-2209ba6b8417")
-	)
-	(junction
 		(at 67.31 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1755,16 +1749,6 @@
 			(type default)
 		)
 		(uuid "151b1e32-60c5-4233-8274-4804dbb7884e")
-	)
-	(wire
-		(pts
-			(xy 331.47 53.34) (xy 331.47 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e1d99c6-b9ea-4b76-b306-f7df14ad69a5")
 	)
 	(wire
 		(pts
@@ -1905,16 +1889,6 @@
 			(type default)
 		)
 		(uuid "4e41e404-4273-4db0-9f9d-a4acbdb71fe8")
-	)
-	(wire
-		(pts
-			(xy 331.47 66.04) (xy 360.68 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "56f5c08b-5ba6-495a-957b-0963242dd223")
 	)
 	(wire
 		(pts
@@ -2158,7 +2132,7 @@
 	)
 	(wire
 		(pts
-			(xy 299.72 66.04) (xy 331.47 66.04)
+			(xy 299.72 66.04) (xy 360.68 66.04)
 		)
 		(stroke
 			(width 0)
@@ -3087,129 +3061,6 @@
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2/141881df-481e-4bf4-9d63-bae9f4c995b1"
 					(reference "#PWR6019")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 331.47 49.53 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3a0ea6d6-81e8-4ed1-8972-457106b036ca")
-		(property "Reference" "R255"
-			(at 339.09 48.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 339.09 50.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 331.47 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 331.47 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "1% 0.1W resistor"
-			(at 331.47 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MP" "RC0603FR-0710KL"
-			(at 331.47 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MF" "YAGEO"
-			(at 331.47 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 331.47 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C98220"
-			(at 331.47 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "eee80dc8-00e3-44c8-a14c-fc1e871ab91d")
-		)
-		(pin "2"
-			(uuid "15fcb0d3-6e99-43f3-8a33-6c2795f8612f")
-		)
-		(instances
-			(project "pinbot-cm5"
-				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2/141881df-481e-4bf4-9d63-bae9f4c995b1"
-					(reference "R255")
 					(unit 1)
 				)
 			)
@@ -5394,83 +5245,6 @@
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2/141881df-481e-4bf4-9d63-bae9f4c995b1"
 					(reference "#PWR6006")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "pinbot-cm5:3V3_HUB")
-		(at 331.47 45.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "ad709f83-d8b5-45e7-b29d-0fe5818c7392")
-		(property "Reference" "#PWR6020"
-			(at 331.47 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "3V3_AO"
-			(at 331.47 41.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 331.47 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 331.47 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Sheet-local power net 3V3_HUB"
-			(at 331.47 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d0ef5eac-dc79-4a69-a33b-1a10db35f2d4")
-		)
-		(instances
-			(project "pinbot-cm5"
-				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2/141881df-481e-4bf4-9d63-bae9f4c995b1"
-					(reference "#PWR6020")
 					(unit 1)
 				)
 			)

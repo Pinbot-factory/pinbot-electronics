@@ -2356,7 +2356,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "BASEBOARD: ESD protection only. No series resistors or analog filters.\nDAUGHTERBOARD: DUT voltage protection, current limiting and signal conditioning.\nNo external-voltage fault rating. System ESD qualification pending."
+	(text "BASEBOARD: ESD protection only. No series resistors or analog filters.\nDAUGHTERBOARD: DUT voltage protection, current limiting and signal conditioning.\nNo external-voltage fault rating."
 		(exclude_from_sim no)
 		(at 25.4 264.16 0)
 		(effects
@@ -2377,17 +2377,6 @@
 			(justify left)
 		)
 		(uuid "6940058c-faf0-478a-aa3c-b478bb2064a0")
-	)
-	(text "I2C_APP: direct GPIO46/47.\nPull-ups remain on switched 3V3.\nJ_B pins 31-40: GND (reserved)."
-		(exclude_from_sim no)
-		(at 25.4 243.84 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6b1ef7c3-5cf1-4085-9f92-80a7a1a83183")
 	)
 	(text "J_B / ANALOG, POWER, USB"
 		(exclude_from_sim no)

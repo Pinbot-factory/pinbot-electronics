@@ -4384,6 +4384,17 @@
 		)
 		(uuid "19943cab-0768-4af9-bacb-580d7fe82285")
 	)
+	(text "GPIO5: open-drain; LOW = ON, Hi-Z = OFF.\nDisable internal pulls. IOVDD must be on before 5V."
+		(exclude_from_sim no)
+		(at 253.746 84.074 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "31e3883a-4f19-4ea2-bf6e-226ff12a742a")
+	)
 	(text "RP2354B: U3 / C303 DNP\nRP2350B alternate: fit U3 / C303"
 		(exclude_from_sim no)
 		(at 100.584 134.366 0)
@@ -4406,7 +4417,7 @@
 		)
 		(uuid "53c61e0a-eff7-4cad-b40c-636b7358e949")
 	)
-	(text "GPIO12 = PWR_KILL (active high); GPIO13 = PG_TPS\nDUT outputs default OFF via pull-downs on power sheet\nGPIO14/15 retain existing fan PWM / TACHO"
+	(text "GPIO12 = PWR_KILL (active high); GPIO13 = PG_TPS\nDUT outputs default OFF via pull-downs on power sheet\n"
 		(exclude_from_sim no)
 		(at 257.048 133.35 0)
 		(effects
@@ -4427,6 +4438,17 @@
 			(justify left top)
 		)
 		(uuid "6395a6ad-ee86-4e1f-b82c-33b8a3b7d5f2")
+	)
+	(text "GPIO3: open-drain;"
+		(exclude_from_sim no)
+		(at 254 78.232 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "6688751b-ee9a-4667-a378-cbb03c5ff5a6")
 	)
 	(text "TEST PADS"
 		(exclude_from_sim no)
@@ -5137,16 +5159,6 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 93.98) (xy 147.32 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "174b9ff8-5778-4fd7-b4f0-5ef90aa74928")
-	)
-	(wire
-		(pts
 			(xy 129.54 82.55) (xy 129.54 78.74)
 		)
 		(stroke
@@ -5374,6 +5386,16 @@
 			(type default)
 		)
 		(uuid "28930308-b84e-4434-93f7-30c79d59b633")
+	)
+	(wire
+		(pts
+			(xy 147.32 96.52) (xy 158.75 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28dd3736-aa3b-4ea9-b212-79538a052e20")
 	)
 	(wire
 		(pts
@@ -6607,6 +6629,16 @@
 	)
 	(wire
 		(pts
+			(xy 147.32 93.98) (xy 158.75 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab884376-af86-4255-8e05-452dbb96aebb")
+	)
+	(wire
+		(pts
 			(xy 219.71 44.45) (xy 223.52 44.45)
 		)
 		(stroke
@@ -6824,16 +6856,6 @@
 			(type default)
 		)
 		(uuid "c356b350-f1f0-45a0-9e01-f31e642bdd31")
-	)
-	(wire
-		(pts
-			(xy 158.75 96.52) (xy 147.32 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c3d1832f-31f2-461e-966b-c3eebfd31299")
 	)
 	(wire
 		(pts
@@ -7197,7 +7219,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 78.74) (xy 265.43 78.74)
+			(xy 228.6 78.74) (xy 248.92 78.74)
 		)
 		(stroke
 			(width 0)
@@ -7595,6 +7617,16 @@
 		)
 		(uuid "1d0de227-e611-4952-a30f-749e539ab9e1")
 	)
+	(label "DR_N"
+		(at 167.64 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "22a0b92f-a803-4cf1-bc7f-17287705f8bb")
+	)
 	(label "GPIO32"
 		(at 246.38 152.4 180)
 		(effects
@@ -7614,6 +7646,16 @@
 			(justify left bottom)
 		)
 		(uuid "25a617c1-a4fc-499f-98b5-5cd809b1e500")
+	)
+	(label "HOST_ALIVE"
+		(at 248.92 81.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "25e1a984-9a2f-42bf-90ed-2f334139303a")
 	)
 	(label "SWCLK"
 		(at 170.18 142.24 0)
@@ -7654,6 +7696,16 @@
 			(justify right bottom)
 		)
 		(uuid "3496c201-b891-4431-9971-4f58693fb207")
+	)
+	(label "nHUB_RESET"
+		(at 248.92 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "38317118-bbd4-4b5d-8e90-3d6ea15d3f2a")
 	)
 	(label "nHEARTBEAT"
 		(at 104.14 39.37 0)
@@ -7714,16 +7766,6 @@
 			(justify left bottom)
 		)
 		(uuid "44767f5b-6745-4c88-9dd2-0533b1f58419")
-	)
-	(label "nHUB_RESET"
-		(at 248.92 81.28 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "46ea2d0f-5fbc-4b36-9b99-6cc9849c1469")
 	)
 	(label "5V_EN"
 		(at 248.92 91.44 180)
@@ -7915,7 +7957,7 @@
 		)
 		(uuid "69f96799-00ef-45d3-bbaa-1313f9de2449")
 	)
-	(label "USB_J_B_EN"
+	(label "nUSB_J_B_EN"
 		(at 248.92 83.82 180)
 		(effects
 			(font
@@ -8015,16 +8057,6 @@
 		)
 		(uuid "78ff0dc1-328e-4823-845c-5747224234d8")
 	)
-	(label "HOST_ALIVE"
-		(at 265.43 78.74 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "79234f15-c885-4da8-affc-1128eaf88dcc")
-	)
 	(label "GPIO45"
 		(at 165.1 165.1 0)
 		(effects
@@ -8074,6 +8106,16 @@
 			(justify left bottom)
 		)
 		(uuid "80ced079-91f7-476a-9021-34e0c141b3f6")
+	)
+	(label "DR_P"
+		(at 167.64 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "822639c8-4f04-45c5-8285-b0cfa6ce171e")
 	)
 	(label "GPIO38"
 		(at 246.38 167.64 180)
@@ -8686,7 +8728,7 @@
 		)
 		(uuid "7d46b3d0-38bd-48b2-a493-397e049bc6bf")
 	)
-	(hierarchical_label "USB_J_B_EN"
+	(hierarchical_label "nUSB_J_B_EN"
 		(shape output)
 		(at 379.73 148.59 0)
 		(effects
@@ -8762,6 +8804,146 @@
 			(justify left bottom)
 		)
 		(uuid "f626b69c-2abb-4c88-9173-f8b06e144caf")
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape dot)
+		(at 153.67 96.52 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "03b51624-b159-467c-b9f7-fc68e65044cf")
+		(property "Netclass" "90R"
+			(at 154.3685 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -22.86 21.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape dot)
+		(at 173.99 96.52 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "25c7dc3e-2336-432d-969b-15b02d54d12a")
+		(property "Netclass" "90R"
+			(at 174.6885 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -2.54 21.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape dot)
+		(at 153.67 93.98 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "905cb48a-9876-488c-a644-6e11ff16315a")
+		(property "Netclass" "90R"
+			(at 154.3685 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -22.86 19.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape dot)
+		(at 173.99 93.98 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fdee6a99-7498-4b60-bf44-c7a23b9baeba")
+		(property "Netclass" "90R"
+			(at 174.6885 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -2.54 19.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -9381,7 +9563,7 @@
 		(dnp no)
 		(uuid "1095620c-10cc-435f-848d-57034080e88f")
 		(property "Reference" "R303"
-			(at 158.75 100.33 90)
+			(at 162.814 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9391,7 +9573,7 @@
 			)
 		)
 		(property "Value" "27"
-			(at 167.64 100.33 90)
+			(at 168.91 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

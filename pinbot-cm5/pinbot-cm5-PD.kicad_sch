@@ -1116,7 +1116,7 @@
 		)
 		(uuid "52e71629-91a7-4ecf-9822-ce6328b4f8e2")
 	)
-	(text "I2C_SYS pull-ups (including nALERT):\non MCU sheet, to 3V3_AON."
+	(text "I2C_SYS pull-ups on MCU sheet, to 3V3_AON."
 		(exclude_from_sim no)
 		(at 50.8 158.75 0)
 		(effects

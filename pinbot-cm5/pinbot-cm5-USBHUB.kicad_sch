@@ -1461,6 +1461,417 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "pinbot-cm5:NDC7003P"
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "NDC7003P"
+				(at 5.08 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:TSOT-23-6"
+				(at 5.08 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/44fd44078279147fc6722b5d9f62fd23.pdf"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Dual P-channel MOSFET, -60V, TSOT-23-6; G1=1 S1=5 D1=6 G2=3 S2=2 D2=4"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "onsemi"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MF" "onsemi"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MP" "NDC7003P"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part #" "C274603"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "dual P-channel MOSFET"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TSOT-23-6*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "NDC7003P_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 0) (xy 1.27 0.381) (xy 1.27 -0.381) (xy 2.286 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.794 -0.508) (xy 2.921 -0.381) (xy 3.683 -0.381) (xy 3.81 -0.254)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 -0.381) (xy 2.921 0.254) (xy 3.683 0.254) (xy 3.302 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "NDC7003P_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "NDC7003P_2_1"
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "pinbot-cm5:USB1.VBUS"
 			(power local)
 			(pin_numbers
@@ -2199,6 +2610,17 @@
 		)
 		(uuid "78d12338-8d1a-4b59-a24a-392e16a5b333")
 	)
+	(text "Unused Q2B: G/S grounded; D not connected."
+		(exclude_from_sim no)
+		(at 238.76 274.32 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "a7984f08-ddc1-4dfb-a1bb-099b4929b640")
+	)
 	(text "CONFIGURATION ASSEMBLY OPTIONS (default: hardware straps)\nHardware: leave R154, R157, R155, R158 DNP. CFG_SEL[1:0]=00.\nSMBus: fit those four resistors; CFG_SEL[1:0]=01, address 0x2C.\nKeep weak 100k pulls in both modes.\n\nPorts 1-4 removable; Battery Charging OFF.\n"
 		(exclude_from_sim no)
 		(at 157.48 210.82 0)
@@ -2226,6 +2648,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "09de8724-a91f-4df5-900c-c67c7609512c")
+	)
+	(junction
+		(at 241.3 264.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1730969d-799d-4d51-aed0-dc5cbef72d63")
 	)
 	(junction
 		(at 190.5 180.34)
@@ -2268,6 +2696,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3b59b11b-7826-4956-bf58-599d8cbdfb5d")
+	)
+	(junction
+		(at 204.47 238.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6d04b3ff-c915-4c69-8b4c-7a8f6f599a86")
 	)
 	(junction
 		(at 177.8 78.74)
@@ -2347,9 +2781,19 @@
 		(color 0 0 0 0)
 		(uuid "f1279f47-50de-4f83-ba60-9c1a9520e2ee")
 	)
+	(junction
+		(at 190.5 228.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f4cbed98-34cc-4fc4-a145-4d1698bed155")
+	)
 	(no_connect
 		(at 149.86 116.84)
 		(uuid "16ae7a6e-d70a-4085-8693-68f4d66b14f5")
+	)
+	(no_connect
+		(at 241.3 248.92)
+		(uuid "d289fdd6-d775-4d1e-99a6-83e9185c83cf")
 	)
 	(bus_entry
 		(at 381 226.06)
@@ -2563,6 +3007,16 @@
 			(type default)
 		)
 		(uuid "07032068-f309-41a2-80f7-3ee7114ad199")
+	)
+	(wire
+		(pts
+			(xy 190.5 228.6) (xy 199.39 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "073dbadf-0d7a-4042-be12-440cb702ca2e")
 	)
 	(wire
 		(pts
@@ -2866,6 +3320,16 @@
 	)
 	(wire
 		(pts
+			(xy 233.68 254) (xy 231.14 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39e6d59b-4d4c-4964-92a5-e482a2f8fcbf")
+	)
+	(wire
+		(pts
 			(xy 119.38 111.76) (xy 119.38 114.3)
 		)
 		(stroke
@@ -2873,6 +3337,16 @@
 			(type default)
 		)
 		(uuid "3b87a881-f7f9-49a2-b2c8-e4188cdb6e59")
+	)
+	(wire
+		(pts
+			(xy 231.14 264.16) (xy 241.3 264.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3cea7cb0-880e-494f-b9f8-aa0e384aeaa1")
 	)
 	(wire
 		(pts
@@ -2956,7 +3430,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 208.28) (xy 121.92 203.2)
+			(xy 123.19 218.44) (xy 123.19 223.52)
 		)
 		(stroke
 			(width 0)
@@ -3053,6 +3527,16 @@
 			(type default)
 		)
 		(uuid "4e563b1b-b2d1-4031-8e67-768972d868c4")
+	)
+	(wire
+		(pts
+			(xy 209.55 228.6) (xy 281.94 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50650cce-ba22-452b-a462-f61d4e18f3ea")
 	)
 	(wire
 		(pts
@@ -3266,6 +3750,16 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 238.76) (xy 204.47 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87419e65-9f38-4481-8ba7-bc9d8aeaba19")
+	)
+	(wire
+		(pts
 			(xy 99.06 132.08) (xy 91.44 132.08)
 		)
 		(stroke
@@ -3403,6 +3897,16 @@
 			(type default)
 		)
 		(uuid "97242b6e-f350-49fc-a810-ea99ee9c8ab1")
+	)
+	(wire
+		(pts
+			(xy 241.3 264.16) (xy 241.3 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "979a47ae-a8d4-4300-af81-889ded23fe6c")
 	)
 	(bus
 		(pts
@@ -3556,6 +4060,26 @@
 	)
 	(wire
 		(pts
+			(xy 189.23 242.57) (xy 204.47 242.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae591437-3857-4bc0-89b4-24a31d5910c0")
+	)
+	(wire
+		(pts
+			(xy 231.14 254) (xy 231.14 264.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aedf4f3f-e512-406b-9bbc-c6d24a41b5bd")
+	)
+	(wire
+		(pts
 			(xy 170.18 78.74) (xy 172.72 78.74)
 		)
 		(stroke
@@ -3586,6 +4110,16 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 231.14) (xy 190.5 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3840a64-9e03-4e83-8bae-525957a3b607")
+	)
+	(wire
+		(pts
 			(xy 137.16 121.92) (xy 132.08 121.92)
 		)
 		(stroke
@@ -3596,7 +4130,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 213.36) (xy 121.92 218.44)
+			(xy 123.19 213.36) (xy 123.19 208.28)
 		)
 		(stroke
 			(width 0)
@@ -3633,6 +4167,16 @@
 			(type default)
 		)
 		(uuid "b97f6aa2-8ab8-4ec9-a1a0-08a42666cfdf")
+	)
+	(wire
+		(pts
+			(xy 190.5 236.22) (xy 190.5 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc3451a8-9667-4aa8-9ff5-f1b23b5e1f6d")
 	)
 	(wire
 		(pts
@@ -3796,6 +4340,16 @@
 	)
 	(wire
 		(pts
+			(xy 204.47 242.57) (xy 204.47 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf873742-b578-47be-b1e8-d0f9c8e7ae39")
+	)
+	(wire
+		(pts
 			(xy 149.86 187.96) (xy 149.86 193.04)
 		)
 		(stroke
@@ -3893,16 +4447,6 @@
 			(type default)
 		)
 		(uuid "e6f97f87-cd1c-4c53-80d5-c8d6799cb74f")
-	)
-	(wire
-		(pts
-			(xy 234.95 228.6) (xy 281.94 228.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e7d3f74c-ec45-4b91-b8d5-4a05b6638294")
 	)
 	(wire
 		(pts
@@ -4046,6 +4590,16 @@
 	)
 	(wire
 		(pts
+			(xy 204.47 238.76) (xy 204.47 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f896fcc6-f565-469e-9843-e95fb2f6ac34")
+	)
+	(wire
+		(pts
 			(xy 139.7 106.68) (xy 149.86 106.68)
 		)
 		(stroke
@@ -4155,7 +4709,7 @@
 		(uuid "14d43f83-6d39-4828-8691-05b5b1e06df2")
 	)
 	(label "NON_REM0"
-		(at 121.92 218.44 0)
+		(at 123.19 208.28 0)
 		(effects
 			(font
 				(size 1 1)
@@ -4223,16 +4777,6 @@
 			(justify left bottom)
 		)
 		(uuid "2f37488a-2abc-4bd0-9369-fa0593531b08")
-	)
-	(label "USB_J_B_EN"
-		(at 251.46 228.6 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "2f73a643-ad63-48b6-a911-d067d687e22c")
 	)
 	(label "USB3.D_P"
 		(at 223.52 129.54 0)
@@ -4565,17 +5109,6 @@
 		)
 		(uuid "2ad04813-e051-4324-9538-2d5c95b4c9b8")
 	)
-	(hierarchical_label "USB_J_B_EN"
-		(shape input)
-		(at 234.95 228.6 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "320ec268-e6eb-4d9a-8a84-ccf596b0b3ff")
-	)
 	(hierarchical_label "5V"
 		(shape input)
 		(at 30.48 91.44 180)
@@ -4663,6 +5196,17 @@
 			(justify left)
 		)
 		(uuid "c58b4b1f-7507-445d-84bc-fc9755e6b216")
+	)
+	(hierarchical_label "nUSB_J_B_EN"
+		(shape input)
+		(at 189.23 242.57 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d50a9800-73e2-4367-95fd-5fee8f5a9003")
 	)
 	(hierarchical_label "USB3{USB}"
 		(shape bidirectional)
@@ -4820,7 +5364,8 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 121.92 210.82 0)
+		(at 123.19 215.9 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4830,7 +5375,7 @@
 		(dnp no)
 		(uuid "01722d21-4c67-448d-aa84-83127090bf27")
 		(property "Reference" "R160"
-			(at 124.46 209.55 0)
+			(at 125.73 217.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4841,7 +5386,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 124.46 212.09 0)
+			(at 125.73 214.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4852,7 +5397,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 121.92 210.82 0)
+			(at 123.19 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4863,7 +5408,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C14675.pdf"
-			(at 121.92 210.82 0)
+			(at 123.19 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4874,7 +5419,7 @@
 			)
 		)
 		(property "Description" "100kohm +/-1%, 0603"
-			(at 121.92 210.82 0)
+			(at 123.19 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4885,7 +5430,7 @@
 			)
 		)
 		(property "MP" "RC0603FR-07100KL"
-			(at 121.92 210.82 0)
+			(at 123.19 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4896,7 +5441,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 121.92 210.82 0)
+			(at 123.19 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4907,7 +5452,7 @@
 			)
 		)
 		(property "MF" "YAGEO"
-			(at 121.92 210.82 0)
+			(at 123.19 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4918,7 +5463,7 @@
 			)
 		)
 		(property "LCSC Part #" "C14675"
-			(at 121.92 210.82 0)
+			(at 123.19 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4929,7 +5474,7 @@
 			)
 		)
 		(property "Power" "0.1W"
-			(at 121.92 210.82 0)
+			(at 123.19 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4940,7 +5485,7 @@
 			)
 		)
 		(property "Package" "0603"
-			(at 121.92 210.82 0)
+			(at 123.19 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6148,6 +6693,81 @@
 		)
 	)
 	(symbol
+		(lib_id "pinbot-cm5:USB1.VBUS")
+		(at 190.5 228.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "238049ed-c063-465a-8bca-845e07f88851")
+		(property "Reference" "#PWR04188"
+			(at 190.5 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5V"
+			(at 190.5 224.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 190.5 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Sheet-local power net USB1.VBUS"
+			(at 190.5 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0b75b473-841e-48b0-997d-7fec3fc95f16")
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/0705b832-e0dd-472b-b1d9-822fdf5b6499"
+					(reference "#PWR04188")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "pinbot-cm5:3V3_HUB")
 		(at 50.8 78.74 0)
 		(unit 1)
@@ -6442,6 +7062,82 @@
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/0705b832-e0dd-472b-b1d9-822fdf5b6499"
 					(reference "#PWR4142")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 123.19 223.52 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3050a626-8884-439d-95cb-acd43c6b1f6c")
+		(property "Reference" "#PWR04147"
+			(at 123.19 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 123.19 226.949 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 123.19 223.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 123.19 223.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 123.19 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "28e8c697-4ba7-48da-ba69-bbca4c0bbd2a")
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/0705b832-e0dd-472b-b1d9-822fdf5b6499"
+					(reference "#PWR04147")
 					(unit 1)
 				)
 			)
@@ -8966,6 +9662,142 @@
 		)
 	)
 	(symbol
+		(lib_id "pinbot-cm5:NDC7003P")
+		(at 204.47 231.14 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "93c1ec45-3b0f-48e4-a46c-e84f29906359")
+		(property "Reference" "Q2"
+			(at 204.47 222.25 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NDC7003P"
+			(at 204.47 224.79 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:TSOT-23-6"
+			(at 207.01 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/44fd44078279147fc6722b5d9f62fd23.pdf"
+			(at 191.77 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual P-channel MOSFET, -60V, TSOT-23-6; G1=1 S1=5 D1=6 G2=3 S2=2 D2=4"
+			(at 204.47 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "onsemi"
+			(at 191.77 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "onsemi"
+			(at 191.77 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "NDC7003P"
+			(at 191.77 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C274603"
+			(at 191.77 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f6693c2d-5bbe-4a50-a1c2-60d2118b030f")
+		)
+		(pin "5"
+			(uuid "1588acc2-4f92-48bc-a4ee-bd5b6d46cf93")
+		)
+		(pin "6"
+			(uuid "eaf177b2-dddf-4143-8242-279f44e22418")
+		)
+		(pin "4"
+			(uuid "1957d388-d8ce-425f-8711-637b4bc7822c")
+		)
+		(pin "3"
+			(uuid "b6040b6a-8693-4544-b187-18bfd29554a4")
+		)
+		(pin "2"
+			(uuid "4c9ce2f5-7861-4e7f-8875-eff5b51c81de")
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/0705b832-e0dd-472b-b1d9-822fdf5b6499"
+					(reference "Q2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "pinbot-cm5:USB4.VBUS")
 		(at 363.22 226.06 0)
 		(unit 1)
@@ -9710,8 +10542,8 @@
 		)
 	)
 	(symbol
-		(lib_id "pinbot-cm5:3V3_HUB")
-		(at 121.92 203.2 0)
+		(lib_id "power:GND")
+		(at 241.3 264.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9719,9 +10551,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "b4ee0761-9065-45c0-9c9c-17d9cc5f7642")
-		(property "Reference" "#PWR4141"
-			(at 121.92 203.2 0)
+		(uuid "afeb7c95-00cb-4251-acf9-a51ed3987de9")
+		(property "Reference" "#PWR04999"
+			(at 241.3 267.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9731,8 +10563,8 @@
 				)
 			)
 		)
-		(property "Value" "3V3_HUB"
-			(at 121.92 199.39 0)
+		(property "Value" "GND"
+			(at 241.3 267.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9742,7 +10574,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 121.92 203.2 0)
+			(at 241.3 267.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9752,7 +10584,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 121.92 203.2 0)
+			(at 241.3 267.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9761,8 +10593,8 @@
 				)
 			)
 		)
-		(property "Description" "Sheet-local power net 3V3_HUB"
-			(at 121.92 203.2 0)
+		(property "Description" ""
+			(at 241.3 267.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9773,12 +10605,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "2c308bb9-eeb0-48b0-8329-126c6c04ad4f")
+			(uuid "9e497c30-1911-4a56-88b9-eeb5a27e90e5")
 		)
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/0705b832-e0dd-472b-b1d9-822fdf5b6499"
-					(reference "#PWR4141")
+					(reference "#PWR04999")
 					(unit 1)
 				)
 			)
@@ -10815,6 +11647,288 @@
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/0705b832-e0dd-472b-b1d9-822fdf5b6499"
 					(reference "R153")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 190.5 233.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d468a71a-0d70-459e-b326-91c4de141a86")
+		(property "Reference" "R175"
+			(at 193.04 232.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 193.04 234.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 190.5 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C14675.pdf"
+			(at 190.5 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100kohm +/-1%, 0603"
+			(at 190.5 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "RC0603FR-07100KL"
+			(at 190.5 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 190.5 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "YAGEO"
+			(at 190.5 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C14675"
+			(at 190.5 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "0.1W"
+			(at 190.5 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 190.5 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f7b58e33-2e55-44da-9dc0-4635aae152a3")
+		)
+		(pin "2"
+			(uuid "aa00ddb1-42fa-4e29-9be4-49cd7b9b213e")
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/0705b832-e0dd-472b-b1d9-822fdf5b6499"
+					(reference "R175")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "pinbot-cm5:NDC7003P")
+		(at 238.76 254 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d5f82d83-88b3-4cb5-906c-e5eaf43ed3b7")
+		(property "Reference" "Q2"
+			(at 254 251.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NDC7003P"
+			(at 254 254 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:TSOT-23-6"
+			(at 254 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/44fd44078279147fc6722b5d9f62fd23.pdf"
+			(at 254 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual P-channel MOSFET, -60V, TSOT-23-6; G1=1 S1=5 D1=6 G2=3 S2=2 D2=4"
+			(at 254 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "onsemi"
+			(at 254 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "onsemi"
+			(at 254 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "NDC7003P"
+			(at 254 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C274603"
+			(at 254 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "970ad967-d76e-437f-bea1-19dd6e5e8693")
+		)
+		(pin "2"
+			(uuid "7d41ac83-dabc-42fc-bdff-e32ba7c4cbd9")
+		)
+		(pin "4"
+			(uuid "ac0148e0-9012-41cf-9c76-8134200e4bca")
+		)
+		(pin "1"
+			(uuid "a2fe044b-c39c-4b85-b784-3cdf59704fd5")
+		)
+		(pin "6"
+			(uuid "69e5dae6-5011-411a-ae83-5377e74937ee")
+		)
+		(pin "5"
+			(uuid "ae56306b-a973-49bc-92e1-0d42c17b6e12")
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/0705b832-e0dd-472b-b1d9-822fdf5b6499"
+					(reference "Q2")
+					(unit 2)
 				)
 			)
 		)

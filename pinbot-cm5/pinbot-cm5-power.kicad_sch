@@ -1166,6 +1166,12 @@
 		(uuid "871c2d2d-4938-4ffe-b62e-344c11602f54")
 	)
 	(junction
+		(at 138.43 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "01add788-0bb5-4981-b471-3c60695bec35")
+	)
+	(junction
 		(at 57.15 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1399,6 +1405,16 @@
 	)
 	(wire
 		(pts
+			(xy 193.04 135.89) (xy 210.82 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29cde13f-aa70-41ea-9d0c-0fb5392eccda")
+	)
+	(wire
+		(pts
 			(xy 152.4 45.72) (xy 139.7 45.72)
 		)
 		(stroke
@@ -1409,7 +1425,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 91.44) (xy 212.09 91.44)
+			(xy 133.35 91.44) (xy 138.43 91.44)
 		)
 		(stroke
 			(width 0)
@@ -1426,6 +1442,16 @@
 			(type default)
 		)
 		(uuid "3f5c3e6a-f458-4c32-bed0-7ca6b3fa21ca")
+	)
+	(wire
+		(pts
+			(xy 138.43 91.44) (xy 212.09 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4178a6d5-a2f1-4bf7-a6c1-563d3c519bf2")
 	)
 	(bus
 		(pts
@@ -1689,16 +1715,6 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 135.89) (xy 210.82 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a239990b-f415-462d-92a5-fc50a561b2a4")
-	)
-	(wire
-		(pts
 			(xy 242.57 76.2) (xy 266.7 76.2)
 		)
 		(stroke
@@ -1766,6 +1782,16 @@
 			(type default)
 		)
 		(uuid "b6956ada-b7a0-434c-a4bc-b4646c80a450")
+	)
+	(wire
+		(pts
+			(xy 138.43 76.2) (xy 138.43 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd590688-2af5-4f52-9655-bdc19ae36056")
 	)
 	(wire
 		(pts
@@ -1869,6 +1895,16 @@
 	)
 	(wire
 		(pts
+			(xy 146.05 76.2) (xy 138.43 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e946f2a9-0663-43a4-8c27-8fae3a6d6730")
+	)
+	(wire
+		(pts
 			(xy 45.72 49.53) (xy 54.61 49.53)
 		)
 		(stroke
@@ -1957,16 +1993,6 @@
 		)
 		(uuid "1d660051-68b2-497e-9813-23f09c6c54ec")
 	)
-	(label "3V3_AO"
-		(at 198.12 135.89 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1eb741a8-78dc-4a6f-9759-db9836c11387")
-	)
 	(label "SYS.SCL"
 		(at 250.19 130.81 0)
 		(effects
@@ -1996,6 +2022,16 @@
 			(justify left bottom)
 		)
 		(uuid "48b7e2cc-3f32-46ed-9d3a-000b87eb5eb6")
+	)
+	(label "VBUS"
+		(at 198.12 130.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4a842006-985b-4bca-8cfc-b9edb3f9b2a1")
 	)
 	(label "3V3_AO"
 		(at 242.57 76.2 0)
@@ -2066,16 +2102,6 @@
 			(justify right bottom)
 		)
 		(uuid "7c22112c-4908-48f7-9bc1-91be1994becf")
-	)
-	(label "VIN"
-		(at 198.12 130.81 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8490da29-22d8-4c12-a011-a91d2bc3a577")
 	)
 	(label "VIN"
 		(at 137.16 71.12 0)
@@ -2893,6 +2919,82 @@
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2"
 					(reference "D52")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "pinbot-cm5:3V3_HUB")
+		(at 193.04 135.89 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "23097699-8c09-45a3-a5d9-48e2e9d0d866")
+		(property "Reference" "#PWR06111"
+			(at 187.96 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3V3_SW"
+			(at 185.166 135.636 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 193.04 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 193.04 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c5e885ce-4726-4ed0-a5cb-b6e1cea951d1")
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2"
+					(reference "#PWR06111")
 					(unit 1)
 				)
 			)
@@ -8544,6 +8646,16 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(pin "EN" input
+			(at 146.05 76.2 180)
+			(uuid "dd0eb48e-49a2-409a-854d-1b014329d240")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances

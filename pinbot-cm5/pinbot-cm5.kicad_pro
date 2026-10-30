@@ -65,7 +65,7 @@
           "min_thickness": 0.1,
           "pad_connection": 1,
           "remove_islands": 0,
-          "thermal_relief_gap": 0.15,
+          "thermal_relief_gap": 0.2,
           "thermal_relief_spoke_width": 0.2
         }
       },
@@ -674,6 +674,18 @@
       "/pinbot-cm5-HDMI/HDMI0_D2_P": [
         "100R"
       ],
+      "/pinbot-cm5-MCU/DR_N": [
+        "90R"
+      ],
+      "/pinbot-cm5-MCU/DR_P": [
+        "90R"
+      ],
+      "/pinbot-cm5-MCU/D_N": [
+        "90R"
+      ],
+      "/pinbot-cm5-MCU/D_P": [
+        "90R"
+      ],
       "/pinbot-cm5-host/MicroSD/SD_CLK": [
         "50R"
       ],
@@ -901,7 +913,7 @@
         "uuid": "45057a52-e3ca-4978-b07c-4cc0ba527cf8"
       }
     ],
-    "used_designators": "#PWR1-5,#PWR9-10,#PWR12-13,#PWR15-23,#PWR27,#PWR30-31,#PWR47,#PWR142-145,#PWR181,#PWR246-247,#PWR4131-4135,#PWR4157,#PWR4162-4167,#PWR4182-4187,#PWR5072-5075,#PWR6106-6110,#PWR9005,#PWR9034-9036,#PWR9051-9053,#PWR9055-9059,BT1,C6,C8,C15-19,C317-318,D7,D51-57,FID1-2,H1-12,J1-2,J4,J10,J13,J17,J19,L1-2,Q52,R11-12,R16-17,R24,R29,R43,R68,R73-75,R164-166,R172-174,R317-324,SW1-2,TP1,TP8-17,TP50-52,TP54,U7,USB1",
+    "used_designators": "#PWR1-5,#PWR9-10,#PWR12-13,#PWR15-23,#PWR27,#PWR30-31,#PWR47,#PWR142-146,#PWR181,#PWR246-247,#PWR4131-4135,#PWR4147,#PWR4157,#PWR4162-4167,#PWR4182-4188,#PWR5072-5075,#PWR6106-6111,#PWR9005,#PWR9034-9036,#PWR9051-9053,#PWR9055-9059,BT1,C6,C8,C15-19,C317-318,D7,D51-57,FID1-2,H1-12,J1-2,J4,J10,J13,J17,J19,L1-2,Q2,Q52,R11-12,R16-18,R24,R27,R29,R43,R68,R73-77,R85,R164-166,R172-175,R317-324,SW1-2,TP1,TP8-20,TP50-52,TP54,U7,U9,USB1",
     "variants": []
   },
   "sheets": [

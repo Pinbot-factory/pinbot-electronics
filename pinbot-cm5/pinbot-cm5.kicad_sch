@@ -1581,7 +1581,7 @@
 				(justify left)
 			)
 		)
-		(pin "USB_J_B_EN" input
+		(pin "nUSB_J_B_EN" input
 			(at 247.65 166.37 180)
 			(uuid "9bb21948-abf9-415b-9c7a-4815d3000143")
 			(effects
@@ -2403,7 +2403,7 @@
 				(justify right)
 			)
 		)
-		(pin "USB_J_B_EN" output
+		(pin "nUSB_J_B_EN" output
 			(at 212.09 166.37 0)
 			(uuid "c42fc083-f1a9-49ab-87f2-d17a617034a0")
 			(effects
