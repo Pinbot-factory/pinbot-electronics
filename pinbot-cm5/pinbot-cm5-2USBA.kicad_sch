@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "Pinbot carrier CM5")
-		(date "2026-10-16")
+		(date "2026-11-02")
 		(rev "0.1")
 		(company "Pinbot")
 	)
@@ -1011,7 +1011,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4a553382-5cad-4bd6-9a63-4a4055cf6f73")
-		(property "Reference" "J2"
+		(property "Reference" "J4"
 			(at 140.97 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1124,7 +1124,7 @@
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/bdb8139e-33bb-4099-8497-341980c3d91e"
-					(reference "J2")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -1298,7 +1298,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a886cd4b-5d3f-476e-b1c9-7948e99e48be")
-		(property "Reference" "J1"
+		(property "Reference" "J5"
 			(at 140.97 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1411,7 +1411,7 @@
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/bdb8139e-33bb-4099-8497-341980c3d91e"
-					(reference "J1")
+					(reference "J5")
 					(unit 1)
 				)
 			)

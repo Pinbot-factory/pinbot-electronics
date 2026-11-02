@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "Pinbot carrier CM5")
-		(date "2026-10-16")
+		(date "2026-11-02")
 		(rev "0.1")
 		(company "Pinbot")
 	)
@@ -1676,7 +1676,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0daa6590-287b-4995-be2d-369c651a032b")
-		(property "Reference" "TP2"
+		(property "Reference" "TP7"
 			(at 152.654 54.356 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1825,7 +1825,7 @@
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/494a200d-bd4e-43b6-88a4-8c39f75dc67b"
-					(reference "TP2")
+					(reference "TP7")
 					(unit 1)
 				)
 			)
@@ -2311,7 +2311,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d9598cc4-0fd0-4ee5-abd0-56995ce5d1c7")
-		(property "Reference" "J9"
+		(property "Reference" "J1"
 			(at 67.945 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2465,7 +2465,7 @@
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/494a200d-bd4e-43b6-88a4-8c39f75dc67b"
-					(reference "J9")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -2704,7 +2704,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fa8e3c35-3fad-4b9f-97f1-bd04435e6769")
-		(property "Reference" "TP1"
+		(property "Reference" "TP2"
 			(at 110.744 59.436 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2853,7 +2853,7 @@
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/494a200d-bd4e-43b6-88a4-8c39f75dc67b"
-					(reference "TP1")
+					(reference "TP2")
 					(unit 1)
 				)
 			)

@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "Pinbot carrier CM5")
-		(date "2026-10-16")
+		(date "2026-11-02")
 		(rev "0.1")
 		(company "Pinbot")
 	)
@@ -4230,7 +4230,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0fa1663b-51ed-4e67-8134-0fc92210c01e")
-		(property "Reference" "R271"
+		(property "Reference" "R99"
 			(at 110.6 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4336,7 +4336,7 @@
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2/0b6a642a-8f84-457b-9c72-78c0b1249811"
-					(reference "R271")
+					(reference "R99")
 					(unit 1)
 				)
 			)
@@ -4353,7 +4353,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1aa2f01a-e9ba-4342-8eb6-23e882e26afd")
-		(property "Reference" "R28"
+		(property "Reference" "R19"
 			(at 125.984 93.472 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4415,7 +4415,7 @@
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2/0b6a642a-8f84-457b-9c72-78c0b1249811"
-					(reference "R28")
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -4432,7 +4432,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "21b3e8bc-cdaa-4abb-839c-ae95513b65e1")
-		(property "Reference" "C14"
+		(property "Reference" "C28"
 			(at 114.3 93.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4517,7 +4517,7 @@
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2/0b6a642a-8f84-457b-9c72-78c0b1249811"
-					(reference "C14")
+					(reference "C28")
 					(unit 1)
 				)
 			)
@@ -4534,7 +4534,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "234fa96c-fa7f-4545-a8f8-a619c1334f1a")
-		(property "Reference" "C9"
+		(property "Reference" "C27"
 			(at 49.53 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4619,7 +4619,7 @@
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2/0b6a642a-8f84-457b-9c72-78c0b1249811"
-					(reference "C9")
+					(reference "C27")
 					(unit 1)
 				)
 			)
@@ -4636,7 +4636,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "272ad849-e809-47cb-ac3e-1b15b093a915")
-		(property "Reference" "C13"
+		(property "Reference" "C36"
 			(at 95.25 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4721,7 +4721,7 @@
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2/0b6a642a-8f84-457b-9c72-78c0b1249811"
-					(reference "C13")
+					(reference "C36")
 					(unit 1)
 				)
 			)
@@ -5065,7 +5065,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "330c7d9f-e6b4-499f-9f62-1197cf756574")
-		(property "Reference" "D68"
+		(property "Reference" "D14"
 			(at 34.29 58.4199 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5140,7 +5140,7 @@
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2/0b6a642a-8f84-457b-9c72-78c0b1249811"
-					(reference "D68")
+					(reference "D14")
 					(unit 1)
 				)
 			)
@@ -5157,7 +5157,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "538b12e5-f8ae-469f-891a-35e2637431a0")
-		(property "Reference" "R26"
+		(property "Reference" "R108"
 			(at 73.914 92.202 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5263,7 +5263,7 @@
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2/0b6a642a-8f84-457b-9c72-78c0b1249811"
-					(reference "R26")
+					(reference "R108")
 					(unit 1)
 				)
 			)
@@ -5280,7 +5280,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "55d498a1-aa0a-49ec-a415-0a28fb98d22d")
-		(property "Reference" "R27"
+		(property "Reference" "R17"
 			(at 105.41 93.726 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5377,6 +5377,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 101.6 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "14a00408-5ab8-4568-9d59-11edc0fd41a9")
 		)
@@ -5386,7 +5397,7 @@
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2/0b6a642a-8f84-457b-9c72-78c0b1249811"
-					(reference "R27")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -5403,7 +5414,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "573d1971-4277-44d9-a77b-af7d47d8b3ff")
-		(property "Reference" "R25"
+		(property "Reference" "R106"
 			(at 73.66 75.946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5509,7 +5520,7 @@
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2/0b6a642a-8f84-457b-9c72-78c0b1249811"
-					(reference "R25")
+					(reference "R106")
 					(unit 1)
 				)
 			)
@@ -5526,7 +5537,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "58571a9d-3376-401c-951e-72c67b960816")
-		(property "Reference" "C10"
+		(property "Reference" "C21"
 			(at 60.96 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5611,7 +5622,7 @@
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2/0b6a642a-8f84-457b-9c72-78c0b1249811"
-					(reference "C10")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -5705,7 +5716,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "647100e7-e6aa-4d65-88b3-c258866cc5e2")
-		(property "Reference" "TP8"
+		(property "Reference" "TP15"
 			(at 110.49 61.4679 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5766,7 +5777,7 @@
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2/0b6a642a-8f84-457b-9c72-78c0b1249811"
-					(reference "TP8")
+					(reference "TP15")
 					(unit 1)
 				)
 			)
@@ -5784,7 +5795,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "75ada0a7-6aeb-4f9f-95d0-e5adf654a449")
-		(property "Reference" "TP4"
+		(property "Reference" "TP3"
 			(at 48.26 36.0679 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5845,7 +5856,7 @@
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2/0b6a642a-8f84-457b-9c72-78c0b1249811"
-					(reference "TP4")
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -5862,7 +5873,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7691e7d6-68d2-409b-b31a-4e1aaa7c3be6")
-		(property "Reference" "C11"
+		(property "Reference" "C38"
 			(at 210.82 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5947,7 +5958,7 @@
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2/0b6a642a-8f84-457b-9c72-78c0b1249811"
-					(reference "C11")
+					(reference "C38")
 					(unit 1)
 				)
 			)
@@ -6040,7 +6051,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8da2425c-3d7d-4879-b76b-42d28b926274")
-		(property "Reference" "R272"
+		(property "Reference" "R96"
 			(at 189.34 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6146,7 +6157,7 @@
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2/0b6a642a-8f84-457b-9c72-78c0b1249811"
-					(reference "R272")
+					(reference "R96")
 					(unit 1)
 				)
 			)
@@ -6239,7 +6250,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c241dad4-ec8f-43a8-b7f9-ad41528909ec")
-		(property "Reference" "Q50"
+		(property "Reference" "Q4"
 			(at 136 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6359,7 +6370,7 @@
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2/0b6a642a-8f84-457b-9c72-78c0b1249811"
-					(reference "Q50")
+					(reference "Q4")
 					(unit 1)
 				)
 			)
@@ -6376,7 +6387,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c308cfc3-ef84-4c83-94ef-395edec3e8ba")
-		(property "Reference" "C12"
+		(property "Reference" "C37"
 			(at 85.09 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6461,7 +6472,7 @@
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2/0b6a642a-8f84-457b-9c72-78c0b1249811"
-					(reference "C12")
+					(reference "C37")
 					(unit 1)
 				)
 			)
@@ -6554,7 +6565,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cc33244a-8156-4681-b5a3-d98361a0223b")
-		(property "Reference" "Q50"
+		(property "Reference" "Q4"
 			(at 212.2 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6674,7 +6685,7 @@
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2/0b6a642a-8f84-457b-9c72-78c0b1249811"
-					(reference "Q50")
+					(reference "Q4")
 					(unit 2)
 				)
 			)
@@ -6691,7 +6702,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d42eae7f-1971-456a-86f5-6dcebc1854a1")
-		(property "Reference" "D69"
+		(property "Reference" "D44"
 			(at 245.11 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6839,7 +6850,7 @@
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2/0b6a642a-8f84-457b-9c72-78c0b1249811"
-					(reference "D69")
+					(reference "D44")
 					(unit 1)
 				)
 			)
@@ -6935,7 +6946,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dab2e4af-c59c-4090-9ea9-4cf3e39eee4e")
-		(property "Reference" "R270"
+		(property "Reference" "R93"
 			(at 110.6 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7041,7 +7052,7 @@
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2/0b6a642a-8f84-457b-9c72-78c0b1249811"
-					(reference "R270")
+					(reference "R93")
 					(unit 1)
 				)
 			)
@@ -7058,7 +7069,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ed44e58a-8c0e-4ce7-a394-33bb281eaba4")
-		(property "Reference" "TP18"
+		(property "Reference" "TP16"
 			(at 246.1269 42.926 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7207,7 +7218,7 @@
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2/0b6a642a-8f84-457b-9c72-78c0b1249811"
-					(reference "TP18")
+					(reference "TP16")
 					(unit 1)
 				)
 			)
@@ -7224,7 +7235,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f05f21e8-db93-41af-8e54-8addf7dcf043")
-		(property "Reference" "R22"
+		(property "Reference" "R103"
 			(at 73.406 60.452 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7330,7 +7341,7 @@
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2/0b6a642a-8f84-457b-9c72-78c0b1249811"
-					(reference "R22")
+					(reference "R103")
 					(unit 1)
 				)
 			)
@@ -7348,7 +7359,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f1de1607-58e9-420c-9068-f64e72792891")
-		(property "Reference" "Q1"
+		(property "Reference" "Q2"
 			(at 222.25 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7520,7 +7531,7 @@
 		(instances
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8/86e65149-8f3e-43f0-88c5-76b7303b12a2/0b6a642a-8f84-457b-9c72-78c0b1249811"
-					(reference "Q1")
+					(reference "Q2")
 					(unit 1)
 				)
 			)

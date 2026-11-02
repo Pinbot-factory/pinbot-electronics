@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "Pinbot carrier CM5")
-		(date "2026-10-16")
+		(date "2026-11-02")
 		(rev "0.1")
 		(company "Pinbot")
 	)
@@ -314,6 +314,16 @@
 			(type default)
 		)
 		(uuid "25eaaf6a-f887-430c-a7be-ba39666debd9")
+	)
+	(wire
+		(pts
+			(xy 80.01 78.74) (xy 85.09 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e2acd58-e14e-4896-aed3-96c5ec14d1fb")
 	)
 	(wire
 		(pts
@@ -627,7 +637,7 @@
 	)
 	(bus
 		(pts
-			(xy 80.645 81.28) (xy 160.02 81.28)
+			(xy 80.01 81.28) (xy 160.02 81.28)
 		)
 		(stroke
 			(width 0)
@@ -975,6 +985,85 @@
 			(project "pinbot-cm5"
 				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8"
 					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 85.09 78.74 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2f9f529e-e1d5-4f34-ae51-6706c98e3b6c")
+		(property "Reference" "#PWR024"
+			(at 81.28 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5V"
+			(at 88.9 78.7399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 85.09 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 85.09 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 85.09 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "341f1583-5da7-4cfa-ab9f-5e9d74eec05f")
+		)
+		(instances
+			(project "pinbot-cm5"
+				(path "/45057a52-e3ca-4978-b07c-4cc0ba527cf8"
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -2086,8 +2175,8 @@
 		)
 	)
 	(sheet
-		(at 53.34 77.47)
-		(size 27.305 7.62)
+		(at 53.34 74.93)
+		(size 26.67 10.16)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -2102,7 +2191,7 @@
 		)
 		(uuid "97830544-5950-423e-b312-8fc5c82e5b23")
 		(property "Sheetname" "USB-C gadget"
-			(at 53.34 76.7584 0)
+			(at 53.34 74.2184 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2125,8 +2214,18 @@
 			)
 		)
 		(pin "CG{USB}" bidirectional
-			(at 80.645 81.28 0)
+			(at 80.01 81.28 0)
 			(uuid "4e30c226-f1d0-44ad-a796-10cc10828b40")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5VBUS" output
+			(at 80.01 78.74 0)
+			(uuid "d9d2537d-ec47-4a3b-b08f-d579562a7c96")
 			(effects
 				(font
 					(size 1.27 1.27)

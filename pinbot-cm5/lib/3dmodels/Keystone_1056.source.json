@@ -1,0 +1,23 @@
+{
+  "part": "Keystone Electronics 1056",
+  "format": "STEP AP214",
+  "source_file": "C:\\projects\\computeblock\\Board\\CM5block\\CM5block\\Library\\SamacSys_Parts.3dshapes\\1056.stp",
+  "requested_reference": "https://grabcad.com/library/battery-holder-17",
+  "note": "GrabCAD lists a SolidWorks SLDPRT. Reused the existing SamacSys STEP for the exact 1056 footprint from the source project. Original STEP header retained; redistribution license not independently verified.",
+  "sha256": "5d7827dc043984044af0757c62f2ed9a63f5ce6d59caee04c9d3a88d275c0b17",
+  "offset_mm": [
+    0.06,
+    1.25,
+    2.49
+  ],
+  "rotation_degrees": [
+    90,
+    -180,
+    -90
+  ],
+  "scale": [
+    1,
+    1,
+    1
+  ]
+}
