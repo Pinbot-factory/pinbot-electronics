@@ -1,0 +1,34 @@
+(version 1)
+
+# Carrier-board routing budgets, in mm.
+# Source: CM5 datasheet, release 3 (2026-06-08), sections 2.2.1,
+# 2.4.2, 2.5.1 and 4.2.2:
+# https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf
+# These checks measure PCB nets, not the complete path inside CM5 or cables.
+# USB nets split by series components are checked separately on each side;
+# their end-to-end P/N mismatch must also be checked after routing.
+
+# Group skew: all eight conductors, including the HDMI clock pair.
+# Keep HDMI and Ethernet in separate groups despite their shared 100R class.
+(rule "HDMI0 group length matching"
+  (condition "A.NetName == '/pinbot-cm5-HDMI/HDMI0_*_P' || A.NetName == '/pinbot-cm5-HDMI/HDMI0_*_N'")
+  (constraint skew (max 25mm)))
+
+(rule "Ethernet group length matching"
+  (condition "A.NetName == '/pinbot-cm5-ethernet/TRD*_P' || A.NetName == '/pinbot-cm5-ethernet/TRD*_N'")
+  (constraint skew (max 50mm)))
+
+(rule "HDMI0 intra-pair matching"
+  (condition "A.NetName == '/pinbot-cm5-HDMI/HDMI0_*_P' || A.NetName == '/pinbot-cm5-HDMI/HDMI0_*_N'")
+  (constraint skew (max 0.15mm) (within_diff_pairs)))
+
+(rule "Ethernet intra-pair matching"
+  (condition "A.NetName == '/pinbot-cm5-ethernet/TRD*_P' || A.NetName == '/pinbot-cm5-ethernet/TRD*_N'")
+  (constraint skew (max 0.15mm) (within_diff_pairs)))
+
+# Adopt CM5's 0.15 mm recommendation as a board-level target for all USB2
+# pairs, including hub downstream ports and RP2350. Independent USB ports
+# do not require matching to one another.
+(rule "USB2 intra-pair matching"
+  (condition "A.hasNetclass('90R')")
+  (constraint skew (max 0.15mm) (within_diff_pairs)))
