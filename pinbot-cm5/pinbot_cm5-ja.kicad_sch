@@ -6927,7 +6927,7 @@
 				)
 			)
 		)
-		(property "Value" "SBH11-PBPC-D20-ST-BK"
+		(property "Value" "BH254R-40P"
 			(at 342.138 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6948,7 +6948,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://drawings-pdf.s3.amazonaws.com/11091.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/233cfef6f5c21db8046559b2286bdc44.pdf?productCode=C48603651"
 			(at 330.2 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -6959,7 +6959,7 @@
 				)
 			)
 		)
-		(property "Description" "CONN HEADER 2.54MM 40POS GOLD"
+		(property "Description" "40-position 2.54 mm dual-row right-angle THT box header, tin plated, 3 A/contact"
 			(at 330.2 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -6970,7 +6970,7 @@
 				)
 			)
 		)
-		(property "Height" "9.1"
+		(property "Height" ""
 			(at 330.2 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -6981,7 +6981,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "Sullins"
+		(property "Manufacturer_Name" "XFCN"
 			(at 330.2 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -6992,7 +6992,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "SBH11-PBPC-D20-ST-BK"
+		(property "Manufacturer_Part_Number" "BH254R-40P"
 			(at 330.2 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -7047,7 +7047,7 @@
 				)
 			)
 		)
-		(property "LCSC #" "C2682225"
+		(property "LCSC Part #" "C48603651"
 			(at 330.2 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -7058,6 +7058,9 @@
 				)
 			)
 		)
+		(property "MP" "BH254R-40P" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "XFCN" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "XFCN" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "56570361-6e12-4c7e-9fa2-12ba9de4216c")
 		)
@@ -8546,7 +8549,7 @@
 				)
 			)
 		)
-		(property "Value" "SBH11-PBPC-D20-ST-BK"
+		(property "Value" "BH254R-40P"
 			(at 341.884 135.128 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8567,7 +8570,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://drawings-pdf.s3.amazonaws.com/11091.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/233cfef6f5c21db8046559b2286bdc44.pdf?productCode=C48603651"
 			(at 330.2 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -8578,7 +8581,7 @@
 				)
 			)
 		)
-		(property "Description" "CONN HEADER 2.54MM 40POS GOLD"
+		(property "Description" "40-position 2.54 mm dual-row right-angle THT box header, tin plated, 3 A/contact"
 			(at 330.2 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -8589,7 +8592,7 @@
 				)
 			)
 		)
-		(property "Height" "9.1"
+		(property "Height" ""
 			(at 330.2 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -8600,7 +8603,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "Sullins"
+		(property "Manufacturer_Name" "XFCN"
 			(at 330.2 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -8611,7 +8614,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "SBH11-PBPC-D20-ST-BK"
+		(property "Manufacturer_Part_Number" "BH254R-40P"
 			(at 330.2 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -8666,6 +8669,10 @@
 				)
 			)
 		)
+		(property "MP" "BH254R-40P" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "XFCN" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "XFCN" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C48603651" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "f5588b2b-dfbd-46ae-b1d0-baafcd2fe974")
 		)

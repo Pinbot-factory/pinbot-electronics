@@ -2140,17 +2140,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C22392669"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Manufacturer" "Texas Instruments"
 			(at 0 0 0)
 			(show_name no)
@@ -2467,15 +2456,6 @@
 			)
 		)
 		(property "ki_keywords" "C845075 IHLP4040DZER3R3M01 IND-SMD_L10.2-W10.2-LS10.8 Vishay Intertech"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				hide
-			)
-		)
-		(property "LCSC" "C845075"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4020,7 +4000,7 @@
 			)
 		)
 	)
-	(property "LCSC" "C5379115"
+	(property "LCSC Part #" "C5379115"
 		(at 0 0 0)
 		(show_name no)
 		(do_not_autoplace no)

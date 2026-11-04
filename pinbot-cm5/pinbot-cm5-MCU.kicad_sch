@@ -9325,7 +9325,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 123.19 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -9336,7 +9336,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C1525.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C14663"
 			(at 123.19 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -9347,7 +9347,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 16V X7R 0402"
+		(property "Description" "100nF ±10% 50V Ceramic Capacitor X7R 0603"
 			(at 123.19 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -9358,7 +9358,7 @@
 				)
 			)
 		)
-		(property "MP" "CL05B104KO5NNNC"
+		(property "MP" "CC0603KRX7R9BB104"
 			(at 123.19 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -9369,7 +9369,7 @@
 				)
 			)
 		)
-		(property "MF" "Samsung Electro-Mechanics"
+		(property "MF" "YAGEO"
 			(at 123.19 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -9380,7 +9380,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 123.19 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -9391,7 +9391,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C1525"
+		(property "LCSC Part #" "C14663"
 			(at 123.19 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -9582,7 +9582,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 162.56 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9593,7 +9593,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C138021.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C137753"
 			(at 162.56 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9604,7 +9604,7 @@
 				)
 			)
 		)
-		(property "Description" "27 ohm 1% 0402"
+		(property "Description" "100mW 27Ω 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 162.56 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9615,7 +9615,7 @@
 				)
 			)
 		)
-		(property "MP" "RC0402FR-0727RL"
+		(property "MP" "RC0603FR-0727RL"
 			(at 162.56 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9626,7 +9626,7 @@
 				)
 			)
 		)
-		(property "MF" "Yageo"
+		(property "MF" "YAGEO"
 			(at 162.56 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9637,7 +9637,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "YAGEO"
 			(at 162.56 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9648,7 +9648,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C138021"
+		(property "LCSC Part #" "C137753"
 			(at 162.56 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9705,7 +9705,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 129.54 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -9716,7 +9716,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C60490.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C98220"
 			(at 129.54 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -9727,7 +9727,7 @@
 				)
 			)
 		)
-		(property "Description" "10k 1% 0402"
+		(property "Description" "100mW 10kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 129.54 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -9738,7 +9738,7 @@
 				)
 			)
 		)
-		(property "MP" "RC0402FR-0710KL"
+		(property "MP" "RC0603FR-0710KL"
 			(at 129.54 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -9749,7 +9749,7 @@
 				)
 			)
 		)
-		(property "MF" "Yageo"
+		(property "MF" "YAGEO"
 			(at 129.54 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -9760,7 +9760,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "YAGEO"
 			(at 129.54 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -9771,7 +9771,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C60490"
+		(property "LCSC Part #" "C98220"
 			(at 129.54 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -10907,7 +10907,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 134.62 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -10918,7 +10918,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C1525.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C14663"
 			(at 134.62 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -10929,7 +10929,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 16V X7R 0402"
+		(property "Description" "100nF ±10% 50V Ceramic Capacitor X7R 0603"
 			(at 134.62 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -10940,7 +10940,7 @@
 				)
 			)
 		)
-		(property "MP" "CL05B104KO5NNNC"
+		(property "MP" "CC0603KRX7R9BB104"
 			(at 134.62 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -10951,7 +10951,7 @@
 				)
 			)
 		)
-		(property "MF" "Samsung Electro-Mechanics"
+		(property "MF" "YAGEO"
 			(at 134.62 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -10962,7 +10962,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 134.62 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -10973,7 +10973,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C1525"
+		(property "LCSC Part #" "C14663"
 			(at 134.62 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -11041,7 +11041,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 59.69 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -11052,7 +11052,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C60490.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C98220"
 			(at 59.69 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -11063,7 +11063,7 @@
 				)
 			)
 		)
-		(property "Description" "10k 1% 0402"
+		(property "Description" "100mW 10kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 59.69 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -11074,7 +11074,7 @@
 				)
 			)
 		)
-		(property "MP" "RC0402FR-0710KL"
+		(property "MP" "RC0603FR-0710KL"
 			(at 59.69 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -11085,7 +11085,7 @@
 				)
 			)
 		)
-		(property "MF" "Yageo"
+		(property "MF" "YAGEO"
 			(at 59.69 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -11096,7 +11096,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "YAGEO"
 			(at 59.69 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -11107,7 +11107,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C60490"
+		(property "LCSC Part #" "C98220"
 			(at 59.69 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -11287,7 +11287,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 168.91 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -11298,7 +11298,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C1525.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C14663"
 			(at 168.91 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -11309,7 +11309,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 16V X7R 0402"
+		(property "Description" "100nF ±10% 50V Ceramic Capacitor X7R 0603"
 			(at 168.91 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -11320,7 +11320,7 @@
 				)
 			)
 		)
-		(property "MP" "CL05B104KO5NNNC"
+		(property "MP" "CC0603KRX7R9BB104"
 			(at 168.91 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -11331,7 +11331,7 @@
 				)
 			)
 		)
-		(property "MF" "Samsung Electro-Mechanics"
+		(property "MF" "YAGEO"
 			(at 168.91 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -11342,7 +11342,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 168.91 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -11353,7 +11353,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C1525"
+		(property "LCSC Part #" "C14663"
 			(at 168.91 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -11772,7 +11772,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 247.65 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -11783,7 +11783,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C1525.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C14663"
 			(at 247.65 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -11794,7 +11794,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 16V X7R 0402"
+		(property "Description" "100nF ±10% 50V Ceramic Capacitor X7R 0603"
 			(at 247.65 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -11805,7 +11805,7 @@
 				)
 			)
 		)
-		(property "MP" "CL05B104KO5NNNC"
+		(property "MP" "CC0603KRX7R9BB104"
 			(at 247.65 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -11816,7 +11816,7 @@
 				)
 			)
 		)
-		(property "MF" "Samsung Electro-Mechanics"
+		(property "MF" "YAGEO"
 			(at 247.65 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -11827,7 +11827,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 247.65 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -11838,7 +11838,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C1525"
+		(property "LCSC Part #" "C14663"
 			(at 247.65 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -11906,7 +11906,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 259.08 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -11917,7 +11917,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C1525.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C14663"
 			(at 259.08 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -11928,7 +11928,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 16V X7R 0402"
+		(property "Description" "100nF ±10% 50V Ceramic Capacitor X7R 0603"
 			(at 259.08 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -11939,7 +11939,7 @@
 				)
 			)
 		)
-		(property "MP" "CL05B104KO5NNNC"
+		(property "MP" "CC0603KRX7R9BB104"
 			(at 259.08 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -11950,7 +11950,7 @@
 				)
 			)
 		)
-		(property "MF" "Samsung Electro-Mechanics"
+		(property "MF" "YAGEO"
 			(at 259.08 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -11961,7 +11961,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 259.08 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -11972,7 +11972,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C1525"
+		(property "LCSC Part #" "C14663"
 			(at 259.08 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -12544,7 +12544,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 158.75 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -12555,7 +12555,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C86285.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C1644"
 			(at 158.75 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -12566,7 +12566,7 @@
 				)
 			)
 		)
-		(property "Description" "15pF 50V C0G 0402"
+		(property "Description" "15pF ±5% 50V Ceramic Capacitor C0G 0603"
 			(at 158.75 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -12577,7 +12577,7 @@
 				)
 			)
 		)
-		(property "MP" "CL05C150JB5NNNC"
+		(property "MP" "CL10C150JB8NNNC"
 			(at 158.75 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -12610,7 +12610,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C86285"
+		(property "LCSC Part #" "C1644"
 			(at 158.75 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -12790,7 +12790,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 82.55 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -12801,7 +12801,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C106235.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C22548"
 			(at 82.55 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -12812,7 +12812,7 @@
 				)
 			)
 		)
-		(property "Description" "1k 1% 0402"
+		(property "Description" "100mW 1kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 82.55 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -12823,7 +12823,7 @@
 				)
 			)
 		)
-		(property "MP" "RC0402FR-071KL"
+		(property "MP" "RC0603FR-071KL"
 			(at 82.55 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -12834,7 +12834,7 @@
 				)
 			)
 		)
-		(property "MF" "Yageo"
+		(property "MF" "YAGEO"
 			(at 82.55 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -12845,7 +12845,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "YAGEO"
 			(at 82.55 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -12856,7 +12856,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C106235"
+		(property "LCSC Part #" "C22548"
 			(at 82.55 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -13035,7 +13035,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 166.37 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -13046,7 +13046,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C106235.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C22548"
 			(at 166.37 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -13057,7 +13057,7 @@
 				)
 			)
 		)
-		(property "Description" "1k 1% 0402"
+		(property "Description" "100mW 1kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 166.37 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -13068,7 +13068,7 @@
 				)
 			)
 		)
-		(property "MP" "RC0402FR-071KL"
+		(property "MP" "RC0603FR-071KL"
 			(at 166.37 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -13079,7 +13079,7 @@
 				)
 			)
 		)
-		(property "MF" "Yageo"
+		(property "MF" "YAGEO"
 			(at 166.37 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -13090,7 +13090,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "YAGEO"
 			(at 166.37 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -13101,7 +13101,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C106235"
+		(property "LCSC Part #" "C22548"
 			(at 166.37 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -13386,7 +13386,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 236.22 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -13397,7 +13397,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C1525.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C14663"
 			(at 236.22 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -13408,7 +13408,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 16V X7R 0402"
+		(property "Description" "100nF ±10% 50V Ceramic Capacitor X7R 0603"
 			(at 236.22 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -13419,7 +13419,7 @@
 				)
 			)
 		)
-		(property "MP" "CL05B104KO5NNNC"
+		(property "MP" "CC0603KRX7R9BB104"
 			(at 236.22 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -13430,7 +13430,7 @@
 				)
 			)
 		)
-		(property "MF" "Samsung Electro-Mechanics"
+		(property "MF" "YAGEO"
 			(at 236.22 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -13441,7 +13441,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 236.22 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -13452,7 +13452,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C1525"
+		(property "LCSC Part #" "C14663"
 			(at 236.22 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -13655,7 +13655,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 204.47 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -13666,7 +13666,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C1525.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C14663"
 			(at 204.47 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -13677,7 +13677,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 16V X7R 0402"
+		(property "Description" "100nF ±10% 50V Ceramic Capacitor X7R 0603"
 			(at 204.47 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -13688,7 +13688,7 @@
 				)
 			)
 		)
-		(property "MP" "CL05B104KO5NNNC"
+		(property "MP" "CC0603KRX7R9BB104"
 			(at 204.47 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -13699,7 +13699,7 @@
 				)
 			)
 		)
-		(property "MF" "Samsung Electro-Mechanics"
+		(property "MF" "YAGEO"
 			(at 204.47 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -13710,7 +13710,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 204.47 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -13721,7 +13721,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C1525"
+		(property "LCSC Part #" "C14663"
 			(at 204.47 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -13952,7 +13952,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 177.8 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -13963,7 +13963,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C82453.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C19666"
 			(at 177.8 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -13974,7 +13974,7 @@
 				)
 			)
 		)
-		(property "Description" "4.7uF 6.3V X5R 0402; Raspberry Pi reference VREG capacitor"
+		(property "Description" "4.7uF ±10% 16V Ceramic Capacitor X5R 0603"
 			(at 177.8 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -13985,7 +13985,7 @@
 				)
 			)
 		)
-		(property "MP" "GRM155R60J475ME47D"
+		(property "MP" "CL10A475KO8NNNC"
 			(at 177.8 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -13996,7 +13996,7 @@
 				)
 			)
 		)
-		(property "MF" "Murata"
+		(property "MF" "Samsung Electro-Mechanics"
 			(at 177.8 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -14007,7 +14007,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 177.8 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -14018,7 +14018,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C82453"
+		(property "LCSC Part #" "C19666"
 			(at 177.8 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -14227,7 +14227,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 162.56 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -14238,7 +14238,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C138021.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C137753"
 			(at 162.56 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -14249,7 +14249,7 @@
 				)
 			)
 		)
-		(property "Description" "27 ohm 1% 0402"
+		(property "Description" "100mW 27Ω 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 162.56 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -14260,7 +14260,7 @@
 				)
 			)
 		)
-		(property "MP" "RC0402FR-0727RL"
+		(property "MP" "RC0603FR-0727RL"
 			(at 162.56 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -14271,7 +14271,7 @@
 				)
 			)
 		)
-		(property "MF" "Yageo"
+		(property "MF" "YAGEO"
 			(at 162.56 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -14282,7 +14282,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "YAGEO"
 			(at 162.56 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -14293,7 +14293,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C138021"
+		(property "LCSC Part #" "C137753"
 			(at 162.56 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -14426,7 +14426,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 157.48 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -14437,7 +14437,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C1525.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C14663"
 			(at 157.48 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -14448,7 +14448,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 16V X7R 0402"
+		(property "Description" "100nF ±10% 50V Ceramic Capacitor X7R 0603"
 			(at 157.48 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -14459,7 +14459,7 @@
 				)
 			)
 		)
-		(property "MP" "CL05B104KO5NNNC"
+		(property "MP" "CC0603KRX7R9BB104"
 			(at 157.48 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -14470,7 +14470,7 @@
 				)
 			)
 		)
-		(property "MF" "Samsung Electro-Mechanics"
+		(property "MF" "YAGEO"
 			(at 157.48 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -14481,7 +14481,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 157.48 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -14492,7 +14492,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C1525"
+		(property "LCSC Part #" "C14663"
 			(at 157.48 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -14636,7 +14636,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 358.14 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -14647,7 +14647,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C60490.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C98220"
 			(at 358.14 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -14658,7 +14658,7 @@
 				)
 			)
 		)
-		(property "Description" "10k 1% 0402"
+		(property "Description" "100mW 10kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 358.14 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -14669,7 +14669,7 @@
 				)
 			)
 		)
-		(property "MP" "RC0402FR-0710KL"
+		(property "MP" "RC0603FR-0710KL"
 			(at 358.14 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -14680,7 +14680,7 @@
 				)
 			)
 		)
-		(property "MF" "Yageo"
+		(property "MF" "YAGEO"
 			(at 358.14 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -14691,7 +14691,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "YAGEO"
 			(at 358.14 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -14702,7 +14702,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C60490"
+		(property "LCSC Part #" "C98220"
 			(at 358.14 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -15153,7 +15153,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 180.34 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -15164,7 +15164,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C1525.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C14663"
 			(at 180.34 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -15175,7 +15175,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 16V X7R 0402"
+		(property "Description" "100nF ±10% 50V Ceramic Capacitor X7R 0603"
 			(at 180.34 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -15186,7 +15186,7 @@
 				)
 			)
 		)
-		(property "MP" "CL05B104KO5NNNC"
+		(property "MP" "CC0603KRX7R9BB104"
 			(at 180.34 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -15197,7 +15197,7 @@
 				)
 			)
 		)
-		(property "MF" "Samsung Electro-Mechanics"
+		(property "MF" "YAGEO"
 			(at 180.34 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -15208,7 +15208,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 180.34 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -15219,7 +15219,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C1525"
+		(property "LCSC Part #" "C14663"
 			(at 180.34 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -15497,7 +15497,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 104.14 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -15508,7 +15508,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C1525.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C14663"
 			(at 104.14 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -15519,7 +15519,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 16V X7R 0402"
+		(property "Description" "100nF ±10% 50V Ceramic Capacitor X7R 0603"
 			(at 104.14 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -15530,7 +15530,7 @@
 				)
 			)
 		)
-		(property "MP" "CL05B104KO5NNNC"
+		(property "MP" "CC0603KRX7R9BB104"
 			(at 104.14 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -15541,7 +15541,7 @@
 				)
 			)
 		)
-		(property "MF" "Samsung Electro-Mechanics"
+		(property "MF" "YAGEO"
 			(at 104.14 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -15552,7 +15552,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 104.14 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -15563,7 +15563,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C1525"
+		(property "LCSC Part #" "C14663"
 			(at 104.14 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -15696,7 +15696,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 355.6 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -15707,7 +15707,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C60490.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C98220"
 			(at 355.6 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -15718,7 +15718,7 @@
 				)
 			)
 		)
-		(property "Description" "10k 1% 0402"
+		(property "Description" "100mW 10kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 355.6 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -15729,7 +15729,7 @@
 				)
 			)
 		)
-		(property "MP" "RC0402FR-0710KL"
+		(property "MP" "RC0603FR-0710KL"
 			(at 355.6 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -15740,7 +15740,7 @@
 				)
 			)
 		)
-		(property "MF" "Yageo"
+		(property "MF" "YAGEO"
 			(at 355.6 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -15751,7 +15751,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "YAGEO"
 			(at 355.6 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -15762,7 +15762,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C60490"
+		(property "LCSC Part #" "C98220"
 			(at 355.6 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -16398,7 +16398,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 173.99 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -16409,7 +16409,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C138002.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C23140"
 			(at 173.99 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -16420,7 +16420,7 @@
 				)
 			)
 		)
-		(property "Description" "33 ohm 1% 0402"
+		(property "Description" "33Ω ±1% 100mW 0603 Thick Film Resistor"
 			(at 173.99 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -16431,7 +16431,7 @@
 				)
 			)
 		)
-		(property "MP" "RC0402FR-0733RL"
+		(property "MP" "0603WAF330JT5E"
 			(at 173.99 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -16442,7 +16442,7 @@
 				)
 			)
 		)
-		(property "MF" "Yageo"
+		(property "MF" "UNI-ROYAL"
 			(at 173.99 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -16453,7 +16453,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 173.99 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -16464,7 +16464,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C138002"
+		(property "LCSC Part #" "C23140"
 			(at 173.99 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -17203,7 +17203,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 191.77 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -17214,7 +17214,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C1525.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C14663"
 			(at 191.77 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -17225,7 +17225,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 16V X7R 0402"
+		(property "Description" "100nF ±10% 50V Ceramic Capacitor X7R 0603"
 			(at 191.77 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -17236,7 +17236,7 @@
 				)
 			)
 		)
-		(property "MP" "CL05B104KO5NNNC"
+		(property "MP" "CC0603KRX7R9BB104"
 			(at 191.77 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -17247,7 +17247,7 @@
 				)
 			)
 		)
-		(property "MF" "Samsung Electro-Mechanics"
+		(property "MF" "YAGEO"
 			(at 191.77 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -17258,7 +17258,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 191.77 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -17269,7 +17269,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C1525"
+		(property "LCSC Part #" "C14663"
 			(at 191.77 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -17489,7 +17489,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 215.9 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -17500,7 +17500,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C1525.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C14663"
 			(at 215.9 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -17511,7 +17511,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 16V X7R 0402"
+		(property "Description" "100nF ±10% 50V Ceramic Capacitor X7R 0603"
 			(at 215.9 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -17522,7 +17522,7 @@
 				)
 			)
 		)
-		(property "MP" "CL05B104KO5NNNC"
+		(property "MP" "CC0603KRX7R9BB104"
 			(at 215.9 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -17533,7 +17533,7 @@
 				)
 			)
 		)
-		(property "MF" "Samsung Electro-Mechanics"
+		(property "MF" "YAGEO"
 			(at 215.9 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -17544,7 +17544,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 215.9 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -17555,7 +17555,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C1525"
+		(property "LCSC Part #" "C14663"
 			(at 215.9 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -17634,7 +17634,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 57.15 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -17645,7 +17645,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C106235.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C22548"
 			(at 57.15 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -17656,7 +17656,7 @@
 				)
 			)
 		)
-		(property "Description" "1k 1% 0402"
+		(property "Description" "100mW 1kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 57.15 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -17667,7 +17667,7 @@
 				)
 			)
 		)
-		(property "MP" "RC0402FR-071KL"
+		(property "MP" "RC0603FR-071KL"
 			(at 57.15 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -17678,7 +17678,7 @@
 				)
 			)
 		)
-		(property "MF" "Yageo"
+		(property "MF" "YAGEO"
 			(at 57.15 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -17689,7 +17689,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "YAGEO"
 			(at 57.15 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -17700,7 +17700,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C106235"
+		(property "LCSC Part #" "C22548"
 			(at 57.15 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -17833,7 +17833,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 146.05 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -17844,7 +17844,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C1525.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C14663"
 			(at 146.05 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -17855,7 +17855,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 16V X7R 0402"
+		(property "Description" "100nF ±10% 50V Ceramic Capacitor X7R 0603"
 			(at 146.05 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -17866,7 +17866,7 @@
 				)
 			)
 		)
-		(property "MP" "CL05B104KO5NNNC"
+		(property "MP" "CC0603KRX7R9BB104"
 			(at 146.05 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -17877,7 +17877,7 @@
 				)
 			)
 		)
-		(property "MF" "Samsung Electro-Mechanics"
+		(property "MF" "YAGEO"
 			(at 146.05 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -17888,7 +17888,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "YAGEO"
 			(at 146.05 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -17899,7 +17899,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C1525"
+		(property "LCSC Part #" "C14663"
 			(at 146.05 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -18110,7 +18110,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C5993812"
 			(at 105.41 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -18677,7 +18677,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 139.7 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -18688,7 +18688,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C86285.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C1644"
 			(at 139.7 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -18699,7 +18699,7 @@
 				)
 			)
 		)
-		(property "Description" "15pF 50V C0G 0402"
+		(property "Description" "15pF ±5% 50V Ceramic Capacitor C0G 0603"
 			(at 139.7 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -18710,7 +18710,7 @@
 				)
 			)
 		)
-		(property "MP" "CL05C150JB5NNNC"
+		(property "MP" "CL10C150JB8NNNC"
 			(at 139.7 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -18743,7 +18743,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C86285"
+		(property "LCSC Part #" "C1644"
 			(at 139.7 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -19503,7 +19503,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 104.14 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -19514,7 +19514,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C60490.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C98220"
 			(at 104.14 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -19525,7 +19525,7 @@
 				)
 			)
 		)
-		(property "Description" "10k 1% 0402"
+		(property "Description" "100mW 10kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 104.14 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -19536,7 +19536,7 @@
 				)
 			)
 		)
-		(property "MP" "RC0402FR-0710KL"
+		(property "MP" "RC0603FR-0710KL"
 			(at 104.14 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -19547,7 +19547,7 @@
 				)
 			)
 		)
-		(property "MF" "Yageo"
+		(property "MF" "YAGEO"
 			(at 104.14 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -19558,7 +19558,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "YAGEO"
 			(at 104.14 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -19569,7 +19569,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C60490"
+		(property "LCSC Part #" "C98220"
 			(at 104.14 33.02 0)
 			(hide yes)
 			(show_name no)

@@ -710,7 +710,7 @@
 					)
 				)
 			)
-			(property "LCSC" "C89647"
+			(property "LCSC Part #" "C89647"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1664,6 +1664,10 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C160390" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "BM04B-SRSS-TB(LF)(SN)" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "JST" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "JST" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "68491d80-eca8-4b0a-80f2-33715e13c311")
 		)
@@ -3048,7 +3052,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C89647"
+		(property "LCSC Part #" "C89647"
 			(at 107.95 91.44 0)
 			(hide yes)
 			(show_name no)

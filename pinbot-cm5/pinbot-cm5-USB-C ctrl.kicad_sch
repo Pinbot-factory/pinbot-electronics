@@ -1318,7 +1318,7 @@
 					)
 				)
 			)
-			(property "LCSC" "C5379115"
+			(property "LCSC Part #" "C5379115"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3517,7 +3517,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5379115"
+		(property "LCSC Part #" "C5379115"
 			(at 44.45 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -3540,17 +3540,6 @@
 			)
 		)
 		(property "Manufacturer Part" "HC-TYPE-C-16P-FLS7.2-5A-11"
-			(at 44.45 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C5379115"
 			(at 44.45 88.9 0)
 			(hide yes)
 			(show_name no)

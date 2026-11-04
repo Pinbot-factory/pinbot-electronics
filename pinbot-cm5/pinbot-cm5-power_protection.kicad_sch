@@ -4406,6 +4406,10 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C22764" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "0603WAF1101T5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "07da54a2-7272-4581-9d47-7cb834b0007d")
 		)
@@ -4508,6 +4512,10 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C2167348" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "C0603C472J5GACTU" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "KEMET" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "KEMET" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "0f6ddba6-e6b1-4998-bdcf-eba455e31014")
 		)
@@ -4610,6 +4618,10 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C77102" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "GRM32ER71H106KA12L" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "Murata" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Murata" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "d1ec1d08-4b4c-4ea3-912a-7e15e450e1cd")
 		)
@@ -4712,6 +4724,10 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C2168932" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "GRM1885C1H202JA01D" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "Murata" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Murata" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "4611b330-6c48-4e44-89d1-71f30d30bdef")
 		)
@@ -4966,6 +4982,10 @@
 				(justify left)
 			)
 		)
+		(property "LCSC Part #" "C20607218" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "TPS259830LNRGER" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "Texas Instruments" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Texas Instruments" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "12"
 			(uuid "8b54143c-d8a4-4bff-8e2a-906a351aa237")
 		)
@@ -5613,6 +5633,10 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C77102" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "GRM32ER71H106KA12L" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "Murata" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Murata" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "81191214-3dcc-4ab0-9d2e-e3470424ab2e")
 		)
@@ -5906,7 +5930,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C107076"
 			(at 207.01 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -5938,7 +5962,7 @@
 				)
 			)
 		)
-		(property "TKC" "C0G"
+		(property "TKC" "X7R"
 			(at 207.01 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -5949,6 +5973,11 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C107076" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "CC0603KRX7R9BB153" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "YAGEO" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "YAGEO" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Tolerance" "10%" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "f000d0be-51b3-4a2f-9401-ad6369089c92")
 		)
@@ -6463,6 +6492,10 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C2168932" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "GRM1885C1H202JA01D" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "Murata" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Murata" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "1b480a33-1f52-4d64-8a92-788f56f6d2d7")
 		)
@@ -6841,6 +6874,10 @@
 				(justify left top)
 			)
 		)
+		(property "LCSC Part #" "C85100" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "B560C-13-F" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "Diodes Incorporated" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Diodes Incorporated" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "16008249-eb30-497d-864b-3a073f78a6ed")
 		)
@@ -6920,6 +6957,10 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C23157" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "0603WAF300KT5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "b8cb1b0c-7635-420d-b407-9480b00e19d7")
 		)
@@ -7391,7 +7432,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-BSZ0909LS-DataSheet-v02_00-EN.pdf?fileId=5546d46271bf4f9201720e9f226c7cdc"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C3279293.html"
 			(at 231.14 245.72 0)
 			(hide yes)
 			(show_name no)
@@ -7498,6 +7539,10 @@
 				(justify left top)
 			)
 		)
+		(property "LCSC Part #" "C3279293" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "ISZ034N06LM5ATMA1" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "Infineon" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Infineon" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "2"
 			(uuid "2b7340d5-7641-4d42-80a4-4eadc681efcf")
 		)

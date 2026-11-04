@@ -2763,7 +2763,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tpd2eusb30a.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd4eusb30.pdf"
 			(at 170.18 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -2785,7 +2785,7 @@
 				)
 			)
 		)
-		(property "Field4" "Farnell"
+		(property "Field4" ""
 			(at 170.18 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -2796,7 +2796,7 @@
 				)
 			)
 		)
-		(property "Field5" "2335455"
+		(property "Field5" ""
 			(at 170.18 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -2807,7 +2807,7 @@
 				)
 			)
 		)
-		(property "Field6" "CDDFN10-3324P-13"
+		(property "Field6" ""
 			(at 170.18 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -2818,7 +2818,7 @@
 				)
 			)
 		)
-		(property "Field7" "Bourns"
+		(property "Field7" ""
 			(at 170.18 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -2829,7 +2829,7 @@
 				)
 			)
 		)
-		(property "Field8" "UDIO00346"
+		(property "Field8" ""
 			(at 170.18 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -2851,6 +2851,10 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C90627" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "TPD4EUSB30DQAR" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "Texas Instruments" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Texas Instruments" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "6d8c11bf-161a-4eb7-a61b-4d02fae97d19")
 		)
@@ -2921,7 +2925,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 204.47 98.298 90)
 			(hide yes)
 			(show_name no)
@@ -2932,7 +2936,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/passive/resistor/chip_resistor/mcr-e.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C23179"
 			(at 204.47 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -2943,7 +2947,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "470Ω ±1% 100mW 0603 Thick Film Resistor"
 			(at 204.47 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -2954,7 +2958,7 @@
 				)
 			)
 		)
-		(property "Field4" "Farnell"
+		(property "Field4" ""
 			(at 204.47 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -2965,7 +2969,7 @@
 				)
 			)
 		)
-		(property "Field5" "9239197"
+		(property "Field5" ""
 			(at 204.47 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -2976,7 +2980,7 @@
 				)
 			)
 		)
-		(property "Field7" "KOA EUROPE GMBH"
+		(property "Field7" ""
 			(at 204.47 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -2987,7 +2991,7 @@
 				)
 			)
 		)
-		(property "Field6" "RK73G1ETQTP4700D         "
+		(property "Field6" ""
 			(at 204.47 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -2998,7 +3002,7 @@
 				)
 			)
 		)
-		(property "Field8" "120887981"
+		(property "Field8" ""
 			(at 204.47 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -3009,7 +3013,7 @@
 				)
 			)
 		)
-		(property "Part Description" "Resistor 470R M1005 1% 63mW"
+		(property "Part Description" "Resistor 470R 0603 1% 100mW"
 			(at 204.47 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -3020,6 +3024,10 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C23179" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "0603WAF4700T5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "0954b443-bd9b-44b2-bd91-98a72dc34b48")
 		)
@@ -3099,6 +3107,10 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C17514" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "0805W8F1004T5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "9cf65e90-0f33-49df-b10b-d392774d4af5")
 		)
@@ -3159,7 +3171,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/4b09cf89974880aeec05659df6478d62.pdf?productCode=C7503858"
 			(at 193.04 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -3191,7 +3203,7 @@
 				)
 			)
 		)
-		(property "TKC" "X7R"
+		(property "TKC" "C0G"
 			(at 193.04 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -3202,6 +3214,11 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C7503858" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "MT32N223J102EGE" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "PSA" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Prosperity Dielectrics (PSA)" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Tolerance" "5%" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "8991a912-9c33-4c44-9ce1-aec7a989593e")
 		)
@@ -3368,6 +3385,10 @@
 				(justify left top)
 			)
 		)
+		(property "LCSC Part #" "C5693014" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "ARJM11D7-502-AB-EW2" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "Abracon" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Abracon" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "5"
 			(uuid "c7eb70af-5055-40ff-89a8-6c94c756ab6f")
 		)
@@ -3512,6 +3533,10 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C282519" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "TCC0603X7R104K500CT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "CCTC" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "CCTC" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "dfb8df26-1fb2-42e9-b0c5-48989f2909ac")
 		)
@@ -3942,7 +3967,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 204.47 93.218 90)
 			(hide yes)
 			(show_name no)
@@ -3953,7 +3978,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/passive/resistor/chip_resistor/mcr-e.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C23179"
 			(at 204.47 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -3964,7 +3989,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "470Ω ±1% 100mW 0603 Thick Film Resistor"
 			(at 204.47 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -3975,7 +4000,7 @@
 				)
 			)
 		)
-		(property "Field4" "Farnell"
+		(property "Field4" ""
 			(at 204.47 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -3986,7 +4011,7 @@
 				)
 			)
 		)
-		(property "Field5" "9239197"
+		(property "Field5" ""
 			(at 204.47 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -3997,7 +4022,7 @@
 				)
 			)
 		)
-		(property "Field7" "KOA EUROPE GMBH"
+		(property "Field7" ""
 			(at 204.47 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -4008,7 +4033,7 @@
 				)
 			)
 		)
-		(property "Field6" "RK73G1ETQTP4700D         "
+		(property "Field6" ""
 			(at 204.47 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -4019,7 +4044,7 @@
 				)
 			)
 		)
-		(property "Field8" "120887981"
+		(property "Field8" ""
 			(at 204.47 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -4030,7 +4055,7 @@
 				)
 			)
 		)
-		(property "Part Description" "Resistor 470R M1005 1% 63mW"
+		(property "Part Description" "Resistor 470R 0603 1% 100mW"
 			(at 204.47 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -4041,6 +4066,10 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C23179" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "0603WAF4700T5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "c28ac2f9-d8dd-4538-b282-2450d886a831")
 		)
@@ -4176,7 +4205,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tpd2eusb30a.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd4eusb30.pdf"
 			(at 170.18 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -4198,7 +4227,7 @@
 				)
 			)
 		)
-		(property "Field4" "Farnell"
+		(property "Field4" ""
 			(at 170.18 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -4209,7 +4238,7 @@
 				)
 			)
 		)
-		(property "Field5" "2335455"
+		(property "Field5" ""
 			(at 170.18 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -4220,7 +4249,7 @@
 				)
 			)
 		)
-		(property "Field6" "CDDFN10-3324P-13"
+		(property "Field6" ""
 			(at 170.18 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -4231,7 +4260,7 @@
 				)
 			)
 		)
-		(property "Field7" "Bourns"
+		(property "Field7" ""
 			(at 170.18 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -4242,7 +4271,7 @@
 				)
 			)
 		)
-		(property "Field8" "UDIO00346"
+		(property "Field8" ""
 			(at 170.18 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -4264,6 +4293,10 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C90627" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "TPD4EUSB30DQAR" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "Texas Instruments" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Texas Instruments" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "214d5c29-fe1c-48b2-8e4b-72064a01692c")
 		)

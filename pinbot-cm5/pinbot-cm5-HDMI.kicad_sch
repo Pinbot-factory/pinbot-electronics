@@ -368,7 +368,7 @@
 					)
 				)
 			)
-			(property "LCSC" "C41347845"
+			(property "LCSC Part #" "C41347845"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4531,7 +4531,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C3235509"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -4722,6 +4722,10 @@
 				(justify left top)
 			)
 		)
+		(property "LCSC Part #" "C503418" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "PUSB3FR4Z" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "Nexperia" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Nexperia" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "7"
 			(uuid "e1487686-c486-4cc6-b0a2-0aee9bff2ac1")
 		)
@@ -4980,6 +4984,10 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C17514" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "0805W8F1004T5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "68b04919-d124-4e15-9eb1-2b6aa2761c7e")
 		)
@@ -5083,6 +5091,10 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C282519" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "TCC0603X7R104K500CT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "CCTC" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "CCTC" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "7a69d14c-52b7-4571-96a7-b04e1c522b03")
 		)
@@ -5220,7 +5232,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/4b09cf89974880aeec05659df6478d62.pdf?productCode=C7503858"
 			(at 204.47 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -5252,7 +5264,7 @@
 				)
 			)
 		)
-		(property "TKC" "X7R"
+		(property "TKC" "C0G"
 			(at 204.47 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -5263,6 +5275,11 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C7503858" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "MT32N223J102EGE" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "PSA" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Prosperity Dielectrics (PSA)" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Tolerance" "5%" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "b3fcf568-32f2-45dd-8555-1752a8ebe4e5")
 		)
@@ -5501,7 +5518,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C41347845"
+		(property "LCSC Part #" "C41347845"
 			(at 241.3 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -5673,6 +5690,10 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C7519" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "USBLC6-2SC6" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "STMicroelectronics" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "STMicroelectronics" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "3"
 			(uuid "4aabc734-f6a0-4f9a-b97c-eb2ce87b0a76")
 		)
@@ -5864,6 +5885,10 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C282519" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "TCC0603X7R104K500CT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "CCTC" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "CCTC" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "8fee7e6d-d8a3-42de-a2f6-e6553ee20eff")
 		)
@@ -6263,6 +6288,10 @@
 				(justify left top)
 			)
 		)
+		(property "LCSC Part #" "C503418" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "PUSB3FR4Z" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "Nexperia" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Nexperia" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "7"
 			(uuid "273a3eda-0ec2-4532-a39b-2bbb02eabe67")
 		)
@@ -6701,6 +6730,10 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C282519" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "TCC0603X7R104K500CT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "CCTC" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "CCTC" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "24f22a44-90b2-4be4-b4ba-c611238622d9")
 		)
@@ -6864,6 +6897,10 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C7519" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "USBLC6-2SC6" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "STMicroelectronics" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "STMicroelectronics" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "3"
 			(uuid "fa1faa62-1004-4578-b4ac-fc4616c2ac0a")
 		)

@@ -12594,7 +12594,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 330.2 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -12605,7 +12605,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C60490.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C98220"
 			(at 330.2 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -12616,7 +12616,7 @@
 				)
 			)
 		)
-		(property "Description" "10k 1% 0402"
+		(property "Description" "100mW 10kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 330.2 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -12627,7 +12627,7 @@
 				)
 			)
 		)
-		(property "MP" "RC0402FR-0710KL"
+		(property "MP" "RC0603FR-0710KL"
 			(at 330.2 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -12638,7 +12638,7 @@
 				)
 			)
 		)
-		(property "MF" "Yageo"
+		(property "MF" "YAGEO"
 			(at 330.2 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -12649,7 +12649,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "YAGEO"
 			(at 330.2 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -12660,7 +12660,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C60490"
+		(property "LCSC Part #" "C98220"
 			(at 330.2 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -12963,7 +12963,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x04"
+		(property "Value" "PZ254V-11-04P"
 			(at 81.28 250.19 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12984,7 +12984,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3b85a1cdf6ed945f2e278f00c1e42442.pdf"
 			(at 81.28 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -13017,6 +13017,10 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C2691448" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "PZ254V-11-04P" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "XFCN" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "XFCN" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "3"
 			(uuid "f2cef9ad-6f80-47fe-a9e6-2f5048eb7d6d")
 		)
@@ -13257,6 +13261,10 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C95177" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "RC0603JR-070RL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "Yageo" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Yageo" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "78750aab-41c9-471c-a270-ba85b2ea095d")
 		)
@@ -13444,7 +13452,7 @@
 				)
 			)
 		)
-		(property "Field7" "Hirose"
+		(property "Field7" "Amphenol"
 			(at -10.16 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -13455,7 +13463,7 @@
 				)
 			)
 		)
-		(property "Part Description" "	100 Position Connector Receptacle, Center Strip Contacts Surface Mount Gold"
+		(property "Part Description" "2x 10164227-1001A1RLF; two 100-position board-to-board receptacles; composite footprint"
 			(at -10.16 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -13466,6 +13474,11 @@
 				)
 			)
 		)
+		(property "MP" "10164227-1001A1RLF" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "Amphenol" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Amphenol" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "BOM Note" "2x 10164227-1001A1RLF" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Assembly Quantity" "2" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "572b3416-10dc-424b-a692-7c4d190a122a")
 		)
@@ -15551,6 +15564,10 @@
 				(justify left top)
 			)
 		)
+		(property "LCSC Part #" "C238067" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "1056" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "Keystone" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Keystone" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "C1"
 			(uuid "850a1a20-a800-4596-8c2b-4725a537e64e")
 		)
@@ -17819,7 +17836,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 368.3 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -17830,7 +17847,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C60490.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C98220"
 			(at 368.3 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -17841,7 +17858,7 @@
 				)
 			)
 		)
-		(property "Description" "10k 1% 0402"
+		(property "Description" "100mW 10kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 368.3 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -17852,7 +17869,7 @@
 				)
 			)
 		)
-		(property "MP" "RC0402FR-0710KL"
+		(property "MP" "RC0603FR-0710KL"
 			(at 368.3 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -17863,7 +17880,7 @@
 				)
 			)
 		)
-		(property "MF" "Yageo"
+		(property "MF" "YAGEO"
 			(at 368.3 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -17874,7 +17891,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "YAGEO"
 			(at 368.3 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -17885,7 +17902,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C60490"
+		(property "LCSC Part #" "C98220"
 			(at 368.3 238.76 0)
 			(hide yes)
 			(show_name no)

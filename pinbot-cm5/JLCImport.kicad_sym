@@ -64,7 +64,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22466648"
+		(property "LCSC Part #" "C22466648"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -527,7 +527,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C41347845"
+		(property "LCSC Part #" "C41347845"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1026,7 +1026,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22392669"
+		(property "LCSC Part #" "C22392669"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1338,7 +1338,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5187475"
+		(property "LCSC Part #" "C5187475"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1944,7 +1944,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2761461"
+		(property "LCSC Part #" "C2761461"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2284,7 +2284,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5815189"
+		(property "LCSC Part #" "C5815189"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2689,7 +2689,7 @@
     (property "ki_keywords" "C3911435 Coilcraft IND-SMD_L7.5-W7.2-1 XAL7070-332MEC" (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
-    (property "LCSC" "C3911435" (at 0 0 0)
+    (property "LCSC Part #" "C3911435" (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Manufacturer" "Coilcraft" (at 0 0 0)
@@ -2747,7 +2747,7 @@
     (property "ki_keywords" "C1210 C21397 GRM32ER71E226KE15L Murata Electronics" (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
-    (property "LCSC" "C21397" (at 0 0 0)
+    (property "LCSC Part #" "C21397" (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Manufacturer" "Murata Electronics" (at 0 0 0)
@@ -2809,7 +2809,7 @@
     (property "ki_keywords" "C845075 IHLP4040DZER3R3M01 IND-SMD_L10.2-W10.2-LS10.8 Vishay Intertech" (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
-    (property "LCSC" "C845075" (at 0 0 0)
+    (property "LCSC Part #" "C845075" (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Manufacturer" "Vishay Intertech" (at 0 0 0)
@@ -2867,7 +2867,7 @@
     (property "ki_keywords" "C720524 USB-226-BRW USB-A-TH_USB-226-BRW XUNPU" (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
-    (property "LCSC" "C720524" (at 0 0 0)
+    (property "LCSC Part #" "C720524" (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Manufacturer" "XUNPU" (at 0 0 0)

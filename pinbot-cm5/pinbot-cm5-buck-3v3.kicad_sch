@@ -4458,7 +4458,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C1330991"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)

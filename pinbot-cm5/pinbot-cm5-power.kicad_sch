@@ -2764,17 +2764,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C98220"
-			(at 39.37 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "d5b3ebfb-127b-48ac-9f8e-8f03bf2e7cf8")
 		)
@@ -3901,7 +3890,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 69.85 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -3912,7 +3901,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C106235.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C22548"
 			(at 69.85 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -3923,7 +3912,7 @@
 				)
 			)
 		)
-		(property "Description" "1k 1% 0402"
+		(property "Description" "100mW 1kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 69.85 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -3934,7 +3923,7 @@
 				)
 			)
 		)
-		(property "MP" "RC0402FR-071KL"
+		(property "MP" "RC0603FR-071KL"
 			(at 69.85 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -3945,7 +3934,7 @@
 				)
 			)
 		)
-		(property "MF" "Yageo"
+		(property "MF" "YAGEO"
 			(at 69.85 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -3956,7 +3945,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "YAGEO"
 			(at 69.85 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -3967,7 +3956,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C106235"
+		(property "LCSC Part #" "C22548"
 			(at 69.85 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -4035,7 +4024,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 69.85 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -4046,7 +4035,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C106235.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C22548"
 			(at 69.85 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -4057,7 +4046,7 @@
 				)
 			)
 		)
-		(property "Description" "1k 1% 0402"
+		(property "Description" "100mW 1kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 69.85 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -4068,7 +4057,7 @@
 				)
 			)
 		)
-		(property "MP" "RC0402FR-071KL"
+		(property "MP" "RC0603FR-071KL"
 			(at 69.85 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -4079,7 +4068,7 @@
 				)
 			)
 		)
-		(property "MF" "Yageo"
+		(property "MF" "YAGEO"
 			(at 69.85 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -4090,7 +4079,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "YAGEO"
 			(at 69.85 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -4101,7 +4090,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C106235"
+		(property "LCSC Part #" "C22548"
 			(at 69.85 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -5687,17 +5676,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C98220"
-			(at 39.37 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "da78d8a3-5bcc-49e2-a720-0a5d55a82aa8")
 		)
@@ -6271,6 +6249,10 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C14675" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "RC0603FR-07100KL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MF" "Yageo" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Yageo" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(pin "1"
 			(uuid "5720e16e-46d1-4097-b387-12eeb4e44731")
 		)
@@ -7204,7 +7186,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 54.61 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -7215,7 +7197,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C106235.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C22548"
 			(at 54.61 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -7226,7 +7208,7 @@
 				)
 			)
 		)
-		(property "Description" "1k 1% 0402"
+		(property "Description" "100mW 1kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 54.61 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -7237,7 +7219,7 @@
 				)
 			)
 		)
-		(property "MP" "RC0402FR-071KL"
+		(property "MP" "RC0603FR-071KL"
 			(at 54.61 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -7248,7 +7230,7 @@
 				)
 			)
 		)
-		(property "MF" "Yageo"
+		(property "MF" "YAGEO"
 			(at 54.61 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -7259,7 +7241,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "YAGEO"
 			(at 54.61 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -7270,7 +7252,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C106235"
+		(property "LCSC Part #" "C22548"
 			(at 54.61 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -7981,7 +7963,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 54.61 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -7992,7 +7974,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C106235.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C22548"
 			(at 54.61 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -8003,7 +7985,7 @@
 				)
 			)
 		)
-		(property "Description" "1k 1% 0402"
+		(property "Description" "100mW 1kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 54.61 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -8014,7 +7996,7 @@
 				)
 			)
 		)
-		(property "MP" "RC0402FR-071KL"
+		(property "MP" "RC0603FR-071KL"
 			(at 54.61 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -8025,7 +8007,7 @@
 				)
 			)
 		)
-		(property "MF" "Yageo"
+		(property "MF" "YAGEO"
 			(at 54.61 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -8036,7 +8018,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "YAGEO"
 			(at 54.61 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -8047,7 +8029,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C106235"
+		(property "LCSC Part #" "C22548"
 			(at 54.61 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -8217,17 +8199,6 @@
 			)
 		)
 		(property "Package" "0603"
-			(at 24.13 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C98220"
 			(at 24.13 134.62 0)
 			(hide yes)
 			(show_name no)

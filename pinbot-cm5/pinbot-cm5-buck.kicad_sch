@@ -644,17 +644,6 @@
 					)
 				)
 			)
-			(property "LCSC" "C845075"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Manufacturer" "Vishay"
 				(at 0 0 0)
 				(show_name no)
