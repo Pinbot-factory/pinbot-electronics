@@ -1664,10 +1664,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C160390" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "BM04B-SRSS-TB(LF)(SN)" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "JST" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "JST" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C160390"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "BM04B-SRSS-TB(LF)(SN)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "JST"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JST"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "68491d80-eca8-4b0a-80f2-33715e13c311")
 		)
@@ -1820,7 +1860,7 @@
 				)
 			)
 		)
-		(property "Description" "4.7k 1% 0603"
+		(property "Description" "-55℃~+155℃ 100mW 4.7kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 83.82 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -1831,7 +1871,7 @@
 				)
 			)
 		)
-		(property "MP" "RC0603FR-074K7L"
+		(property "MP" "0603WAF4701T5E"
 			(at 83.82 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -1842,7 +1882,7 @@
 				)
 			)
 		)
-		(property "MF" "Yageo"
+		(property "MF" "UNI-ROYAL"
 			(at 83.82 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -1853,7 +1893,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 83.82 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -1877,6 +1917,17 @@
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 83.82 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2508,7 +2559,7 @@
 				)
 			)
 		)
-		(property "Description" "4.7k 1% 0603"
+		(property "Description" "-55℃~+155℃ 100mW 4.7kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 73.66 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -2519,7 +2570,7 @@
 				)
 			)
 		)
-		(property "MP" "RC0603FR-074K7L"
+		(property "MP" "0603WAF4701T5E"
 			(at 73.66 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -2530,7 +2581,7 @@
 				)
 			)
 		)
-		(property "MF" "Yageo"
+		(property "MF" "UNI-ROYAL"
 			(at 73.66 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -2541,7 +2592,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 73.66 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -2565,6 +2616,17 @@
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 73.66 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

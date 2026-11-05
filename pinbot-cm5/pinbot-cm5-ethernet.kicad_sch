@@ -2851,10 +2851,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C90627" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "TPD4EUSB30DQAR" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Texas Instruments" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Texas Instruments" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C90627"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "TPD4EUSB30DQAR"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Texas Instruments"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6d8c11bf-161a-4eb7-a61b-4d02fae97d19")
 		)
@@ -3024,10 +3064,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23179" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0603WAF4700T5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C23179"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0603WAF4700T5E"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0954b443-bd9b-44b2-bd91-98a72dc34b48")
 		)
@@ -3107,10 +3187,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C17514" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0805W8F1004T5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C17514"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0805W8F1004T5E"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9cf65e90-0f33-49df-b10b-d392774d4af5")
 		)
@@ -3214,11 +3334,61 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C7503858" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "MT32N223J102EGE" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "PSA" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Prosperity Dielectrics (PSA)" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Tolerance" "5%" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C7503858"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "MT32N223J102EGE"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "PSA"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Prosperity Dielectrics (PSA)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "5%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8991a912-9c33-4c44-9ce1-aec7a989593e")
 		)
@@ -3385,10 +3555,50 @@
 				(justify left top)
 			)
 		)
-		(property "LCSC Part #" "C5693014" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "ARJM11D7-502-AB-EW2" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Abracon" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Abracon" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C5693014"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "ARJM11D7-502-AB-EW2"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Abracon"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Abracon"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "5"
 			(uuid "c7eb70af-5055-40ff-89a8-6c94c756ab6f")
 		)
@@ -3490,7 +3700,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C14663"
 			(at 137.16 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3501,7 +3711,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "100nF ±10% 50V Ceramic Capacitor X7R 0603"
 			(at 137.16 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3533,10 +3743,61 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C282519" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "TCC0603X7R104K500CT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "CCTC" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "CCTC" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C14663"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "YAGEO"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dfb8df26-1fb2-42e9-b0c5-48989f2909ac")
 		)
@@ -4066,10 +4327,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23179" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0603WAF4700T5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C23179"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0603WAF4700T5E"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c28ac2f9-d8dd-4538-b282-2450d886a831")
 		)
@@ -4293,10 +4594,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C90627" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "TPD4EUSB30DQAR" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Texas Instruments" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Texas Instruments" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C90627"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "TPD4EUSB30DQAR"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Texas Instruments"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "214d5c29-fe1c-48b2-8e4b-72064a01692c")
 		)

@@ -9413,6 +9413,39 @@
 				)
 			)
 		)
+		(property "Tolerance" "10%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TKC" "X7R"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d6604d02-a090-4859-aa09-aeae91649ae3")
 		)
@@ -9481,7 +9514,7 @@
 				)
 			)
 		)
-		(property "Description" "4.7k 1% 0603"
+		(property "Description" "-55℃~+155℃ 100mW 4.7kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 279.4 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -9492,7 +9525,7 @@
 				)
 			)
 		)
-		(property "MP" "RC0603FR-074K7L"
+		(property "MP" "0603WAF4701T5E"
 			(at 279.4 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -9503,7 +9536,7 @@
 				)
 			)
 		)
-		(property "MF" "Yageo"
+		(property "MF" "UNI-ROYAL"
 			(at 279.4 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -9514,7 +9547,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 279.4 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -9527,6 +9560,17 @@
 		)
 		(property "LCSC Part #" "C23162"
 			(at 279.4 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9773,6 +9817,17 @@
 		)
 		(property "LCSC Part #" "C98220"
 			(at 129.54 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10995,6 +11050,39 @@
 				)
 			)
 		)
+		(property "Tolerance" "10%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TKC" "X7R"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f857b160-fe92-4605-b381-9e927659753c")
 		)
@@ -11118,6 +11206,17 @@
 				)
 			)
 		)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b65f2027-6a5d-455c-8ad9-b4a9aafa0acc")
 		)
@@ -11186,7 +11285,7 @@
 				)
 			)
 		)
-		(property "Description" "4.7k 1% 0603"
+		(property "Description" "-55℃~+155℃ 100mW 4.7kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 269.24 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -11197,7 +11296,7 @@
 				)
 			)
 		)
-		(property "MP" "RC0603FR-074K7L"
+		(property "MP" "0603WAF4701T5E"
 			(at 269.24 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -11208,7 +11307,7 @@
 				)
 			)
 		)
-		(property "MF" "Yageo"
+		(property "MF" "UNI-ROYAL"
 			(at 269.24 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -11219,7 +11318,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 269.24 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -11232,6 +11331,17 @@
 		)
 		(property "LCSC Part #" "C23162"
 			(at 269.24 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11366,6 +11476,39 @@
 		)
 		(property "Decouples" "U2.41"
 			(at 168.91 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TKC" "X7R"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11860,6 +12003,39 @@
 				)
 			)
 		)
+		(property "Tolerance" "10%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TKC" "X7R"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "580e407b-1b36-4ed5-b5e2-ba577e8817b7")
 		)
@@ -11985,6 +12161,39 @@
 		)
 		(property "Decouples" "U2.51"
 			(at 259.08 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TKC" "X7R"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12657,7 +12866,7 @@
 				)
 			)
 		)
-		(property "Value" "MCU LED"
+		(property "Value" "USR"
 			(at 73.66 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13474,6 +13683,39 @@
 				)
 			)
 		)
+		(property "Tolerance" "10%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TKC" "X7R"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "840de666-58e6-4c7f-9645-112080e5be21")
 		)
@@ -13754,6 +13996,39 @@
 				)
 			)
 		)
+		(property "Tolerance" "10%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TKC" "X7R"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "358dadd7-9f28-4780-891b-7ffa8311f044")
 		)
@@ -14020,6 +14295,39 @@
 		)
 		(property "LCSC Part #" "C19666"
 			(at 177.8 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "16V"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TKC" "X5R"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14514,6 +14822,39 @@
 				)
 			)
 		)
+		(property "Tolerance" "10%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TKC" "X7R"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "13fad801-9e5a-40ee-a610-c6af7775336b")
 		)
@@ -14704,6 +15045,17 @@
 		)
 		(property "LCSC Part #" "C98220"
 			(at 358.14 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15241,6 +15593,39 @@
 				)
 			)
 		)
+		(property "Tolerance" "10%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TKC" "X7R"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "99729ea3-3f56-4178-95fe-04f6f4d135d1")
 		)
@@ -15298,7 +15683,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C71631.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C19666"
 			(at 193.04 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -15309,7 +15694,7 @@
 				)
 			)
 		)
-		(property "Description" "4.7uF 6.3V X5R 0603 10%; VREG capacitor"
+		(property "Description" "4.7uF ±10% 16V Ceramic Capacitor X5R 0603"
 			(at 193.04 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -15320,7 +15705,7 @@
 				)
 			)
 		)
-		(property "MP" "GRM188R60J475KE19D"
+		(property "MP" "CL10A475KO8NNNC"
 			(at 193.04 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -15331,7 +15716,7 @@
 				)
 			)
 		)
-		(property "MF" "Murata"
+		(property "MF" "Samsung Electro-Mechanics"
 			(at 193.04 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -15342,7 +15727,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 193.04 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -15353,7 +15738,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C71631"
+		(property "LCSC Part #" "C19666"
 			(at 193.04 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -15366,6 +15751,39 @@
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 193.04 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "16V"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TKC" "X5R"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15574,6 +15992,39 @@
 				)
 			)
 		)
+		(property "Tolerance" "10%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TKC" "X7R"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8800bc16-58d7-4266-b292-81da73a2fc41")
 		)
@@ -15764,6 +16215,17 @@
 		)
 		(property "LCSC Part #" "C98220"
 			(at 355.6 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15993,7 +16455,7 @@
 				)
 			)
 		)
-		(property "Description" "100k 1% 0603"
+		(property "Description" "-55℃~+155℃ 100kΩ 100mW 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 368.3 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -16015,7 +16477,7 @@
 				)
 			)
 		)
-		(property "MF" "Yageo"
+		(property "MF" "YAGEO"
 			(at 368.3 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -16026,7 +16488,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "YAGEO"
 			(at 368.3 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -16039,6 +16501,17 @@
 		)
 		(property "LCSC Part #" "C14675"
 			(at 368.3 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16543,7 +17016,7 @@
 				)
 			)
 		)
-		(property "Description" "100k 1% 0603"
+		(property "Description" "-55℃~+155℃ 100kΩ 100mW 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 90.17 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -16565,7 +17038,7 @@
 				)
 			)
 		)
-		(property "MF" "Yageo"
+		(property "MF" "YAGEO"
 			(at 90.17 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -16576,7 +17049,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "YAGEO"
 			(at 90.17 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -16589,6 +17062,17 @@
 		)
 		(property "LCSC Part #" "C14675"
 			(at 90.17 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16731,7 +17215,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C71631.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C19666"
 			(at 233.68 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -16742,7 +17226,7 @@
 				)
 			)
 		)
-		(property "Description" "4.7uF 6.3V X5R 0603 10%; VREG capacitor"
+		(property "Description" "4.7uF ±10% 16V Ceramic Capacitor X5R 0603"
 			(at 233.68 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -16753,7 +17237,7 @@
 				)
 			)
 		)
-		(property "MP" "GRM188R60J475KE19D"
+		(property "MP" "CL10A475KO8NNNC"
 			(at 233.68 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -16764,7 +17248,7 @@
 				)
 			)
 		)
-		(property "MF" "Murata"
+		(property "MF" "Samsung Electro-Mechanics"
 			(at 233.68 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -16775,7 +17259,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 233.68 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -16786,7 +17270,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C71631"
+		(property "LCSC Part #" "C19666"
 			(at 233.68 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -16799,6 +17283,39 @@
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 233.68 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "16V"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TKC" "X5R"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17291,6 +17808,39 @@
 				)
 			)
 		)
+		(property "Tolerance" "10%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TKC" "X7R"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1d0313b2-97ce-44d3-a534-d3e63ccdc60a")
 		)
@@ -17579,6 +18129,39 @@
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 215.9 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TKC" "X7R"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17912,6 +18495,39 @@
 		)
 		(property "Decouples" "U2.24"
 			(at 146.05 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TKC" "X7R"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19326,7 +19942,7 @@
 				)
 			)
 		)
-		(property "Description" "100k 1% 0603"
+		(property "Description" "-55℃~+155℃ 100kΩ 100mW 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 45.72 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -19348,7 +19964,7 @@
 				)
 			)
 		)
-		(property "MF" "Yageo"
+		(property "MF" "YAGEO"
 			(at 45.72 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -19359,7 +19975,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "YAGEO"
 			(at 45.72 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -19372,6 +19988,17 @@
 		)
 		(property "LCSC Part #" "C14675"
 			(at 45.72 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19571,6 +20198,17 @@
 		)
 		(property "LCSC Part #" "C98220"
 			(at 104.14 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

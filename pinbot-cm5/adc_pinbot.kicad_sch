@@ -1878,7 +1878,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C98220"
 			(at 66.04 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -1889,7 +1889,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "100mW 10kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 66.04 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -1955,7 +1955,7 @@
 				)
 			)
 		)
-		(property "MF" ""
+		(property "MF" "YAGEO"
 			(at 66.04 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -1966,7 +1966,7 @@
 				)
 			)
 		)
-		(property "MP" ""
+		(property "MP" "RC0603FR-0710KL"
 			(at 66.04 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -2065,6 +2065,17 @@
 				)
 			)
 		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "80a04530-953c-4f64-b5d0-27a7a7c05b23")
 		)
@@ -2124,7 +2135,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C98220"
 			(at 124.46 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -2135,7 +2146,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "100mW 10kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 124.46 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -2201,7 +2212,7 @@
 				)
 			)
 		)
-		(property "MF" ""
+		(property "MF" "YAGEO"
 			(at 124.46 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -2212,7 +2223,7 @@
 				)
 			)
 		)
-		(property "MP" ""
+		(property "MP" "RC0603FR-0710KL"
 			(at 124.46 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -2311,6 +2322,17 @@
 				)
 			)
 		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "bfd2e211-48d9-4521-a4ee-733596ec5451")
 		)
@@ -2370,7 +2392,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C14663"
 			(at 168.91 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -2392,7 +2414,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C282519"
+		(property "LCSC Part #" "C14663"
 			(at 168.91 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -2480,7 +2502,7 @@
 				)
 			)
 		)
-		(property "MF" ""
+		(property "MF" "YAGEO"
 			(at 168.91 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -2491,7 +2513,7 @@
 				)
 			)
 		)
-		(property "MP" ""
+		(property "MP" "CC0603KRX7R9BB104"
 			(at 168.91 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -2579,6 +2601,50 @@
 				)
 			)
 		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TKC" "X7R"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "4fa5ca6d-0827-4c2a-9c34-753be6485d8a")
 		)
@@ -2638,7 +2704,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C98220"
 			(at 203.2 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -2649,7 +2715,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "100mW 10kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 203.2 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -2715,7 +2781,7 @@
 				)
 			)
 		)
-		(property "MF" ""
+		(property "MF" "YAGEO"
 			(at 203.2 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -2726,7 +2792,7 @@
 				)
 			)
 		)
-		(property "MP" ""
+		(property "MP" "RC0603FR-0710KL"
 			(at 203.2 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -2816,6 +2882,17 @@
 		)
 		(property "Tolerance" "1%"
 			(at 203.2 115.57 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2964,7 +3041,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C14663"
 			(at 157.48 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -2986,7 +3063,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C282519"
+		(property "LCSC Part #" "C14663"
 			(at 157.48 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -3074,7 +3151,7 @@
 				)
 			)
 		)
-		(property "MF" ""
+		(property "MF" "YAGEO"
 			(at 157.48 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -3085,7 +3162,7 @@
 				)
 			)
 		)
-		(property "MP" ""
+		(property "MP" "CC0603KRX7R9BB104"
 			(at 157.48 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -3164,6 +3241,50 @@
 		)
 		(property "SnapEDA_Link" ""
 			(at 157.48 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TKC" "X7R"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3542,7 +3663,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C98220"
 			(at 124.46 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -3553,7 +3674,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "100mW 10kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 124.46 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -3619,7 +3740,7 @@
 				)
 			)
 		)
-		(property "MF" ""
+		(property "MF" "YAGEO"
 			(at 124.46 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -3630,7 +3751,7 @@
 				)
 			)
 		)
-		(property "MP" ""
+		(property "MP" "RC0603FR-0710KL"
 			(at 124.46 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -3729,6 +3850,17 @@
 				)
 			)
 		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "1eca8f2a-1acb-4d42-a989-f350e330e6b4")
 		)
@@ -3788,7 +3920,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C98220"
 			(at 152.4 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -3799,7 +3931,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "100mW 10kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 152.4 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -3865,7 +3997,7 @@
 				)
 			)
 		)
-		(property "MF" ""
+		(property "MF" "YAGEO"
 			(at 152.4 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -3876,7 +4008,7 @@
 				)
 			)
 		)
-		(property "MP" ""
+		(property "MP" "RC0603FR-0710KL"
 			(at 152.4 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -3966,6 +4098,17 @@
 		)
 		(property "Tolerance" "1%"
 			(at 152.4 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4194,7 +4337,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C14663"
 			(at 133.35 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -4216,7 +4359,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C282519"
+		(property "LCSC Part #" "C14663"
 			(at 133.35 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -4304,7 +4447,7 @@
 				)
 			)
 		)
-		(property "MF" ""
+		(property "MF" "YAGEO"
 			(at 133.35 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -4315,7 +4458,7 @@
 				)
 			)
 		)
-		(property "MP" ""
+		(property "MP" "CC0603KRX7R9BB104"
 			(at 133.35 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -4403,6 +4546,50 @@
 				)
 			)
 		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TKC" "X7R"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a5951da0-3234-4a18-bcf3-c026aee98625")
 		)
@@ -4462,7 +4649,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C98220"
 			(at 95.25 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -4473,7 +4660,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "100mW 10kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 95.25 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -4539,7 +4726,7 @@
 				)
 			)
 		)
-		(property "MF" ""
+		(property "MF" "YAGEO"
 			(at 95.25 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -4550,7 +4737,7 @@
 				)
 			)
 		)
-		(property "MP" ""
+		(property "MP" "RC0603FR-0710KL"
 			(at 95.25 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -4649,6 +4836,17 @@
 				)
 			)
 		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "0d80a398-b067-4868-a2b4-815748dbdbd0")
 		)
@@ -4708,7 +4906,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C98220"
 			(at 66.04 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -4719,7 +4917,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "100mW 10kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 66.04 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -4785,7 +4983,7 @@
 				)
 			)
 		)
-		(property "MF" ""
+		(property "MF" "YAGEO"
 			(at 66.04 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -4796,7 +4994,7 @@
 				)
 			)
 		)
-		(property "MP" ""
+		(property "MP" "RC0603FR-0710KL"
 			(at 66.04 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -4886,6 +5084,17 @@
 		)
 		(property "Tolerance" "1%"
 			(at 66.04 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5393,7 +5602,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C98220"
 			(at 152.4 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -5404,7 +5613,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "100mW 10kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 152.4 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -5470,7 +5679,7 @@
 				)
 			)
 		)
-		(property "MF" ""
+		(property "MF" "YAGEO"
 			(at 152.4 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -5481,7 +5690,7 @@
 				)
 			)
 		)
-		(property "MP" ""
+		(property "MP" "RC0603FR-0710KL"
 			(at 152.4 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -5580,6 +5789,17 @@
 				)
 			)
 		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "38a3ed1d-171e-4058-b00f-3074a5ffcde9")
 		)
@@ -5639,7 +5859,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C14663"
 			(at 186.69 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -5661,7 +5881,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C282519"
+		(property "LCSC Part #" "C14663"
 			(at 186.69 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -5749,7 +5969,7 @@
 				)
 			)
 		)
-		(property "MF" ""
+		(property "MF" "YAGEO"
 			(at 186.69 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -5760,7 +5980,7 @@
 				)
 			)
 		)
-		(property "MP" ""
+		(property "MP" "CC0603KRX7R9BB104"
 			(at 186.69 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -5839,6 +6059,50 @@
 		)
 		(property "SnapEDA_Link" ""
 			(at 186.69 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TKC" "X7R"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5907,7 +6171,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C14663"
 			(at 146.05 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -5929,7 +6193,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C282519"
+		(property "LCSC Part #" "C14663"
 			(at 146.05 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -6017,7 +6281,7 @@
 				)
 			)
 		)
-		(property "MF" ""
+		(property "MF" "YAGEO"
 			(at 146.05 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -6028,7 +6292,7 @@
 				)
 			)
 		)
-		(property "MP" ""
+		(property "MP" "CC0603KRX7R9BB104"
 			(at 146.05 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -6107,6 +6371,50 @@
 		)
 		(property "SnapEDA_Link" ""
 			(at 146.05 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TKC" "X7R"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

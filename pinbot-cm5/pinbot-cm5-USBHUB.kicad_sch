@@ -5407,7 +5407,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C14675.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C14675.html"
 			(at 123.19 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -5418,7 +5418,7 @@
 				)
 			)
 		)
-		(property "Description" "100kohm +/-1%, 0603"
+		(property "Description" "-55℃~+155℃ 100kΩ 100mW 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 123.19 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -5486,6 +5486,17 @@
 		)
 		(property "Package" "0603"
 			(at 123.19 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5851,7 +5862,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C98220.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C98220"
 			(at 241.3 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -5862,7 +5873,7 @@
 				)
 			)
 		)
-		(property "Description" "10kohm +/-1%, 0603"
+		(property "Description" "100mW 10kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 241.3 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -5939,6 +5950,17 @@
 				)
 			)
 		)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f9b49a65-50d5-42a1-b19e-2ac842cb1e2b")
 		)
@@ -5998,7 +6020,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C282519.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C14663"
 			(at 127 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6009,7 +6031,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF +/-10%, X7R, 0603"
+		(property "Description" "100nF ±10% 50V Ceramic Capacitor X7R 0603"
 			(at 127 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6020,7 +6042,7 @@
 				)
 			)
 		)
-		(property "MP" "TCC0603X7R104K500CT"
+		(property "MP" "CC0603KRX7R9BB104"
 			(at 127 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6031,7 +6053,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "YAGEO"
 			(at 127 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6042,7 +6064,7 @@
 				)
 			)
 		)
-		(property "MF" "CCTC"
+		(property "MF" "YAGEO"
 			(at 127 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6053,7 +6075,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C282519"
+		(property "LCSC Part #" "C14663"
 			(at 127 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6077,6 +6099,28 @@
 		)
 		(property "Package" "0603"
 			(at 127 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TKC" "X7R"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6442,7 +6486,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C282519.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C14663"
 			(at 149.86 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -6453,7 +6497,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF +/-10%, X7R, 0603"
+		(property "Description" "100nF ±10% 50V Ceramic Capacitor X7R 0603"
 			(at 149.86 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -6464,7 +6508,7 @@
 				)
 			)
 		)
-		(property "MP" "TCC0603X7R104K500CT"
+		(property "MP" "CC0603KRX7R9BB104"
 			(at 149.86 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -6475,7 +6519,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "YAGEO"
 			(at 149.86 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -6486,7 +6530,7 @@
 				)
 			)
 		)
-		(property "MF" "CCTC"
+		(property "MF" "YAGEO"
 			(at 149.86 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -6497,7 +6541,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C282519"
+		(property "LCSC Part #" "C14663"
 			(at 149.86 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -6521,6 +6565,28 @@
 		)
 		(property "Package" "0603"
 			(at 149.86 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TKC" "X7R"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7789,7 +7855,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C282519.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C14663"
 			(at 180.34 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -7800,7 +7866,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF +/-10%, X7R, 0603"
+		(property "Description" "100nF ±10% 50V Ceramic Capacitor X7R 0603"
 			(at 180.34 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -7811,7 +7877,7 @@
 				)
 			)
 		)
-		(property "MP" "TCC0603X7R104K500CT"
+		(property "MP" "CC0603KRX7R9BB104"
 			(at 180.34 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -7822,7 +7888,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "YAGEO"
 			(at 180.34 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -7833,7 +7899,7 @@
 				)
 			)
 		)
-		(property "MF" "CCTC"
+		(property "MF" "YAGEO"
 			(at 180.34 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -7844,7 +7910,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C282519"
+		(property "LCSC Part #" "C14663"
 			(at 180.34 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -7868,6 +7934,28 @@
 		)
 		(property "Package" "0603"
 			(at 180.34 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TKC" "X7R"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7936,7 +8024,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C98220.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C98220"
 			(at 238.76 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -7947,7 +8035,7 @@
 				)
 			)
 		)
-		(property "Description" "10kohm +/-1%, 0603"
+		(property "Description" "100mW 10kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 238.76 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -8015,6 +8103,17 @@
 		)
 		(property "Package" "0603"
 			(at 238.76 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8158,7 +8257,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C98220.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C98220"
 			(at 251.46 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -8169,7 +8268,7 @@
 				)
 			)
 		)
-		(property "Description" "10kohm +/-1%, 0603"
+		(property "Description" "100mW 10kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 251.46 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -8237,6 +8336,17 @@
 		)
 		(property "Package" "0603"
 			(at 251.46 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8305,7 +8415,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C282519.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C14663"
 			(at 170.18 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -8316,7 +8426,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF +/-10%, X7R, 0603"
+		(property "Description" "100nF ±10% 50V Ceramic Capacitor X7R 0603"
 			(at 170.18 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -8327,7 +8437,7 @@
 				)
 			)
 		)
-		(property "MP" "TCC0603X7R104K500CT"
+		(property "MP" "CC0603KRX7R9BB104"
 			(at 170.18 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -8338,7 +8448,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "YAGEO"
 			(at 170.18 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -8349,7 +8459,7 @@
 				)
 			)
 		)
-		(property "MF" "CCTC"
+		(property "MF" "YAGEO"
 			(at 170.18 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -8360,7 +8470,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C282519"
+		(property "LCSC Part #" "C14663"
 			(at 170.18 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -8384,6 +8494,28 @@
 		)
 		(property "Package" "0603"
 			(at 170.18 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TKC" "X7R"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8452,7 +8584,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C98220.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C98220"
 			(at 78.74 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -8463,7 +8595,7 @@
 				)
 			)
 		)
-		(property "Description" "10kohm +/-1%, 0603"
+		(property "Description" "100mW 10kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 78.74 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -8531,6 +8663,17 @@
 		)
 		(property "Package" "0603"
 			(at 78.74 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8674,7 +8817,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C282519.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C14663"
 			(at 139.7 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -8685,7 +8828,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF +/-10%, X7R, 0603"
+		(property "Description" "100nF ±10% 50V Ceramic Capacitor X7R 0603"
 			(at 139.7 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -8696,7 +8839,7 @@
 				)
 			)
 		)
-		(property "MP" "TCC0603X7R104K500CT"
+		(property "MP" "CC0603KRX7R9BB104"
 			(at 139.7 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -8707,7 +8850,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "YAGEO"
 			(at 139.7 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -8718,7 +8861,7 @@
 				)
 			)
 		)
-		(property "MF" "CCTC"
+		(property "MF" "YAGEO"
 			(at 139.7 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -8729,7 +8872,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C282519"
+		(property "LCSC Part #" "C14663"
 			(at 139.7 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -8753,6 +8896,28 @@
 		)
 		(property "Package" "0603"
 			(at 139.7 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TKC" "X7R"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8971,7 +9136,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C282519.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C14663"
 			(at 160.02 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -8982,7 +9147,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF +/-10%, X7R, 0603"
+		(property "Description" "100nF ±10% 50V Ceramic Capacitor X7R 0603"
 			(at 160.02 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -8993,7 +9158,7 @@
 				)
 			)
 		)
-		(property "MP" "TCC0603X7R104K500CT"
+		(property "MP" "CC0603KRX7R9BB104"
 			(at 160.02 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -9004,7 +9169,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "YAGEO"
 			(at 160.02 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -9015,7 +9180,7 @@
 				)
 			)
 		)
-		(property "MF" "CCTC"
+		(property "MF" "YAGEO"
 			(at 160.02 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -9026,7 +9191,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C282519"
+		(property "LCSC Part #" "C14663"
 			(at 160.02 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -9050,6 +9215,28 @@
 		)
 		(property "Package" "0603"
 			(at 160.02 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TKC" "X7R"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9118,7 +9305,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C14675.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C14675.html"
 			(at 139.7 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -9129,7 +9316,7 @@
 				)
 			)
 		)
-		(property "Description" "100kohm +/-1%, 0603"
+		(property "Description" "-55℃~+155℃ 100kΩ 100mW 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 139.7 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -9197,6 +9384,17 @@
 		)
 		(property "Package" "0603"
 			(at 139.7 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10449,7 +10647,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C282519.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C14663"
 			(at 119.38 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -10460,7 +10658,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF +/-10%, X7R, 0603"
+		(property "Description" "100nF ±10% 50V Ceramic Capacitor X7R 0603"
 			(at 119.38 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -10471,7 +10669,7 @@
 				)
 			)
 		)
-		(property "MP" "TCC0603X7R104K500CT"
+		(property "MP" "CC0603KRX7R9BB104"
 			(at 119.38 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -10482,7 +10680,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "YAGEO"
 			(at 119.38 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -10493,7 +10691,7 @@
 				)
 			)
 		)
-		(property "MF" "CCTC"
+		(property "MF" "YAGEO"
 			(at 119.38 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -10504,7 +10702,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C282519"
+		(property "LCSC Part #" "C14663"
 			(at 119.38 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -10528,6 +10726,28 @@
 		)
 		(property "Package" "0603"
 			(at 119.38 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TKC" "X7R"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10746,7 +10966,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C282519.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C14663"
 			(at 132.08 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -10757,7 +10977,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF +/-10%, X7R, 0603"
+		(property "Description" "100nF ±10% 50V Ceramic Capacitor X7R 0603"
 			(at 132.08 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -10768,7 +10988,7 @@
 				)
 			)
 		)
-		(property "MP" "TCC0603X7R104K500CT"
+		(property "MP" "CC0603KRX7R9BB104"
 			(at 132.08 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -10779,7 +10999,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "YAGEO"
 			(at 132.08 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -10790,7 +11010,7 @@
 				)
 			)
 		)
-		(property "MF" "CCTC"
+		(property "MF" "YAGEO"
 			(at 132.08 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -10801,7 +11021,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C282519"
+		(property "LCSC Part #" "C14663"
 			(at 132.08 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -10825,6 +11045,28 @@
 		)
 		(property "Package" "0603"
 			(at 132.08 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TKC" "X7R"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10968,7 +11210,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C98220.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C98220"
 			(at 259.08 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -10979,7 +11221,7 @@
 				)
 			)
 		)
-		(property "Description" "10kohm +/-1%, 0603"
+		(property "Description" "100mW 10kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 259.08 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -11047,6 +11289,17 @@
 		)
 		(property "Package" "0603"
 			(at 259.08 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11265,7 +11518,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C98220.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C98220"
 			(at 119.38 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -11276,7 +11529,7 @@
 				)
 			)
 		)
-		(property "Description" "10kohm +/-1%, 0603"
+		(property "Description" "100mW 10kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 119.38 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -11344,6 +11597,17 @@
 		)
 		(property "Package" "0603"
 			(at 119.38 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11559,7 +11823,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C14675.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C14675.html"
 			(at 93.98 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -11570,7 +11834,7 @@
 				)
 			)
 		)
-		(property "Description" "100kohm +/-1%, 0603"
+		(property "Description" "-55℃~+155℃ 100kΩ 100mW 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 93.98 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -11647,6 +11911,17 @@
 				)
 			)
 		)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "30feac05-122b-4475-9aaf-593130f4bd32")
 		)
@@ -11706,7 +11981,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C14675.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C14675.html"
 			(at 190.5 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -11717,7 +11992,7 @@
 				)
 			)
 		)
-		(property "Description" "100kohm +/-1%, 0603"
+		(property "Description" "-55℃~+155℃ 100kΩ 100mW 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 190.5 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -11796,6 +12071,17 @@
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 190.5 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12160,7 +12446,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C282519.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C14663"
 			(at 190.5 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -12171,7 +12457,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF +/-10%, X7R, 0603"
+		(property "Description" "100nF ±10% 50V Ceramic Capacitor X7R 0603"
 			(at 190.5 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -12182,7 +12468,7 @@
 				)
 			)
 		)
-		(property "MP" "TCC0603X7R104K500CT"
+		(property "MP" "CC0603KRX7R9BB104"
 			(at 190.5 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -12193,7 +12479,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "YAGEO"
 			(at 190.5 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -12204,7 +12490,7 @@
 				)
 			)
 		)
-		(property "MF" "CCTC"
+		(property "MF" "YAGEO"
 			(at 190.5 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -12215,7 +12501,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C282519"
+		(property "LCSC Part #" "C14663"
 			(at 190.5 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -12239,6 +12525,28 @@
 		)
 		(property "Package" "0603"
 			(at 190.5 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TKC" "X7R"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12382,7 +12690,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C98220.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C98220"
 			(at 78.74 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -12393,7 +12701,7 @@
 				)
 			)
 		)
-		(property "Description" "10kohm +/-1%, 0603"
+		(property "Description" "100mW 10kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 78.74 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -12470,6 +12778,17 @@
 				)
 			)
 		)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "216feb91-ff32-4ed9-95ab-02e2b7c59e75")
 		)
@@ -12529,7 +12848,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C14675.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C14675.html"
 			(at 93.98 254 0)
 			(hide yes)
 			(show_name no)
@@ -12540,7 +12859,7 @@
 				)
 			)
 		)
-		(property "Description" "100kohm +/-1%, 0603"
+		(property "Description" "-55℃~+155℃ 100kΩ 100mW 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 93.98 254 0)
 			(hide yes)
 			(show_name no)
@@ -12608,6 +12927,17 @@
 		)
 		(property "Package" "0603"
 			(at 93.98 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

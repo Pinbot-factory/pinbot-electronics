@@ -2665,7 +2665,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C98220.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C98220"
 			(at 39.37 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -2676,7 +2676,7 @@
 				)
 			)
 		)
-		(property "Description" "RC0603FR-0710KL; R0603; YAGEO"
+		(property "Description" "100mW 10kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 39.37 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -5577,7 +5577,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C98220.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C98220"
 			(at 39.37 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -5588,7 +5588,7 @@
 				)
 			)
 		)
-		(property "Description" "RC0603FR-0710KL; R0603; YAGEO"
+		(property "Description" "100mW 10kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 39.37 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -6227,7 +6227,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C14675.html"
 			(at 212.09 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -6238,7 +6238,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 100kΩ 100mW 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 212.09 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -6249,10 +6249,61 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C14675" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "RC0603FR-07100KL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Yageo" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Yageo" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C14675"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "RC0603FR-07100KL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "YAGEO"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5720e16e-46d1-4097-b387-12eeb4e44731")
 		)
@@ -8110,7 +8161,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C98220.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C98220"
 			(at 24.13 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -8121,7 +8172,7 @@
 				)
 			)
 		)
-		(property "Description" "RC0603FR-0710KL; R0603; YAGEO"
+		(property "Description" "100mW 10kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 24.13 134.62 0)
 			(hide yes)
 			(show_name no)

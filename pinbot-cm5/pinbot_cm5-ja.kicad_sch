@@ -7058,9 +7058,39 @@
 				)
 			)
 		)
-		(property "MP" "BH254R-40P" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "XFCN" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "XFCN" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "BH254R-40P"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "XFCN"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XFCN"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "56570361-6e12-4c7e-9fa2-12ba9de4216c")
 		)
@@ -8669,10 +8699,50 @@
 				)
 			)
 		)
-		(property "MP" "BH254R-40P" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "XFCN" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "XFCN" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "LCSC Part #" "C48603651" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "BH254R-40P"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "XFCN"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XFCN"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C48603651"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f5588b2b-dfbd-46ae-b1d0-baafcd2fe974")
 		)

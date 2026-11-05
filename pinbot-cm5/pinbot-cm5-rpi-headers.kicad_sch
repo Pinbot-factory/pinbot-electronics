@@ -6762,10 +6762,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C371092" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "UCLAMP3301D.TCT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C371092"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "UCLAMP3301D.TCT"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "02487ceb-2449-42f7-985b-d711af931c31")
 		)
@@ -6845,10 +6885,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23140" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0603WAF330JT5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C23140"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0603WAF330JT5E"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ad1b1f64-4c05-45ec-9b54-795e8afc6ba1")
 		)
@@ -6929,10 +7009,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23140" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0603WAF330JT5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C23140"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0603WAF330JT5E"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8a7bfae1-3e01-4297-add3-4dc9158a4086")
 		)
@@ -7111,10 +7231,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C371092" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "UCLAMP3301D.TCT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C371092"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "UCLAMP3301D.TCT"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "63066bee-da12-4f64-9f96-80a6ee36df45")
 		)
@@ -7195,10 +7355,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23140" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0603WAF330JT5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C23140"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0603WAF330JT5E"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "43625072-7cf8-402c-acf6-149693569029")
 		)
@@ -7377,10 +7577,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C371092" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "UCLAMP3301D.TCT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C371092"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "UCLAMP3301D.TCT"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ae878c99-7787-44b0-ac95-694476b5891c")
 		)
@@ -7460,10 +7700,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23140" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0603WAF330JT5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C23140"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0603WAF330JT5E"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dcf56b4b-b39a-46e4-9864-4029354a0770")
 		)
@@ -7720,10 +8000,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C371092" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "UCLAMP3301D.TCT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C371092"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "UCLAMP3301D.TCT"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bca6a995-b3e8-4a91-ace7-63668f889145")
 		)
@@ -7803,10 +8123,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23140" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0603WAF330JT5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C23140"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0603WAF330JT5E"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2cab0ff0-7923-41bf-8ce5-3f6e9a6060f1")
 		)
@@ -7985,10 +8345,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C371092" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "UCLAMP3301D.TCT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C371092"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "UCLAMP3301D.TCT"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7a17c95c-188e-47b0-bfc3-2f2a01b76695")
 		)
@@ -8167,10 +8567,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C371092" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "UCLAMP3301D.TCT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C371092"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "UCLAMP3301D.TCT"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0386fcf7-cf17-47dc-89ed-f1b4ed4d8288")
 		)
@@ -8349,10 +8789,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C3159802" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0686F0500-01" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Bel Fuse" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Bel Fuse" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C3159802"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0686F0500-01"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Bel Fuse"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bel Fuse"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "51de75db-3233-4a08-a92d-d614f817b865")
 		)
@@ -8531,10 +9011,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C371092" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "UCLAMP3301D.TCT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C371092"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "UCLAMP3301D.TCT"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "678d41e4-2d8e-4b67-89df-a57ff284d0ea")
 		)
@@ -8713,10 +9233,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C371092" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "UCLAMP3301D.TCT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C371092"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "UCLAMP3301D.TCT"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bdee7d5b-5bc3-468e-9dcf-978a480c2f1f")
 		)
@@ -8895,10 +9455,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C371092" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "UCLAMP3301D.TCT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C371092"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "UCLAMP3301D.TCT"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2265a50f-8ee1-440f-8015-cbf2ffe75f20")
 		)
@@ -9077,10 +9677,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C371092" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "UCLAMP3301D.TCT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C371092"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "UCLAMP3301D.TCT"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dff092bd-6388-4bad-a13b-1f7112359dcb")
 		)
@@ -9161,10 +9801,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23140" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0603WAF330JT5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C23140"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0603WAF330JT5E"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bec78613-9445-4033-9349-e6bfa6dbaa30")
 		)
@@ -9343,10 +10023,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C371092" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "UCLAMP3301D.TCT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C371092"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "UCLAMP3301D.TCT"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "04611f2e-4ada-48de-a694-8313b207a23d")
 		)
@@ -9525,10 +10245,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C371092" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "UCLAMP3301D.TCT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C371092"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "UCLAMP3301D.TCT"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "779e7828-90e1-4886-b30a-287fd200dc1c")
 		)
@@ -9685,10 +10445,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23140" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0603WAF330JT5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C23140"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0603WAF330JT5E"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d6b248cf-ff86-43ca-afd6-a9c9de336fe8")
 		)
@@ -9867,10 +10667,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C371092" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "UCLAMP3301D.TCT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C371092"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "UCLAMP3301D.TCT"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a2ce2b10-6362-4c6e-9387-26c2dec79b7d")
 		)
@@ -10049,10 +10889,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C371092" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "UCLAMP3301D.TCT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C371092"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "UCLAMP3301D.TCT"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e514f5b9-502c-424a-87c3-8e01e384c14b")
 		)
@@ -10133,10 +11013,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23140" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0603WAF330JT5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C23140"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0603WAF330JT5E"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "60bb5daa-d105-49ba-a11c-0d4c774ac573")
 		)
@@ -10469,10 +11389,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C371092" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "UCLAMP3301D.TCT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C371092"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "UCLAMP3301D.TCT"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f8e2eb35-305e-4acb-9ca9-c10be9f1cc9e")
 		)
@@ -10651,10 +11611,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C371092" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "UCLAMP3301D.TCT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C371092"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "UCLAMP3301D.TCT"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c5489a2d-d7e5-4e81-bd2d-6e725af84fbd")
 		)
@@ -10809,10 +11809,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23140" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0603WAF330JT5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C23140"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0603WAF330JT5E"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a4265121-6307-44e9-87cf-6c99296cbf6d")
 		)
@@ -10892,10 +11932,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23140" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0603WAF330JT5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C23140"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0603WAF330JT5E"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3caea6c1-3b72-4139-9a76-24356d27deb3")
 		)
@@ -10975,10 +12055,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23140" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0603WAF330JT5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C23140"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0603WAF330JT5E"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0d600e5c-b735-46d4-b02e-ada48cae29b0")
 		)
@@ -11058,10 +12178,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23140" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0603WAF330JT5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C23140"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0603WAF330JT5E"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6b5315c9-581f-4220-ab0e-61ed7a8bf044")
 		)
@@ -11141,10 +12301,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23140" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0603WAF330JT5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C23140"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0603WAF330JT5E"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c54feddb-027a-4de6-abfc-abdeefd87e00")
 		)
@@ -11225,10 +12425,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23140" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0603WAF330JT5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C23140"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0603WAF330JT5E"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e0776bf5-021a-42f8-b195-cda84e691636")
 		)
@@ -11407,10 +12647,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C371092" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "UCLAMP3301D.TCT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C371092"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "UCLAMP3301D.TCT"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f28f7728-5c2d-4cea-bec7-40dbeee946b4")
 		)
@@ -11566,10 +12846,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23140" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0603WAF330JT5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C23140"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0603WAF330JT5E"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "abcd15a9-f83e-47e1-aaa6-cafc2c127414")
 		)
@@ -11748,10 +13068,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C371092" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "UCLAMP3301D.TCT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C371092"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "UCLAMP3301D.TCT"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "64d5d6c0-c92e-468a-8554-b1f54caff2c7")
 		)
@@ -11831,10 +13191,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23140" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0603WAF330JT5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C23140"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0603WAF330JT5E"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c4c8c196-a117-4704-a1fd-e67cc2c6c51c")
 		)
@@ -12090,10 +13490,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C371092" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "UCLAMP3301D.TCT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C371092"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "UCLAMP3301D.TCT"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8a9087c7-7d09-476f-992b-2d9138e4423b")
 		)
@@ -12272,10 +13712,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C3159802" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0686F0500-01" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Bel Fuse" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Bel Fuse" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C3159802"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0686F0500-01"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Bel Fuse"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bel Fuse"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a07e8840-1efb-4767-a319-04c2020b801d")
 		)
@@ -12454,10 +13934,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C371092" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "UCLAMP3301D.TCT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C371092"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "UCLAMP3301D.TCT"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "75c47e40-7201-4cd1-b4e7-14c497fe16d4")
 		)
@@ -12636,10 +14156,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C3159802" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0686F0500-01" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Bel Fuse" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Bel Fuse" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C3159802"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0686F0500-01"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Bel Fuse"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bel Fuse"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e69986d5-ed7f-4b22-92d3-a5c5a073b489")
 		)
@@ -12720,10 +14280,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23140" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0603WAF330JT5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C23140"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0603WAF330JT5E"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fb534785-f4fd-4a54-82ab-e55bca4041b4")
 		)
@@ -12980,10 +14580,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C371092" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "UCLAMP3301D.TCT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C371092"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "UCLAMP3301D.TCT"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "608961d5-9468-4e9a-8b43-fa316325ffe4")
 		)
@@ -13162,10 +14802,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C371092" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "UCLAMP3301D.TCT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C371092"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "UCLAMP3301D.TCT"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "467419f1-a405-4dd0-b15b-c769935bd8c0")
 		)
@@ -13245,10 +14925,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23140" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0603WAF330JT5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C23140"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0603WAF330JT5E"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "51842425-a9d1-420e-a364-dac6302402d3")
 		)
@@ -13427,10 +15147,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C371092" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "UCLAMP3301D.TCT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C371092"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "UCLAMP3301D.TCT"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0fa7a94c-d1c0-4b46-9d2f-c405507f806a")
 		)
@@ -13510,10 +15270,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23140" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0603WAF330JT5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C23140"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0603WAF330JT5E"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "36c0a408-72c6-49f8-be9b-54d91a591cfc")
 		)
@@ -13594,10 +15394,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23140" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0603WAF330JT5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C23140"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0603WAF330JT5E"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "77388851-6577-46a9-8c5d-822caa7ec8d5")
 		)
@@ -13764,10 +15604,50 @@
 				(justify left top)
 			)
 		)
-		(property "MP" "BH254R-40P" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "XFCN" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "XFCN" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "LCSC Part #" "C48603651" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "BH254R-40P"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "XFCN"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XFCN"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C48603651"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "12"
 			(uuid "4cf91b67-96e0-4c31-aa08-2044d3b98917")
 		)
@@ -14060,10 +15940,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C371092" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "UCLAMP3301D.TCT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C371092"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "UCLAMP3301D.TCT"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f1100064-60bb-4341-87cd-b7f9d9e51641")
 		)
@@ -14242,10 +16162,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C371092" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "UCLAMP3301D.TCT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C371092"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "UCLAMP3301D.TCT"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ee3e4ea6-a2ab-49f8-b5b7-2f695f09535b")
 		)
@@ -14424,10 +16384,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C371092" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "UCLAMP3301D.TCT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C371092"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "UCLAMP3301D.TCT"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "aa77fbaf-2883-4e1a-a3fa-8189e20b4f83")
 		)
@@ -14508,10 +16508,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23140" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0603WAF330JT5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C23140"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0603WAF330JT5E"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "063f7d92-4f86-4969-ab34-70047c9483be")
 		)
@@ -14591,10 +16631,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23140" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0603WAF330JT5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C23140"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0603WAF330JT5E"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b3070e96-4dbd-417e-ad63-24343366581f")
 		)
@@ -14773,10 +16853,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C3159802" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0686F0500-01" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Bel Fuse" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Bel Fuse" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C3159802"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0686F0500-01"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Bel Fuse"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bel Fuse"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "517deddd-0768-4b07-b2c7-7f8fd164a4bc")
 		)
@@ -14857,10 +16977,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23140" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0603WAF330JT5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C23140"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0603WAF330JT5E"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b2ed864f-0326-4dcc-9504-daa2fee48498")
 		)
@@ -14941,10 +17101,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23140" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0603WAF330JT5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C23140"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0603WAF330JT5E"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2d274465-a3d9-453d-b71d-8091377ff9d3")
 		)
@@ -15102,10 +17302,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23140" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0603WAF330JT5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C23140"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0603WAF330JT5E"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0415fb55-21f1-448b-8387-9f4388a30612")
 		)
@@ -15185,10 +17425,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23140" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0603WAF330JT5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C23140"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0603WAF330JT5E"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a8214ef2-9731-411a-a2d9-3d60c09a8fb4")
 		)
@@ -15269,10 +17549,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23140" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0603WAF330JT5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C23140"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0603WAF330JT5E"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "daccd7ea-efa4-4d3f-ab20-9aa95ce9a3c5")
 		)
@@ -15451,10 +17771,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C371092" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "UCLAMP3301D.TCT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C371092"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "UCLAMP3301D.TCT"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "60cfe4df-5707-4e00-8488-26310d05de10")
 		)
@@ -15708,10 +18068,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C371092" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "UCLAMP3301D.TCT" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Semtech" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C371092"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "UCLAMP3301D.TCT"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d93a5c45-d5e8-473b-91c1-9f07878669f8")
 		)
@@ -15868,10 +18268,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23140" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "0603WAF330JT5E" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C23140"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "0603WAF330JT5E"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8a07a265-512f-436f-b2b3-23f8543fc9e3")
 		)
@@ -16038,10 +18478,50 @@
 				(justify left top)
 			)
 		)
-		(property "MP" "HB-PH9-254220PB2GOP" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Hanbo Electronic" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Hanbo Electronic" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "LCSC Part #" "C6332245" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "HB-PH9-254220PB2GOP"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Hanbo Electronic"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Hanbo Electronic"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C6332245"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "12"
 			(uuid "d3177d6b-6266-4d5e-8074-11ec23aa55bd")
 		)

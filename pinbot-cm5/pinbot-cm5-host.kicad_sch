@@ -12682,6 +12682,17 @@
 				)
 			)
 		)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f9faa7df-4823-493b-8f74-272023509ba8")
 		)
@@ -13017,10 +13028,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2691448" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "PZ254V-11-04P" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "XFCN" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "XFCN" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C2691448"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "PZ254V-11-04P"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "XFCN"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XFCN"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "f2cef9ad-6f80-47fe-a9e6-2f5048eb7d6d")
 		)
@@ -13261,10 +13312,50 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C95177" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "RC0603JR-070RL" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Yageo" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Yageo" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C95177"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "RC0603JR-070RL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Yageo"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "78750aab-41c9-471c-a270-ba85b2ea095d")
 		)
@@ -13474,11 +13565,61 @@
 				)
 			)
 		)
-		(property "MP" "10164227-1001A1RLF" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Amphenol" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Amphenol" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "BOM Note" "2x 10164227-1001A1RLF" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Assembly Quantity" "2" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MP" "10164227-1001A1RLF"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Amphenol"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Amphenol"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" "2x 10164227-1001A1RLF"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Quantity" "2"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "572b3416-10dc-424b-a692-7c4d190a122a")
 		)
@@ -14110,7 +14251,7 @@
 				)
 			)
 		)
-		(property "Value" "3V3_СM5"
+		(property "Value" "3V3_CM5"
 			(at 95.25 250.19 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14643,7 +14784,7 @@
 				)
 			)
 		)
-		(property "Value" "3V3_СM5"
+		(property "Value" "3V3_CM5"
 			(at 35.56 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14920,7 +15061,7 @@
 				)
 			)
 		)
-		(property "Value" "3V3_СM5"
+		(property "Value" "3V3_CM5"
 			(at 203.2 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14995,7 +15136,7 @@
 				)
 			)
 		)
-		(property "Value" "3V3_СM5"
+		(property "Value" "3V3_CM5"
 			(at 60.452 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15281,7 +15422,7 @@
 				)
 			)
 		)
-		(property "Value" "3V3_СM5"
+		(property "Value" "3V3_CM5"
 			(at 308.61 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15564,10 +15705,50 @@
 				(justify left top)
 			)
 		)
-		(property "LCSC Part #" "C238067" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MP" "1056" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MF" "Keystone" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "Keystone" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC Part #" "C238067"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MP" "1056"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "Keystone"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Keystone"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "C1"
 			(uuid "850a1a20-a800-4596-8c2b-4725a537e64e")
 		)
@@ -15682,7 +15863,7 @@
 				)
 			)
 		)
-		(property "Value" "5V_СM5"
+		(property "Value" "5V_CM5"
 			(at 36.83 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15757,7 +15938,7 @@
 				)
 			)
 		)
-		(property "Value" "3V3_СM5"
+		(property "Value" "3V3_CM5"
 			(at 340.36 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15832,7 +16013,7 @@
 				)
 			)
 		)
-		(property "Value" "3V3_СM5"
+		(property "Value" "3V3_CM5"
 			(at 200.66 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16430,7 +16611,7 @@
 				)
 			)
 		)
-		(property "Value" "3V3_СM5"
+		(property "Value" "3V3_CM5"
 			(at 368.3 231.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16505,7 +16686,7 @@
 				)
 			)
 		)
-		(property "Value" "5V_СM5"
+		(property "Value" "5V_CM5"
 			(at 307.34 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16860,7 +17041,7 @@
 				)
 			)
 		)
-		(property "Value" "3V3_СM5"
+		(property "Value" "3V3_CM5"
 			(at 234.95 248.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17924,6 +18105,17 @@
 				)
 			)
 		)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "48f3ba1b-d878-48cc-8786-92fa021751bf")
 		)
@@ -18218,7 +18410,7 @@
 				)
 			)
 		)
-		(property "Value" "1V8_СM5"
+		(property "Value" "1V8_CM5"
 			(at 203.2 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)

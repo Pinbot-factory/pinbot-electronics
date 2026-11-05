@@ -2685,7 +2685,7 @@
 				)
 			)
 		)
-		(property "Description" "1% 0.1W resistor"
+		(property "Description" "-55℃~+155℃ 100mW 4.7kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 67.31 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -2731,6 +2731,17 @@
 		)
 		(property "LCSC Part #" "C23162"
 			(at 67.31 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3755,7 +3766,7 @@
 				)
 			)
 		)
-		(property "Description" "1% 0.1W resistor"
+		(property "Description" "-55℃~+155℃ 100mW 4.7kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 270.51 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -3801,6 +3812,17 @@
 		)
 		(property "LCSC Part #" "C23162"
 			(at 270.51 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4023,7 +4045,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C98220"
 			(at 156.21 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4034,7 +4056,7 @@
 				)
 			)
 		)
-		(property "Description" "1% 0.1W resistor"
+		(property "Description" "100mW 10kΩ 75V Thick Film Resistor ±100ppm/℃ ±1% 0603 Chip Resistor - Surface Mount RoHS"
 			(at 156.21 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4080,6 +4102,17 @@
 		)
 		(property "LCSC Part #" "C98220"
 			(at 156.21 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4447,7 +4480,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C282519.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C14663"
 			(at 129.54 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -4458,7 +4491,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF / 50V"
+		(property "Description" "100nF ±10% 50V Ceramic Capacitor X7R 0603"
 			(at 129.54 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -4469,7 +4502,7 @@
 				)
 			)
 		)
-		(property "MP" "TCC0603X7R104K500CT"
+		(property "MP" "CC0603KRX7R9BB104"
 			(at 129.54 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -4480,7 +4513,7 @@
 				)
 			)
 		)
-		(property "MF" "CCTC"
+		(property "MF" "YAGEO"
 			(at 129.54 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -4491,7 +4524,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "YAGEO"
 			(at 129.54 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -4502,8 +4535,41 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C282519"
+		(property "LCSC Part #" "C14663"
 			(at 129.54 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TKC" "X7R"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5780,7 +5846,7 @@
 				)
 			)
 		)
-		(property "Description" "1% 0.1W resistor"
+		(property "Description" "-55℃~+155℃ 100mW 4.7kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 270.51 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -5826,6 +5892,17 @@
 		)
 		(property "LCSC Part #" "C23162"
 			(at 270.51 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
