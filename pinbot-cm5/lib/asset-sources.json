@@ -189,5 +189,15 @@
     "import_plugin": "https://github.com/jvanderberg/kicad_jlcimport",
     "footprint": "pinbot-cm5:RC0603FR-0752K3L",
     "note": "Buck component staging only; passive symbol graphics normalized to project R_Small/C_Small conventions."
+  },
+  {
+    "footprint": "10164227-1001A1RLF.kicad_mod",
+    "source": "pinbot-cm5.pretty/Raspberry-Pi-5-Compute-Module.kicad_mod",
+    "models": [
+      "3dmodels/10164227-1001a1rlf.stp"
+    ],
+    "note": "Connector 1 pads 1-100 and local outline extracted from existing composite footprint. Translated +0.5 mm X, +21.5 mm Y to connector center; original pad geometry and relative 3D model alignment preserved. J17 maps CM5 pins 1-100; J18 maps CM5 pins 101-200 to connector contacts 1-100. PCB not modified.",
+    "manufacturer_url": "https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/boardwiretoboard/bwb_bergstak_0_40mm_btb.pdf",
+    "lcsc_url": "https://www.lcsc.com/product-detail/C6782225.html"
   }
 ]
