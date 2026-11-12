@@ -1774,7 +1774,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "1178a482-56de-4e5c-810e-cdf1046a5a95")
 		(property "Reference" "TP5"
@@ -1823,6 +1823,28 @@
 		)
 		(property "Description" "test point"
 			(at 166.37 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Quantity" ""
+			(at 166.37 86.36 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 166.37 86.36 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2048,6 +2070,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 100.33 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 100.33 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3dc34852-e5bf-489e-a56d-d2f4d1bd0700")
 		)
@@ -2259,6 +2303,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 138.43 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 138.43 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "7"
 			(uuid "53c2b4be-f321-450d-a971-cddb1be07efe")
 		)
@@ -2450,7 +2516,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "pinbot-cm5:TCC0603X7R104K500CT"
 			(at 180.34 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -2539,6 +2605,28 @@
 			)
 		)
 		(property "Voltage" "50V"
+			(at 180.34 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Quantity" ""
+			(at 180.34 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
 			(at 180.34 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -2768,6 +2856,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 80.01 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 80.01 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b8c30d9f-0b96-456b-9e89-66068bd222b7")
 		)
@@ -2816,7 +2926,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "pinbot-cm5:TCC0603X7R104K500CT"
 			(at 100.33 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -2915,6 +3025,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 100.33 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 100.33 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6980f36e-5b56-42dc-bd02-6af839a739be")
 		)
@@ -2938,7 +3070,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "bfbe5464-0769-4513-8eb0-6ea775fb2d8c")
 		(property "Reference" "TP4"
@@ -2987,6 +3119,28 @@
 		)
 		(property "Description" "test point"
 			(at 166.37 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Quantity" ""
+			(at 166.37 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 166.37 83.82 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3263,7 +3417,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "pinbot-cm5:TCC0603X7R104K500CT"
 			(at 162.56 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -3352,6 +3506,28 @@
 			)
 		)
 		(property "Voltage" "50V"
+			(at 162.56 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Quantity" ""
+			(at 162.56 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
 			(at 162.56 59.69 0)
 			(hide yes)
 			(show_name no)

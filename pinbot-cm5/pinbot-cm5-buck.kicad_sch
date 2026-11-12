@@ -2879,6 +2879,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 191.77 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 191.77 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "33d1b559-0636-487d-b12a-768c7c0baf2e")
 		)
@@ -3017,6 +3039,28 @@
 			)
 		)
 		(property "Package" "1210"
+			(at 226.06 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Quantity" ""
+			(at 226.06 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
 			(at 226.06 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -3175,6 +3219,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 200.66 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 200.66 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0bdddd08-477c-4323-bb2a-bad1eeeafef1")
 		)
@@ -3223,7 +3289,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pinbot-cm5:RC0603FR-0752K3L"
+		(property "Footprint" "pinbot-cm5:RC0603FR-0710KL"
 			(at 128.27 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -3323,6 +3389,28 @@
 			)
 		)
 		(property "Package" "0603"
+			(at 128.27 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Quantity" ""
+			(at 128.27 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
 			(at 128.27 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -3576,6 +3664,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 85.09 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 85.09 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "88f35728-ca01-4401-b3d4-50cb2fe01121")
 		)
@@ -3723,6 +3833,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 39.37 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 39.37 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a63fb7dc-40e2-4db2-b9fb-118084941cf6")
 		)
@@ -3837,6 +3969,28 @@
 			)
 		)
 		(property "LCSC Part #" "C22392669"
+			(at 152.4 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Quantity" ""
+			(at 152.4 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
 			(at 152.4 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -4019,6 +4173,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 213.36 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 213.36 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "85d59ef6-64a7-47d6-b40f-aa3ac8b7fa49")
 		)
@@ -4156,6 +4332,28 @@
 			)
 		)
 		(property "Package" "1210"
+			(at 54.61 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Quantity" ""
+			(at 54.61 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
 			(at 54.61 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -4314,6 +4512,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 251.46 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 251.46 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d4b504e1-3498-4b23-8ff9-668f8ff5c7f7")
 		)
@@ -4462,6 +4682,28 @@
 			)
 		)
 		(property "Package" "0603"
+			(at 182.88 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Quantity" ""
+			(at 182.88 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
 			(at 182.88 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -4863,6 +5105,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 173.99 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 173.99 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6d4884a6-2d33-414a-9ca8-924a062ce20c")
 		)
@@ -5032,6 +5296,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 106.68 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 106.68 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e8ed25da-a4d1-4345-bf5f-3d48987ab354")
 		)
@@ -5055,7 +5341,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "9b50d85b-f274-4add-9aa1-ec03fe2a3033")
 		(property "Reference" "TP12"
@@ -5201,6 +5487,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 251.46 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 251.46 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bab34487-9fde-484d-b89a-d591ec7bd9d4")
 		)
@@ -5336,6 +5644,28 @@
 			)
 		)
 		(property "Package" "1210"
+			(at 238.76 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Quantity" ""
+			(at 238.76 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
 			(at 238.76 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -5739,7 +6069,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "c7521661-165d-450f-8277-1762ad2a4ed4")
 		(property "Reference" "TP17"
@@ -5876,6 +6206,28 @@
 		)
 		(property "Sim.Pins" ""
 			(at 251.46 116.8902 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Quantity" ""
+			(at 251.46 116.8902 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 251.46 116.8902 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6040,6 +6392,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 260.35 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 260.35 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b3375904-cd6f-44ed-8bec-793df550bfd1")
 		)
@@ -6162,7 +6536,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pinbot-cm5:RC0603FR-0773K2L"
+		(property "Footprint" "pinbot-cm5:RC0603FR-0710KL"
 			(at 182.88 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -6262,6 +6636,28 @@
 			)
 		)
 		(property "Package" "0603"
+			(at 182.88 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Quantity" ""
+			(at 182.88 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
 			(at 182.88 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -6557,6 +6953,28 @@
 			)
 		)
 		(property "Package" "1210"
+			(at 69.85 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Quantity" ""
+			(at 69.85 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
 			(at 69.85 110.49 0)
 			(hide yes)
 			(show_name no)

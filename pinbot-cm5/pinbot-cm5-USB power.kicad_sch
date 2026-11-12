@@ -1673,7 +1673,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "0daa6590-287b-4995-be2d-369c651a032b")
 		(property "Reference" "TP7"
@@ -1819,6 +1819,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 154.94 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 154.94 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "49f2c97b-7a8f-4be0-a0ec-b5f45d28f54c")
 		)
@@ -1853,7 +1875,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "0.1uF"
 			(at 138.43 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1864,7 +1886,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "pinbot-cm5:TCC0603X7R104K500CT"
 			(at 135.5852 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -2017,6 +2039,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 134.62 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 134.62 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "62c0c05c-dcf0-4dd5-bd53-ba02a50ba9cd")
 		)
@@ -2131,7 +2175,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "0.1uF"
 			(at 151.13 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2142,7 +2186,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "pinbot-cm5:TCC0603X7R104K500CT"
 			(at 148.2852 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -2286,6 +2330,28 @@
 		)
 		(property "Tolerance" "10%"
 			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Quantity" ""
+			(at 147.32 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 147.32 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2475,6 +2541,28 @@
 			)
 		)
 		(property "Manufacturer Part" "HC-TYPE-C-16P-FLS7.2-5A-11"
+			(at 68.58 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Quantity" ""
+			(at 68.58 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
 			(at 68.58 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -2755,6 +2843,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 146.05 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 146.05 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "73e517c8-352a-484d-b417-ea8ee0c68c0d")
 		)
@@ -2778,7 +2888,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "fa8e3c35-3fad-4b9f-97f1-bd04435e6769")
 		(property "Reference" "TP2"
@@ -2914,6 +3024,28 @@
 			)
 		)
 		(property "Sim.Pins" ""
+			(at 113.03 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Quantity" ""
+			(at 113.03 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
 			(at 113.03 67.31 0)
 			(hide yes)
 			(show_name no)

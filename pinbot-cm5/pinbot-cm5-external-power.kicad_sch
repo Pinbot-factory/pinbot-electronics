@@ -2663,7 +2663,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "pinbot-cm5:RC0603FR-0710KL"
 			(at 67.31 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -2742,6 +2742,28 @@
 		)
 		(property "Tolerance" "1%"
 			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Quantity" ""
+			(at 67.31 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 67.31 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3185,6 +3207,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 308.61 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 308.61 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9ecab502-659d-48b5-a110-2ea32caa1399")
 		)
@@ -3298,6 +3342,28 @@
 			)
 		)
 		(property "LCSC Part #" "C21285173"
+			(at 289.56 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Quantity" ""
+			(at 289.56 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
 			(at 289.56 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -3452,6 +3518,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 45.72 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 45.72 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "eaa9ac2d-1aa3-4574-83c0-c443a30641b9")
 		)
@@ -3565,6 +3653,28 @@
 			)
 		)
 		(property "LCSC Part #" "C544399"
+			(at 114.3 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Quantity" ""
+			(at 114.3 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
 			(at 114.3 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -3744,7 +3854,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "pinbot-cm5:RC0603FR-0710KL"
 			(at 270.51 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -3823,6 +3933,28 @@
 		)
 		(property "Tolerance" "1%"
 			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Quantity" ""
+			(at 270.51 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 270.51 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4034,7 +4166,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "pinbot-cm5:RC0603FR-0710KL"
 			(at 156.21 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4122,6 +4254,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 156.21 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 156.21 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d891314c-6c7f-4e87-81ae-026cb8a17983")
 		)
@@ -4145,7 +4299,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "7c4d5f0f-67d1-4ac6-861a-741766db0ed8")
 		(property "Reference" "TP11"
@@ -4291,6 +4445,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 354.33 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 354.33 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fca40442-48eb-4524-9e56-d7bc5df572ae")
 		)
@@ -4411,6 +4587,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 289.56 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 289.56 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "97e2ec44-13d5-45a2-ab76-e440b7ba8261")
 		)
@@ -4459,7 +4657,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF / 50V"
+		(property "Value" "0.1uF"
 			(at 139.446 87.376 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4469,7 +4667,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "pinbot-cm5:TCC0603X7R104K500CT"
 			(at 129.54 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -4579,6 +4777,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 129.54 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 129.54 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8ffc2ba7-7efd-4bdf-ba1f-0bbd3822465e")
 		)
@@ -4602,7 +4822,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "8b367bf9-e868-4f94-a51b-7b6d8b2da469")
 		(property "Reference" "TP10"
@@ -4738,6 +4958,28 @@
 			)
 		)
 		(property "Sim.Pins" ""
+			(at 168.91 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Quantity" ""
+			(at 168.91 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
 			(at 168.91 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -4924,7 +5166,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "9d515ded-5dfb-4811-b177-1e95adbdbdd8")
 		(property "Reference" "TP18"
@@ -5060,6 +5302,28 @@
 			)
 		)
 		(property "Sim.Pins" ""
+			(at 363.22 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Quantity" ""
+			(at 363.22 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
 			(at 363.22 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -5501,6 +5765,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 240.03 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 240.03 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "34fc999e-70cb-41f0-a106-fc5d7849a55f")
 		)
@@ -5701,6 +5987,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 245.11 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 245.11 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cc3bd589-cfed-44eb-958a-1b4c2411555b")
 		)
@@ -5824,7 +6132,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "pinbot-cm5:RC0603FR-0710KL"
 			(at 270.51 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -5912,6 +6220,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 270.51 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 270.51 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "31dc59e0-708e-459e-8a32-08ebbd7c45ef")
 		)
@@ -5958,7 +6288,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "pinbot-cm5:RC0603FR-0710KL"
 			(at 306.07 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -6025,6 +6355,28 @@
 			)
 		)
 		(property "LCSC Part #" "C185348"
+			(at 306.07 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Quantity" ""
+			(at 306.07 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
 			(at 306.07 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -6148,6 +6500,28 @@
 			)
 		)
 		(property "LCSC Part #" "C51205"
+			(at 181.61 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Quantity" ""
+			(at 181.61 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
 			(at 181.61 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -6671,7 +7045,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "pinbot-cm5:RC0603FR-0710KL"
 			(at 147.32 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -6738,6 +7112,28 @@
 			)
 		)
 		(property "LCSC Part #" "C114634"
+			(at 147.32 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Quantity" ""
+			(at 147.32 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
 			(at 147.32 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -6939,6 +7335,28 @@
 			)
 		)
 		(property "LCSC Part #" "C52306"
+			(at 318.77 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Quantity" ""
+			(at 318.77 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
 			(at 318.77 74.93 0)
 			(hide yes)
 			(show_name no)

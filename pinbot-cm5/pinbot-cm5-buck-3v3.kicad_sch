@@ -2023,7 +2023,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "pinbot-cm5:RC0603FR-0710KL"
 			(at 187.96 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -2100,6 +2100,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 187.96 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 187.96 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "53a9e616-8227-4625-b7bd-bf5bf3453111")
 		)
@@ -2137,7 +2159,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "4.7uF\n50V"
+		(property "Value" "4.7uF / 50V"
 			(at 78.74 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2236,6 +2258,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 81.28 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 81.28 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3a3b4b07-b0ad-4d95-8349-4e91b7ed0766")
 		)
@@ -2273,7 +2317,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "4.7uF\n50V"
+		(property "Value" "4.7uF / 50V"
 			(at 63.5 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2363,6 +2407,28 @@
 		)
 		(property "BOM Comments" "Two parallel parts; effective total CIN must remain >=2.2uF at 24V."
 			(at -10.16 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Quantity" ""
+			(at 66.04 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 66.04 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2472,7 +2538,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "31211d76-2405-4826-b9be-def4dae8f706")
 		(property "Reference" "TP9"
@@ -2609,6 +2675,28 @@
 		)
 		(property "Sim.Pins" ""
 			(at 238.76 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Quantity" ""
+			(at 238.76 110.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 238.76 110.49 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2894,7 +2982,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "pinbot-cm5:TCC0603X7R104K500CT"
 			(at 109.22 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -2971,6 +3059,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 109.22 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 109.22 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ac81c8d7-7c9a-4b9b-a7dd-8574e689e01e")
 		)
@@ -3019,7 +3129,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "pinbot-cm5:RC0603FR-0710KL"
 			(at 220.98 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -3098,6 +3208,28 @@
 		)
 		(property "Tolerance" "1%"
 			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Quantity" ""
+			(at 220.98 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 220.98 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3207,7 +3339,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "71be5bf3-2cb9-409a-bd01-ad7aa76b24e7")
 		(property "Reference" "TP8"
@@ -3353,6 +3485,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 238.76 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 238.76 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5c7ef046-0413-4997-b03f-41190fba5a41")
 		)
@@ -3386,7 +3540,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF / 50V"
+		(property "Value" "0.1uF"
 			(at 147.32 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3396,7 +3550,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "pinbot-cm5:TCC0603X7R104K500CT"
 			(at 147.32 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -3497,6 +3651,28 @@
 		)
 		(property "TKC" "X7R"
 			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Quantity" ""
+			(at 147.32 82.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 147.32 82.55 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3620,6 +3796,28 @@
 		)
 		(property "LCSC Part #" "C1858393"
 			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Quantity" ""
+			(at 127 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 127 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3929,7 +4127,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "pinbot-cm5:RC0603FR-0710KL"
 			(at 187.96 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -4006,6 +4204,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 187.96 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 187.96 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "153b4f3c-af1b-49bf-8da5-5bc3d8141c9f")
 		)
@@ -4043,8 +4263,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "220nF\n50V"
-			(at 93.98 105.41 0)
+		(property "Value" "220nF / 50V"
+			(at 95.25 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4054,7 +4274,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "pinbot-cm5:TCC0603X7R104K500CT"
 			(at 96.52 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -4131,6 +4351,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 96.52 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 96.52 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f6c956b8-b386-497c-9590-3b75dde71a77")
 		)
@@ -4168,7 +4410,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uF\n25V"
+		(property "Value" "22uF / 25V"
 			(at 241.3 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4247,6 +4489,28 @@
 		)
 		(property "LCSC Part #" "C52306"
 			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Quantity" ""
+			(at 238.76 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 238.76 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4390,6 +4654,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 40.64 90.17 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 40.64 90.17 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6d2e8057-c8e8-4656-b941-e9998bb3e0d3")
 		)
@@ -4524,6 +4810,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 167.64 92.71 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 167.64 92.71 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7fa30e21-f372-4d1c-ad4e-e28cf73b449b")
 		)
@@ -4561,7 +4869,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uF\n25V"
+		(property "Value" "22uF / 25V"
 			(at 205.74 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4649,6 +4957,28 @@
 				)
 			)
 		)
+		(property "Assembly Quantity" ""
+			(at 203.2 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 203.2 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "da558b58-d00a-4976-8fb4-a10e12987442")
 		)
@@ -4686,7 +5016,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uF\n25V"
+		(property "Value" "22uF / 25V"
 			(at 223.52 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4765,6 +5095,28 @@
 		)
 		(property "LCSC Part #" "C52306"
 			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Quantity" ""
+			(at 220.98 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM Note" ""
+			(at 220.98 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
