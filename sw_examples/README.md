@@ -65,7 +65,7 @@ cmake --build build -j4
 | Папка | Что делает | Какие GPIO трогает |
 |---|---|---|
 | `blink` | мигает D12 USR | GPIO11 |
-| `console` | USB-консоль, только чтение: входы супервизора, скан I2C_SYS, ADS1015, STUSB4500 | выход: GPIO11. Входы: GPIO2, 4, 6, 10, 13. I2C0: GPIO0/1 |
+| `console` | USB-консоль, только чтение, отчёт по команде: входы супервизора, скан I2C_SYS, ADS1015, STUSB4500 | выход: GPIO11. Входы: GPIO2, 4, 6, 10, 13. I2C0: GPIO0/1 |
 
 ## console
 
@@ -73,10 +73,10 @@ D12 горит постоянно — ждёт `HOST_ALIVE`, USB выключе�
 ```
 picocom /dev/ttyACM0
 ```
-Выход: Ctrl+A, Ctrl+X. Раз в 2s печатается:
+Выход: Ctrl+A, Ctrl+X. Команды: `s` или Enter — отчёт, `h` — подсказка. Отчёт:
 ```
 --- pinbot console, uptime 42s ---
-inputs: HOST_ALIVE=1 PG_TPS=1 nDUT_FAULT=0 nUSB_J_B_FAULT=1 nHEARTBEAT=1 edges=0
+inputs: HOST_ALIVE=1 PG_TPS=1 nDUT_FAULT=0 nUSB_J_B_FAULT=1 nHEARTBEAT=1 edges=0 (since last s)
 i2c0: 0x28 0x48
 ads1015: IMON 0.050V (0.19A) VIN 20.04V 5V 5.01V 3V3_SW 0.00V
 stusb4500: id 0x25 | SNK_PDO1 5.00V 1.50A | ... | RDO pos 4 op 1.50A max 1.50A
@@ -88,6 +88,6 @@ stusb4500: id 0x25 | SNK_PDO1 5.00V 1.50A | ... | RDO pos 4 op 1.50A max 1.50A
 - `nDUT_FAULT` = 0: при выключенном `VIN_EN` U9 TPS26600 сам держит `FLT` низким. Значение 1 ожидается только при `VIN_EN` = 1.
 - `VIN` ≈ TP7 (вход до eFuse), `5V` ≈ TP12, `3V3_SW` = 0V (рейл выключен).
 - `IMON` по току сверить с USB-C тестером. Точность TPS25983 нормирована от 3A, на малых токах возможен сдвиг.
-- `edges`: на CM5 `for i in $(seq 20); do pinctrl set 38 op dh; sleep 0.1; pinctrl set 38 op dl; sleep 0.1; done` — около 20 фронтов за отчёт. Потом вернуть пин: `pinctrl set 38 ip`.
+- `edges`: на CM5 `for i in $(seq 20); do pinctrl set 38 op dh; sleep 0.1; pinctrl set 38 op dl; sleep 0.1; done`, затем `s`: около 40 фронтов. Вернуть пин: `pinctrl set 38 ip`.
 - `stusb4500`: `id` 0x21 или 0x25. Адреса регистров взяты из публичного драйвера ST, в datasheet их нет. Если `id` другой, остальную строку не принимать на веру.
 - Выключить CM5 кнопкой SW2: USB RP2354 пропадает, D12 горит постоянно. После включения CM5 консоль появляется снова.

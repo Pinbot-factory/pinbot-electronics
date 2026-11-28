@@ -1,11 +1,13 @@
 // Read-only USB console for the Pinbot CM5 supervisor RP2354B.
 // USB is enabled only while `HOST_ALIVE` (GPIO4) is high; when it drops the chip
 // reboots via the watchdog and waits for CM5 again with USB off.
-// Every 2s prints supervisor inputs, an I2C_SYS scan, ADS1015 telemetry and STUSB4500 state.
+// On command prints supervisor inputs, an I2C_SYS scan, ADS1015 telemetry and STUSB4500 state:
+// `s` or Enter = status, `h` = help.
 // Nothing is driven except D12: rails, `PWR_KILL`, `nHUB_RESET` stay at reset defaults.
 
 #include <stdio.h>
 #include "pico/stdlib.h"
+#include "pico/stdio_usb.h"
 #include "hardware/i2c.h"
 #include "hardware/watchdog.h"
 
@@ -24,7 +26,7 @@
 #define ADDR_ADS1015 0x48
 
 #define WATCHDOG_MS 2000
-#define REPORT_MS 2000
+#define BLINK_MS 250
 
 // IMON: R19 = 1k1, G_IMON = 243uA/A (TPS25983 datasheet, eq. 8)
 #define IMON_V_PER_A (1100.0f * 243e-6f)
@@ -158,11 +160,15 @@ static void stusb_report(void) {
     printf("\n");
 }
 
+static void help(void) {
+    printf("\npinbot console: s or Enter = status, h = help\n");
+}
+
 static void report(void) {
     uint32_t edges = heartbeat_edges;
     heartbeat_edges = 0;
     printf("\n--- pinbot console, uptime %lus ---\n", (unsigned long)(to_ms_since_boot(get_absolute_time()) / 1000));
-    printf("inputs: HOST_ALIVE=%d PG_TPS=%d nDUT_FAULT=%d nUSB_J_B_FAULT=%d nHEARTBEAT=%d edges=%lu\n",
+    printf("inputs: HOST_ALIVE=%d PG_TPS=%d nDUT_FAULT=%d nUSB_J_B_FAULT=%d nHEARTBEAT=%d edges=%lu (since last s)\n",
            gpio_get(PIN_HOST_ALIVE), gpio_get(PIN_PG_TPS), gpio_get(PIN_DUT_FAULT),
            gpio_get(PIN_USB_J_B_FAULT), gpio_get(PIN_HEARTBEAT), (unsigned long)edges);
     i2c_scan();
@@ -193,15 +199,28 @@ int main(void) {
     wait_for_host();
     stdio_usb_init();
 
-    absolute_time_t next_report = make_timeout_time_ms(REPORT_MS);
+    absolute_time_t next_blink = make_timeout_time_ms(BLINK_MS);
+    bool was_connected = false;
     while (true) {
         check_host();
         watchdog_update();
-        gpio_xor_mask(1u << PIN_LED);
-        if (absolute_time_diff_us(get_absolute_time(), next_report) <= 0) {
-            report();
-            next_report = make_timeout_time_ms(REPORT_MS);
+        if (time_reached(next_blink)) {
+            gpio_xor_mask(1u << PIN_LED);
+            next_blink = make_timeout_time_ms(BLINK_MS);
         }
-        sleep_ms(250);
+        bool connected = stdio_usb_connected();
+        if (connected && !was_connected) {
+            help();
+        }
+        was_connected = connected;
+
+        int c = getchar_timeout_us(10 * 1000);
+        if (c == 's' || c == '\r') {
+            report();
+        } else if (c == 'h' || c == '?') {
+            help();
+        } else if (c != PICO_ERROR_TIMEOUT && c != '\n') {
+            printf("unknown command, h for help\n");
+        }
     }
 }
