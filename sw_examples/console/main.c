@@ -5,8 +5,11 @@
 // and switches the J_B rails one by one on command (h = help). All rails start off.
 // `i` shows chip stepping and flash ID, `f` erases and rewrites the last flash sector.
 // `r` pulses `nHUB_RESET` low and releases it to Hi-Z. `PWR_KILL` is never touched.
+// `n` dumps the STUSB4500 NVM, `w` sets SNK_PDO3 to 3.0A after a typed Y; nothing else
+// writes the NVM, and `w` refuses unless the NVM matches the board A backup.
 
 #include <stdio.h>
+#include <string.h>
 #include "pico/stdlib.h"
 #include "pico/stdio_usb.h"
 #include "hardware/flash.h"
@@ -34,6 +37,39 @@
 #define I2C_TIMEOUT_US 2000
 #define ADDR_STUSB4500 0x28
 #define ADDR_ADS1015 0x48
+
+// STUSB4500 NVM (FTP) access, same sequence as usb-c/STUSB4500 NVM_Flasher/Src/NVM/USBPD_CUST_NVM_API.c.
+#define STUSB_RW_BUFFER 0x53
+#define STUSB_FTP_PASSWORD_REG 0x95
+#define STUSB_FTP_PASSWORD 0x47
+#define STUSB_FTP_CTRL_0 0x96
+#define STUSB_FTP_CTRL_1 0x97
+#define FTP_PWR 0x80
+#define FTP_RST_N 0x40
+#define FTP_REQ 0x10
+#define FTP_OP_READ 0x00
+#define FTP_OP_WRITE_PL 0x01
+#define FTP_OP_WRITE_SER 0x02
+#define FTP_OP_ERASE_SECTOR 0x05
+#define FTP_OP_PROG_SECTOR 0x06
+#define FTP_OP_SOFT_PROG_SECTOR 0x07
+#define FTP_SER_ALL 0xf8  // erase mask: all five sectors
+#define FTP_TIMEOUT_MS 500
+#define NVM_SECTORS 5
+#define NVM_SECTOR_BYTES 8
+#define NVM_PDO3_SECTOR 3
+#define NVM_PDO3_BYTE 5
+#define NVM_PDO3_3A0 0xb5  // I_SNK_PDO3 code 11 (3.0A) in the high nibble
+#define NVM_CONFIRM_MS 15000
+
+// Board A NVM before any write, see bringup-notes.md.
+static const uint8_t nvm_backup[NVM_SECTORS][NVM_SECTOR_BYTES] = {
+    {0x00, 0x00, 0xb0, 0xab, 0x00, 0x45, 0x00, 0x00},
+    {0x10, 0x40, 0x9c, 0x1c, 0xff, 0x01, 0x3c, 0xdf},
+    {0x02, 0x40, 0x0f, 0x00, 0x32, 0x00, 0xfc, 0xf1},
+    {0x00, 0x19, 0x56, 0xaf, 0xf5, 0x35, 0x5f, 0x00},
+    {0x00, 0x4b, 0x90, 0x21, 0x43, 0x00, 0x40, 0xfb},
+};
 
 #define WATCHDOG_MS 2000
 #define BLINK_MS 250
@@ -87,6 +123,11 @@ static bool reg_read(uint8_t addr, uint8_t reg, uint8_t *buf, size_t len) {
         return false;
     }
     return i2c_read_timeout_us(I2C_SYS, addr, buf, len, false, I2C_TIMEOUT_US) == (int)len;
+}
+
+static bool reg_write(uint8_t addr, uint8_t reg, uint8_t val) {
+    uint8_t b[2] = {reg, val};
+    return i2c_write_timeout_us(I2C_SYS, addr, b, 2, false, I2C_TIMEOUT_US) == 2;
 }
 
 static void i2c_scan(void) {
@@ -173,7 +214,7 @@ static void stusb_report(void) {
     printf("\n");
 }
 
-// `nUSB_J_B_EN` drives P-FET Q1 whose gate R10 pulls up to 5V: off = Hi-Z (gate at 5V), on = low.
+// `nUSB_J_B_EN` drives P-FET Q1 (R10 to 5V): off = Hi-Z (gate clamps at 3.6V, Q1 closed), on = low.
 // VBUS_HIGH drives 3.3V instead, only to test whether Q1 stays partly open.
 enum vbus_state { VBUS_OFF, VBUS_ON, VBUS_HIGH };
 static enum vbus_state vbus = VBUS_OFF;
@@ -243,7 +284,7 @@ static bool e9_present(void) {
 
 static void chip_info(void) {
     uint32_t id = sysinfo_hw->chip_id;
-    printf("\nchip: CHIP_ID 0x%08lx (part 0x%04lx, rev field %lu), stepping A%u, package %s\n",
+    printf("chip: CHIP_ID 0x%08lx (part 0x%04lx, rev field %lu), stepping A%u, package %s\n",
            (unsigned long)id, (unsigned long)((id >> 12) & 0xffff), (unsigned long)(id >> 28),
            rp2350_chip_version(), sysinfo_hw->package_sel ? "QFN-60" : "QFN-80");
     printf("E9 test on GPIO14: %s\n", e9_present() ? "pad stuck high, E9 present" : "pad reads 0, no E9");
@@ -291,10 +332,10 @@ static void flash_test(void) {
     const uint8_t *xip = (const uint8_t *)(XIP_BASE + FLASH_TEST_OFFSET);
     static uint8_t page_buf[FLASH_PAGE_SIZE];
     if ((uintptr_t)&__flash_binary_end - XIP_BASE > FLASH_TEST_OFFSET) {
-        printf("\nflash test: firmware reaches the test sector, skipped\n");
+        printf("flash test: firmware reaches the test sector, skipped\n");
         return;
     }
-    printf("\nflash test at 0x%06x:", FLASH_TEST_OFFSET);
+    printf("flash test at 0x%06x:", FLASH_TEST_OFFSET);
     watchdog_update();
     absolute_time_t t0 = get_absolute_time();
     uint32_t irq = save_and_disable_interrupts();
@@ -321,9 +362,161 @@ static void flash_test(void) {
     printf(", sector erased again\n");
 }
 
+static bool stusb_ftp(uint8_t ctrl0) {
+    return reg_write(ADDR_STUSB4500, STUSB_FTP_CTRL_0, ctrl0);
+}
+
+// Run one FTP opcode and wait until the chip clears REQ.
+static bool ftp_cmd(uint8_t ctrl1, uint sector) {
+    if (!reg_write(ADDR_STUSB4500, STUSB_FTP_CTRL_1, ctrl1) ||
+        !stusb_ftp(FTP_PWR | FTP_RST_N | FTP_REQ | sector)) {
+        return false;
+    }
+    for (int i = 0; i < FTP_TIMEOUT_MS; i++) {
+        uint8_t ctrl0;
+        if (!reg_read(ADDR_STUSB4500, STUSB_FTP_CTRL_0, &ctrl0, 1)) {
+            return false;
+        }
+        if (!(ctrl0 & FTP_REQ)) {
+            return true;
+        }
+        watchdog_update();
+        sleep_ms(1);
+    }
+    return false;
+}
+
+static bool ftp_open(bool for_write) {
+    return reg_write(ADDR_STUSB4500, STUSB_FTP_PASSWORD_REG, STUSB_FTP_PASSWORD) &&
+           (!for_write || reg_write(ADDR_STUSB4500, STUSB_RW_BUFFER, 0)) &&
+           stusb_ftp(0) && stusb_ftp(FTP_PWR | FTP_RST_N);
+}
+
+static void ftp_close(void) {
+    uint8_t b[3] = {STUSB_FTP_CTRL_0, FTP_RST_N, 0};
+    i2c_write_timeout_us(I2C_SYS, ADDR_STUSB4500, b, 3, false, I2C_TIMEOUT_US);
+    reg_write(ADDR_STUSB4500, STUSB_FTP_PASSWORD_REG, 0);
+}
+
+static bool nvm_read_all(uint8_t nvm[NVM_SECTORS][NVM_SECTOR_BYTES]) {
+    bool ok = ftp_open(false);
+    for (uint s = 0; ok && s < NVM_SECTORS; s++) {
+        ok = stusb_ftp(FTP_PWR | FTP_RST_N) && ftp_cmd(FTP_OP_READ, s) &&
+             reg_read(ADDR_STUSB4500, STUSB_RW_BUFFER, nvm[s], NVM_SECTOR_BYTES) && stusb_ftp(0);
+    }
+    ftp_close();
+    return ok;
+}
+
+// Erase all sectors, then program each one from its 8-byte image; FTP must be open for write.
+static bool nvm_program_all(const uint8_t nvm[NVM_SECTORS][NVM_SECTOR_BYTES]) {
+    bool ok = ftp_cmd(FTP_SER_ALL | FTP_OP_WRITE_SER, 0) && ftp_cmd(FTP_OP_SOFT_PROG_SECTOR, 0) &&
+              ftp_cmd(FTP_OP_ERASE_SECTOR, 0);
+    for (uint s = 0; ok && s < NVM_SECTORS; s++) {
+        uint8_t b[1 + NVM_SECTOR_BYTES] = {STUSB_RW_BUFFER};
+        memcpy(b + 1, nvm[s], NVM_SECTOR_BYTES);
+        ok = i2c_write_timeout_us(I2C_SYS, ADDR_STUSB4500, b, sizeof b, false, I2C_TIMEOUT_US) == sizeof b &&
+             stusb_ftp(FTP_PWR | FTP_RST_N) && ftp_cmd(FTP_OP_WRITE_PL, 0) && ftp_cmd(FTP_OP_PROG_SECTOR, s);
+    }
+    return ok;
+}
+
+static float nvm_current(uint code) {
+    return code < 11 ? 0.25f * code + 0.25f : 0.5f * code - 2.5f;
+}
+
+static void nvm_print(const uint8_t nvm[NVM_SECTORS][NVM_SECTOR_BYTES]) {
+    for (uint s = 0; s < NVM_SECTORS; s++) {
+        printf("nvm sector %u:", s);
+        for (uint i = 0; i < NVM_SECTOR_BYTES; i++) {
+            printf(" %02x", nvm[s][i]);
+        }
+        printf("\n");
+    }
+    const uint8_t *s3 = nvm[3], *s4 = nvm[4];
+    uint code[3] = {s3[2] >> 4, s3[4] & 0x0f, s3[5] >> 4};
+    uint mv50[3] = {100, ((s4[0] >> 6) | (s4[1] << 2)) & 0x3ff, s4[2] | ((s4[3] & 0x03) << 8)};
+    uint flex = (s4[3] >> 2) | ((s4[4] & 0x0f) << 6);
+    printf("nvm: SNK_PDO count %u", (s3[2] >> 1) & 0x03);
+    for (uint i = 0; i < 3; i++) {
+        printf(" | SNK_PDO%u %.2fV ", i + 1, mv50[i] * 0.05f);
+        if (code[i]) {
+            printf("%.2fA", nvm_current(code[i]));
+        } else {
+            printf("FLEX %.2fA", flex * 0.01f);
+        }
+    }
+    printf("\n");
+}
+
+static void nvm_dump(void) {
+    uint8_t nvm[NVM_SECTORS][NVM_SECTOR_BYTES];
+    if (nvm_read_all(nvm)) {
+        nvm_print(nvm);
+    } else {
+        printf("stusb4500 nvm: read ERR\n");
+    }
+}
+
+static bool confirm_yes(void) {
+    printf("type Y to write, any other key cancels (%ds)\n", NVM_CONFIRM_MS / 1000);
+    absolute_time_t end = make_timeout_time_ms(NVM_CONFIRM_MS);
+    while (!time_reached(end)) {
+        watchdog_update();
+        int c = getchar_timeout_us(10 * 1000);
+        if (c != PICO_ERROR_TIMEOUT && c != '\n') {
+            return c == 'Y';
+        }
+    }
+    return false;
+}
+
+// Set SNK_PDO3 to 3.0A: only from the known backup image (or to retry a failed write in this boot).
+static void nvm_write_pdo3(void) {
+    static bool write_started;
+    uint8_t cur[NVM_SECTORS][NVM_SECTOR_BYTES], want[NVM_SECTORS][NVM_SECTOR_BYTES];
+    memcpy(want, nvm_backup, sizeof want);
+    want[NVM_PDO3_SECTOR][NVM_PDO3_BYTE] = NVM_PDO3_3A0;
+
+    if (!nvm_read_all(cur)) {
+        printf("nvm write: read ERR, nothing written\n");
+        return;
+    }
+    if (memcmp(cur, want, sizeof want) == 0) {
+        printf("nvm write: already done, SNK_PDO3 is 3.00A\n");
+        return;
+    }
+    if (!write_started && memcmp(cur, nvm_backup, sizeof cur) != 0) {
+        nvm_print(cur);
+        printf("nvm write: NVM differs from the board A backup, nothing written\n");
+        return;
+    }
+    printf("nvm write: sector %u byte %u 0x%02x -> 0x%02x (SNK_PDO3 1.00A -> 3.00A),\n"
+           "all 5 sectors are erased and rewritten, the rest stays as in the backup\n",
+           NVM_PDO3_SECTOR, NVM_PDO3_BYTE, cur[NVM_PDO3_SECTOR][NVM_PDO3_BYTE], NVM_PDO3_3A0);
+    if (!confirm_yes()) {
+        printf("cancelled, nothing written\n");
+        return;
+    }
+    write_started = true;
+    bool ok = ftp_open(true) && nvm_program_all(want);
+    ftp_close();
+    bool read_ok = nvm_read_all(cur);
+    if (read_ok) {
+        nvm_print(cur);
+    }
+    if (ok && read_ok && memcmp(cur, want, sizeof want) == 0) {
+        printf("nvm write OK. Shut down CM5, replug the charger, then s: SNK_PDO3 20.00V 3.00A\n");
+    } else {
+        printf("nvm write FAILED (%s). Keep the board powered and run w again\n",
+               !ok ? "FTP command" : !read_ok ? "readback" : "readback mismatch");
+    }
+}
+
 // R88 10k pulls `nHUB_RESET` to the CM5 3V3: drive it low only, then release to Hi-Z, never high.
 static void hub_reset_pulse(void) {
     if (!host_alive()) {
+        printf("nHUB_RESET: HOST_ALIVE low, skipped\n");
         return;
     }
     gpio_init(PIN_HUB_RESET);
@@ -333,11 +526,11 @@ static void hub_reset_pulse(void) {
     sleep_ms(HUB_RESET_MS);
     gpio_set_dir(PIN_HUB_RESET, GPIO_IN);
     sleep_ms(5);  // C69 0.1uF with R88 10k, tau = 1ms
-    printf("\nnHUB_RESET: held low %dms, released, line reads %d\n", HUB_RESET_MS, gpio_get(PIN_HUB_RESET));
+    printf("nHUB_RESET: held low %dms, released, line reads %d\n", HUB_RESET_MS, gpio_get(PIN_HUB_RESET));
 }
 
 static void help(void) {
-    printf("\npinbot console\n"
+    printf("commands:\n"
            "  s, Enter  full status\n"
            "  1         toggle VIN_EN   (VIN_SW, TP10)\n"
            "  2         toggle 5V_EN    (5V_SW, TP18)\n"
@@ -348,13 +541,19 @@ static void help(void) {
            "  i         chip stepping, E9 test, flash ID\n"
            "  f         flash erase/program/verify on the last 4KB sector\n"
            "  r         nHUB_RESET pulse, 100ms low (hub drops off USB and comes back)\n"
+           "  n         STUSB4500 NVM dump and SNK_PDO decode (read only)\n"
+           "  w         STUSB4500 NVM: SNK_PDO3 -> 3.0A (asks for Y)\n"
            "  h         help\n");
+}
+
+// Every command output starts with a blank line and this header.
+static void banner(void) {
+    printf("\n--- Pinbot console, uptime %lus ---\n", (unsigned long)(to_ms_since_boot(get_absolute_time()) / 1000));
 }
 
 static void report(void) {
     uint32_t edges = heartbeat_edges;
     heartbeat_edges = 0;
-    printf("\n--- pinbot console, uptime %lus ---\n", (unsigned long)(to_ms_since_boot(get_absolute_time()) / 1000));
     rails_report();
     inputs_report();
     printf(" edges=%lu (since last s)\n", (unsigned long)edges);
@@ -398,11 +597,16 @@ int main(void) {
         }
         bool connected = stdio_usb_connected();
         if (connected && !was_connected) {
+            banner();
             help();
         }
         was_connected = connected;
 
         int c = getchar_timeout_us(10 * 1000);
+        if (c == PICO_ERROR_TIMEOUT || c == '\n') {
+            continue;
+        }
+        banner();
         if (c == 's' || c == '\r') {
             report();
         } else if (c == 'h' || c == '?') {
@@ -426,7 +630,11 @@ int main(void) {
             flash_test();
         } else if (c == 'r') {
             hub_reset_pulse();
-        } else if (c != PICO_ERROR_TIMEOUT && c != '\n') {
+        } else if (c == 'n') {
+            nvm_dump();
+        } else if (c == 'w') {
+            nvm_write_pdo3();
+        } else {
             printf("unknown command, h for help\n");
         }
     }
