@@ -77,7 +77,7 @@ picocom /dev/ttyACM0
 ```
 --- pinbot console, uptime 42s ---
 rails: VIN_EN=0 5V_EN=0 3V3_EN=0 VBUS_J_B=off
-inputs: HOST_ALIVE=1 PG_TPS=1 nDUT_FAULT=0 nUSB_J_B_FAULT=1 nHEARTBEAT=1 edges=0 (since last s)
+inputs: HOST_ALIVE=1 PG_TPS=1 nDUT_FAULT=0 nUSB_J_B_FAULT=1 nHEARTBEAT=0 edges=0 (since last s)
 i2c0: 0x28 0x48
 ads1015: IMON 0.050V (0.19A) VIN 20.04V 5V 5.01V 3V3_SW 0.00V
 stusb4500: id 0x25 | SNK_PDO1 5.00V 1.50A | ... | RDO pos 4 op 1.50A max 1.50A
@@ -89,7 +89,8 @@ stusb4500: id 0x25 | SNK_PDO1 5.00V 1.50A | ... | RDO pos 4 op 1.50A max 1.50A
 - `nDUT_FAULT` = 0: при выключенном `VIN_EN` U9 TPS26600 сам держит `FLT` низким. Значение 1 ожидается только при `VIN_EN` = 1.
 - `VIN` ≈ TP7 (вход до eFuse), `5V` ≈ TP12, `3V3_SW` = 0V (рейл выключен).
 - `IMON` по току сверить с USB-C тестером. Точность TPS25983 нормирована от 3A, на малых токах возможен сдвиг.
-- `edges`: на CM5 `for i in $(seq 20); do pinctrl set 38 op dh; sleep 0.1; pinctrl set 38 op dl; sleep 0.1; done`, затем `s`: около 40 фронтов. Вернуть пин: `pinctrl set 38 ip`.
+- `nHEARTBEAT` = 0 в покое: GPIO38 подтянут на модуле CM5 к 3.3V (1.8k), Q3 открыт. 1 — только когда CM5 держит GPIO38 в 0.
+- `edges`: нажать `s`, чтобы обнулить счётчик, затем на CM5 `for i in $(seq 20); do pinctrl set 38 op dh; sleep 0.1; pinctrl set 38 op dl; sleep 0.1; done` и снова `s`: 40 фронтов, `nHEARTBEAT` = 1 (цикл кончается на `dl`). Вернуть пин: `pinctrl set 38 ip`, это даст ещё один фронт к следующему `s`.
 - `stusb4500`: `id` 0x21 или 0x25. Адреса регистров взяты из публичного драйвера ST, в datasheet их нет. Если `id` другой, остальную строку не принимать на веру.
 - Выключить CM5 кнопкой SW2: USB RP2354 пропадает, D12 горит постоянно. После включения CM5 консоль появляется снова.
 
