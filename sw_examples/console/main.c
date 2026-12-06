@@ -7,6 +7,7 @@
 // `r` pulses `nHUB_RESET` low and releases it to Hi-Z, `k` pulses `PWR_KILL` after a typed Y.
 // `n` dumps the STUSB4500 NVM, `w` sets SNK_PDO3 to 3.0A after a typed Y; nothing else
 // writes the NVM, and `w` refuses unless the NVM matches the board A backup.
+// `x` hangs the firmware after a typed Y to test the watchdog.
 
 #include <stdio.h>
 #include <string.h>
@@ -554,12 +555,28 @@ static void pwr_kill_pulse(void) {
     }
 }
 
+// Stop feeding the watchdog: it resets the chip in WATCHDOG_MS and all GPIO go back to Hi-Z.
+static void hang(void) {
+    printf("hang: the watchdog resets RP2354 in %dms, rails J_B go off, the console reconnects\n", WATCHDOG_MS);
+    if (!confirm_yes("hang")) {
+        printf("cancelled\n");
+        return;
+    }
+    stdio_flush();
+    while (true) {
+    }
+}
+
 static uint32_t boot_chip_reset;
+// The SDK watchdog resets via PSM only, so CHIP_RESET keeps the previous chip-level cause.
+static bool boot_wdt, boot_wdt_timeout;  // timeout: hung, not watchdog_reboot() by the firmware
 static int64_t last_kill_ms = -1;
 
 // Scratch survives watchdog reboots (also those on `HOST_ALIVE` loss) and clears on power-on.
 static void boot_info_init(void) {
     boot_chip_reset = powman_hw->chip_reset;
+    boot_wdt = watchdog_caused_reboot();
+    boot_wdt_timeout = watchdog_enable_caused_reboot();
     if (watchdog_hw->scratch[0] == KILL_MAGIC) {
         last_kill_ms = watchdog_hw->scratch[1];
     }
@@ -584,6 +601,9 @@ static void boot_info_report(void) {
         if (boot_chip_reset & cause[i].bit) {
             printf(" %s", cause[i].name);
         }
+    }
+    if (boot_wdt) {
+        printf(", then watchdog %s", boot_wdt_timeout ? "timeout (firmware hung)" : "reboot by firmware");
     }
     if (last_kill_ms >= 0) {
         printf(", last PWR_KILL: HOST_ALIVE dropped %lums after GPIO12 = 1, released after %dms, RP2354 stayed powered\n",
@@ -624,6 +644,7 @@ static void help(void) {
            "  n         STUSB4500 NVM dump and SNK_PDO decode (read only)\n"
            "  w         STUSB4500 NVM: SNK_PDO3 -> 3.0A (asks for Y)\n"
            "  k         PWR_KILL pulse, 3s: the whole board but RP2354 goes off (asks for Y)\n"
+           "  x         hang the firmware, the watchdog must reset RP2354 (asks for Y)\n"
            "  h         help\n");
 }
 
@@ -720,6 +741,8 @@ int main(void) {
             nvm_write_pdo3();
         } else if (c == 'k') {
             pwr_kill_pulse();
+        } else if (c == 'x') {
+            hang();
         } else {
             printf("unknown command, h for help\n");
         }

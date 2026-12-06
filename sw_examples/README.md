@@ -73,7 +73,7 @@ D12 горит постоянно — ждёт `HOST_ALIVE`, USB выключе�
 ```
 picocom /dev/ttyACM0
 ```
-Выход: Ctrl+A, Ctrl+X. Команды: `s` или Enter — отчёт, `h` — подсказка, `0`–`5` — рейлы J_B, `i` и `f` — чип и флеш, `r` — сброс хаба, `n` и `w` — NVM STUSB4500, `k` — `PWR_KILL` (ниже). Вывод каждой команды начинается с пустой строки и шапки `--- Pinbot console, uptime 42s ---`. Отчёт:
+Выход: Ctrl+A, Ctrl+X. Команды: `s` или Enter — отчёт, `h` — подсказка, `0`–`5` — рейлы J_B, `i` и `f` — чип и флеш, `r` — сброс хаба, `n` и `w` — NVM STUSB4500, `k` — `PWR_KILL`, `x` — зависание для проверки watchdog (ниже). Вывод каждой команды начинается с пустой строки и шапки `--- Pinbot console, uptime 42s ---`. Отчёт:
 ```
 --- Pinbot console, uptime 42s ---
 rails: VIN_EN=0 5V_EN=0 3V3_EN=0 VBUS_J_B=off
@@ -150,9 +150,17 @@ nvm: SNK_PDO count 3 | SNK_PDO1 5.00V 1.50A | SNK_PDO2 15.00V 1.50A | SNK_PDO3 2
 1. На CM5 `sync`.
 2. В консоли `k`, затем `Y`. Консоль и SSH пропадут.
 3. На 3s гаснут D8 и D7, TP16 → 0V. После импульса D12 горит постоянно: RP2354 жив и ждёт CM5.
-4. CM5 загружается. Открыть консоль: под подсказкой и в `s` строка `boot: CHIP_RESET ... WATCHDOG, last PWR_KILL: HOST_ALIVE dropped ...ms`. Результат хранится до снятия питания с RP2354. Причина сброса МК — из регистра `CHIP_RESET`: `POR`/`BOR` — пропадало питание RP2354, `RUN_LOW` — сброс по `nRUN` (кнопка SW1 или CM5 через Q3), `WATCHDOG` — перезагрузка прошивкой.
+4. CM5 загружается. Открыть консоль: под подсказкой и в `s` строка `boot: CHIP_RESET ..., then watchdog reboot by firmware, last PWR_KILL: HOST_ALIVE dropped ...ms`. Результат хранится до снятия питания с RP2354. `CHIP_RESET` — последний сброс всего чипа: `POR`/`BOR` — пропадало питание RP2354, `RUN_LOW` — сброс по `nRUN` (кнопка SW1 или CM5 через Q3). Watchdog из SDK сбрасывает только ядра и периферию, `CHIP_RESET` он не меняет, поэтому печатается отдельно (`then watchdog ...`, регистр `REASON` и scratch).
 
 Если `HOST_ALIVE` не упал за 3s, консоль не пропадает и пишет `the veto did not work`.
+
+### Watchdog
+
+`x` после подтверждения `Y` перестаёт кормить watchdog и зависает.
+1. Включить рейл, например `3`: TP11 = 3.3V.
+2. В консоли `x`, затем `Y`. D12 замирает, через 2s `/dev/ttyACM0` пропадает и появляется снова.
+3. TP11 = 0V: после сброса GPIO в Hi-Z, рейлы J_B выключены.
+4. Открыть консоль: `boot: CHIP_RESET ..., then watchdog timeout (firmware hung)`. После перезагрузки самой прошивкой (`k`, потеря `HOST_ALIVE`) — `then watchdog reboot by firmware`.
 
 ## Gadget через J2
 
@@ -208,3 +216,9 @@ ls /sys/class/udc > UDC
 
 Отключить gadget — перезагрузить CM5. `dr_mode=peripheral` в `config.txt` можно оставить: по требованиям J2 работает только в режиме устройства.
 
+## Питание портов хаба
+
+`uhubctl` (ставится из apt) на CM5: `sudo uhubctl` — найти хаб `0424:2514` и его адрес `-l`, затем `sudo uhubctl -l <hub> -p N -a off` / `-a on`.
+- Порты: `-p 1` — J5, `-p 2` — J4, `-p 3` — J9. `-p 4` (J_B) ничего не выключает: `PRTPWR4` не подключён, `VBUS` J_B ведёт RP2354.
+- `-l` указывать только хаба `2514`: корневой хаб CM5 может отключить USB-линк RP2354 (питание RP2354 не трогается).
+- После `off` `VBUS` порта падает не до 0V, а примерно до 2.5V и спадает минуты, см. `bringup-notes.md`.
