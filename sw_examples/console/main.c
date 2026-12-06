@@ -4,7 +4,7 @@
 // Prints supervisor inputs, an I2C_SYS scan, ADS1015 telemetry and STUSB4500 state,
 // and switches the J_B rails one by one on command (h = help). All rails start off.
 // `i` shows chip stepping and flash ID, `f` erases and rewrites the last flash sector.
-// `r` pulses `nHUB_RESET` low and releases it to Hi-Z. `PWR_KILL` is never touched.
+// `r` pulses `nHUB_RESET` low and releases it to Hi-Z, `k` pulses `PWR_KILL` after a typed Y.
 // `n` dumps the STUSB4500 NVM, `w` sets SNK_PDO3 to 3.0A after a typed Y; nothing else
 // writes the NVM, and `w` refuses unless the NVM matches the board A backup.
 
@@ -14,6 +14,7 @@
 #include "pico/stdio_usb.h"
 #include "hardware/flash.h"
 #include "hardware/i2c.h"
+#include "hardware/structs/powman.h"
 #include "hardware/structs/sysinfo.h"
 #include "hardware/sync.h"
 #include "hardware/watchdog.h"
@@ -30,6 +31,7 @@
 #define PIN_3V3_EN 9
 #define PIN_DUT_FAULT 10
 #define PIN_LED 11
+#define PIN_PWR_KILL 12
 #define PIN_PG_TPS 13
 #define PIN_E9_TEST 14  // U19 pad 13, not connected on the board
 
@@ -75,6 +77,8 @@ static const uint8_t nvm_backup[NVM_SECTORS][NVM_SECTOR_BYTES] = {
 #define BLINK_MS 250
 #define RAIL_SETTLE_MS 100
 #define HUB_RESET_MS 100
+#define KILL_HOLD_MS 3000
+#define KILL_MAGIC 0x4b494c4cu  // "KILL" in watchdog scratch[0]: report after the reboot
 #define FLASH_TEST_OFFSET (PICO_FLASH_SIZE_BYTES - FLASH_SECTOR_SIZE)
 
 // IMON: R19 = 1k1, G_IMON = 243uA/A (TPS25983 datasheet, eq. 8)
@@ -458,8 +462,8 @@ static void nvm_dump(void) {
     }
 }
 
-static bool confirm_yes(void) {
-    printf("type Y to write, any other key cancels (%ds)\n", NVM_CONFIRM_MS / 1000);
+static bool confirm_yes(const char *action) {
+    printf("type Y to %s, any other key cancels (%ds)\n", action, NVM_CONFIRM_MS / 1000);
     absolute_time_t end = make_timeout_time_ms(NVM_CONFIRM_MS);
     while (!time_reached(end)) {
         watchdog_update();
@@ -494,7 +498,7 @@ static void nvm_write_pdo3(void) {
     printf("nvm write: sector %u byte %u 0x%02x -> 0x%02x (SNK_PDO3 1.00A -> 3.00A),\n"
            "all 5 sectors are erased and rewritten, the rest stays as in the backup\n",
            NVM_PDO3_SECTOR, NVM_PDO3_BYTE, cur[NVM_PDO3_SECTOR][NVM_PDO3_BYTE], NVM_PDO3_3A0);
-    if (!confirm_yes()) {
+    if (!confirm_yes("write")) {
         printf("cancelled, nothing written\n");
         return;
     }
@@ -510,6 +514,82 @@ static void nvm_write_pdo3(void) {
     } else {
         printf("nvm write FAILED (%s). Keep the board powered and run w again\n",
                !ok ? "FTP command" : !read_ok ? "readback" : "readback mismatch");
+    }
+}
+
+// GPIO12 = 1 opens Q4 and pulls the eFuse EN low: everything but the always-on domain loses power.
+// The time until `HOST_ALIVE` drops goes to watchdog scratch, then the chip reboots and waits for CM5.
+static void pwr_kill_pulse(void) {
+    printf("PWR_KILL: GPIO12 = 1 for %dms closes the eFuse, CM5 loses power and boots again.\n"
+           "Run sync on CM5 first. When CM5 is back, open the console: it prints the result.\n", KILL_HOLD_MS);
+    if (!confirm_yes("pulse")) {
+        printf("cancelled\n");
+        return;
+    }
+    stdio_flush();
+    sleep_ms(50);
+    gpio_init(PIN_PWR_KILL);
+    gpio_disable_pulls(PIN_PWR_KILL);  // R96 pull-down
+    gpio_put(PIN_PWR_KILL, 1);
+    gpio_set_dir(PIN_PWR_KILL, GPIO_OUT);
+    absolute_time_t t0 = get_absolute_time();
+    int64_t drop_ms = -1, t_ms = 0;
+    while (t_ms < KILL_HOLD_MS) {
+        watchdog_update();
+        t_ms = absolute_time_diff_us(t0, get_absolute_time()) / 1000;
+        if (drop_ms < 0 && !host_alive()) {
+            drop_ms = t_ms;
+        }
+    }
+    gpio_put(PIN_PWR_KILL, 0);
+    gpio_set_dir(PIN_PWR_KILL, GPIO_IN);
+    if (drop_ms < 0) {
+        printf("PWR_KILL: released after %dms, HOST_ALIVE stayed 1, the veto did not work\n", KILL_HOLD_MS);
+        return;
+    }
+    watchdog_hw->scratch[0] = KILL_MAGIC;
+    watchdog_hw->scratch[1] = (uint32_t)drop_ms;
+    watchdog_reboot(0, 0, 1);
+    while (true) {
+    }
+}
+
+static uint32_t boot_chip_reset;
+static int64_t last_kill_ms = -1;
+
+// Scratch survives watchdog reboots (also those on `HOST_ALIVE` loss) and clears on power-on.
+static void boot_info_init(void) {
+    boot_chip_reset = powman_hw->chip_reset;
+    if (watchdog_hw->scratch[0] == KILL_MAGIC) {
+        last_kill_ms = watchdog_hw->scratch[1];
+    }
+}
+
+static void boot_info_report(void) {
+    static const struct {
+        uint32_t bit;
+        const char *name;
+    } cause[] = {
+        {POWMAN_CHIP_RESET_HAD_POR_BITS, "POR"},
+        {POWMAN_CHIP_RESET_HAD_BOR_BITS, "BOR"},
+        {POWMAN_CHIP_RESET_HAD_RUN_LOW_BITS, "RUN_LOW"},
+        {POWMAN_CHIP_RESET_HAD_WATCHDOG_RESET_PSM_BITS | POWMAN_CHIP_RESET_HAD_WATCHDOG_RESET_SWCORE_BITS |
+             POWMAN_CHIP_RESET_HAD_WATCHDOG_RESET_POWMAN_BITS | POWMAN_CHIP_RESET_HAD_WATCHDOG_RESET_POWMAN_ASYNC_BITS,
+         "WATCHDOG"},
+        {POWMAN_CHIP_RESET_HAD_GLITCH_DETECT_BITS, "GLITCH"},
+        {POWMAN_CHIP_RESET_HAD_DP_RESET_REQ_BITS, "SWD"},
+    };
+    printf("boot: CHIP_RESET 0x%08lx", (unsigned long)boot_chip_reset);
+    for (uint i = 0; i < count_of(cause); i++) {
+        if (boot_chip_reset & cause[i].bit) {
+            printf(" %s", cause[i].name);
+        }
+    }
+    if (last_kill_ms >= 0) {
+        printf(", last PWR_KILL: HOST_ALIVE dropped %lums after GPIO12 = 1, released after %dms, RP2354 stayed powered\n",
+               (unsigned long)last_kill_ms, KILL_HOLD_MS);
+    } else {
+        printf(", no PWR_KILL since power-on\n");
     }
 }
 
@@ -543,6 +623,7 @@ static void help(void) {
            "  r         nHUB_RESET pulse, 100ms low (hub drops off USB and comes back)\n"
            "  n         STUSB4500 NVM dump and SNK_PDO decode (read only)\n"
            "  w         STUSB4500 NVM: SNK_PDO3 -> 3.0A (asks for Y)\n"
+           "  k         PWR_KILL pulse, 3s: the whole board but RP2354 goes off (asks for Y)\n"
            "  h         help\n");
 }
 
@@ -554,6 +635,7 @@ static void banner(void) {
 static void report(void) {
     uint32_t edges = heartbeat_edges;
     heartbeat_edges = 0;
+    boot_info_report();
     rails_report();
     inputs_report();
     printf(" edges=%lu (since last s)\n", (unsigned long)edges);
@@ -563,6 +645,7 @@ static void report(void) {
 }
 
 int main(void) {
+    boot_info_init();
     watchdog_enable(WATCHDOG_MS, true);
 
     gpio_init(PIN_LED);
@@ -599,6 +682,7 @@ int main(void) {
         if (connected && !was_connected) {
             banner();
             help();
+            boot_info_report();
         }
         was_connected = connected;
 
@@ -634,6 +718,8 @@ int main(void) {
             nvm_dump();
         } else if (c == 'w') {
             nvm_write_pdo3();
+        } else if (c == 'k') {
+            pwr_kill_pulse();
         } else {
             printf("unknown command, h for help\n");
         }
