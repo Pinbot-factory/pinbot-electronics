@@ -154,3 +154,57 @@ nvm: SNK_PDO count 3 | SNK_PDO1 5.00V 1.50A | SNK_PDO2 15.00V 1.50A | SNK_PDO3 2
 
 Если `HOST_ALIVE` не упал за 3s, консоль не пропадает и пишет `the veto did not work`.
 
+## Gadget через J2
+
+CM5 видна с Mac по отладочному USB-C J2 как составное устройство: сеть (NCM), консоль (ACM) и диск на 16MB (mass storage). Скрипт собирает его через configfs, ничего не устанавливает и живёт до перезагрузки.
+
+Ограничения платы A (`bringup-notes.md`):
+- Только full-speed (12Mbit/s), в скрипте `max_speed` = `full-speed`. В авто-режиме Mac бесконечно сбрасывает устройство.
+- Кабель USB-A ↔ USB-C или адаптер C→A на стороне Mac. С кабелем C↔C не заработало: R39/R40 (`Rd` на CC J2) не запаяны.
+
+### Один раз: J2 в режим устройства
+
+В `/boot/firmware/config.txt` в секции `[cm5]` заменить `dtoverlay=dwc2,dr_mode=host` на `dtoverlay=dwc2,dr_mode=peripheral`, перезагрузить CM5. Проверка: `ls /sys/class/udc` показывает одно устройство (`1000480000.usb`).
+
+### Скрипт
+
+`~/gadget.sh` на CM5:
+```bash
+#!/bin/bash
+set -e
+modprobe libcomposite
+dd if=/dev/zero of=/tmp/pinbot.img bs=1M count=16
+mkfs.vfat -n PINBOT /tmp/pinbot.img
+G=/sys/kernel/config/usb_gadget/pinbot
+mkdir $G && cd $G
+echo full-speed > max_speed
+echo 0x1d6b > idVendor; echo 0x0104 > idProduct
+echo 0xEF > bDeviceClass; echo 0x02 > bDeviceSubClass; echo 0x01 > bDeviceProtocol
+mkdir -p strings/0x409 configs/c.1
+echo Pinbot > strings/0x409/product
+mkdir functions/ncm.usb0 functions/acm.usb0 functions/mass_storage.usb0
+echo /tmp/pinbot.img > functions/mass_storage.usb0/lun.0/file
+for f in ncm.usb0 acm.usb0 mass_storage.usb0; do ln -s functions/$f configs/c.1/; done
+ls /sys/class/udc > UDC
+```
+Повторный запуск без перезагрузки падает на `mkdir`: gadget уже собран.
+
+### Порядок
+
+1. CM5: `sudo bash ~/gadget.sh`.
+2. Подключить J2 к Mac.
+3. CM5: `cat /sys/class/udc/*/state` — `configured`. Если `not attached` и в `dmesg` по кругу `new device is high-speed` / `full-speed` — в скрипте нет строки `max_speed`.
+4. Сеть:
+    - CM5: `cat /sys/kernel/config/usb_gadget/pinbot/functions/ncm.usb0/host_addr` — MAC интерфейса на стороне Mac.
+    - CM5: `sudo nmcli dev set usb0 managed no; sudo ip addr add 10.55.0.1/24 dev usb0; sudo ip link set usb0 up`.
+    - Mac: `ifconfig | grep -B4 '<MAC>'` — имя интерфейса `enX` над строкой `ether`.
+    - Mac: `sudo ifconfig enX 10.55.0.2/24`, затем `ssh atarity@10.55.0.1`.
+5. Консоль:
+    - CM5: `sudo systemctl start serial-getty@ttyGS0`.
+    - Mac: `screen /dev/tty.usbmodem* 115200`, приглашение `login:`. Выход: Ctrl+A, затем K.
+6. Диск: в Finder появляется `PINBOT`, файлы копируются. Образ лежит в `/tmp` и пропадает при перезагрузке CM5.
+    - Прочитать на CM5: сначала извлечь `PINBOT` в Finder (Mac допишет кэш в образ), затем `sudo mount -o loop,ro /tmp/pinbot.img /mnt`, `ls /mnt`, `sudo umount /mnt`.
+    - Пока диск отдан Mac, монтировать только `ro`, иначе файловая система испортится. CM5 видит образ на момент монтирования: после новых записей с Mac повторить оба шага.
+
+Отключить gadget — перезагрузить CM5. `dr_mode=peripheral` в `config.txt` можно оставить: по требованиям J2 работает только в режиме устройства.
+
