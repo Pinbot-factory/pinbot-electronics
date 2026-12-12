@@ -7,7 +7,7 @@
 // `r` pulses `nHUB_RESET` low and releases it to Hi-Z, `k` pulses `PWR_KILL` after a typed Y.
 // `n` dumps the STUSB4500 NVM, `w` sets SNK_PDO3 to 3.0A after a typed Y; nothing else
 // writes the NVM, and `w` refuses unless the NVM matches the board A backup.
-// `x` hangs the firmware after a typed Y to test the watchdog.
+// `x` hangs the firmware after a typed Y (watchdog test), `j` tests GPIO16-39 on J16.
 
 #include <stdio.h>
 #include <string.h>
@@ -567,6 +567,111 @@ static void hang(void) {
     }
 }
 
+#define JA_FIRST 16
+#define JA_COUNT 24
+#define JA_SETTLE_US 50
+// J16 pin of GPIO16..39, from the PCB; GND pins sit between every 3 signals.
+static const uint8_t ja_pin[JA_COUNT] = {38, 37, 36, 33, 32, 31, 28, 27, 26, 23, 22, 21,
+                                         18, 17, 16, 13, 12, 11, 8,  7,  6,  3,  2,  1};
+
+// Precharge to the pull level first: with E9 a pulled-down input that was high stays high.
+static void ja_inputs(bool pull_up) {
+    for (uint i = 0; i < JA_COUNT; i++) {
+        uint g = JA_FIRST + i;
+        gpio_init(g);
+        gpio_set_pulls(g, pull_up, !pull_up);
+        gpio_put(g, pull_up);
+        gpio_set_dir(g, GPIO_OUT);
+    }
+    busy_wait_us(JA_SETTLE_US);
+    for (uint i = 0; i < JA_COUNT; i++) {
+        gpio_set_dir(JA_FIRST + i, GPIO_IN);
+    }
+    busy_wait_us(JA_SETTLE_US);
+}
+
+static void ja_release(void) {
+    for (uint i = 0; i < JA_COUNT; i++) {
+        gpio_set_pulls(JA_FIRST + i, false, true);
+        gpio_deinit(JA_FIRST + i);
+    }
+}
+
+// Stuck lines against both pulls, then each line driven against the pulls of all others.
+static void ja_walk(void) {
+    uint32_t stuck = 0;
+    uint errors = 0;
+    for (int up = 1; up >= 0; up--) {
+        ja_inputs(up);
+        for (uint i = 0; i < JA_COUNT; i++) {
+            if (gpio_get(JA_FIRST + i) != (bool)up) {
+                printf("  GPIO%u (J16 pin %u) stuck %s\n", JA_FIRST + i, ja_pin[i], up ? "low" : "high");
+                stuck |= 1u << i;
+                errors++;
+            }
+        }
+        for (uint i = 0; i < JA_COUNT; i++) {
+            if (stuck & (1u << i)) {
+                continue;
+            }
+            uint g = JA_FIRST + i;
+            gpio_put(g, !up);
+            gpio_set_dir(g, GPIO_OUT);
+            busy_wait_us(JA_SETTLE_US);
+            for (uint k = i + 1; k < JA_COUNT; k++) {
+                if (!(stuck & (1u << k)) && gpio_get(JA_FIRST + k) != (bool)up) {
+                    printf("  GPIO%u (J16 pin %u) - GPIO%u (J16 pin %u) short\n", g, ja_pin[i], JA_FIRST + k,
+                           ja_pin[k]);
+                    errors++;
+                }
+            }
+            gpio_put(g, up);
+            busy_wait_us(JA_SETTLE_US);
+            gpio_set_dir(g, GPIO_IN);
+        }
+        watchdog_update();
+    }
+    if (errors == 0) {
+        printf("walk: %d lines OK, no stuck lines or shorts\n", JA_COUNT);
+    } else {
+        printf("walk: %u errors\n", errors);
+    }
+}
+
+// Lines pulled up; a wire from J16 GND touched to each signal pin marks it seen.
+static void ja_probe(void) {
+    ja_inputs(true);
+    uint32_t seen = 0, skip = 0;
+    for (uint i = 0; i < JA_COUNT; i++) {
+        if (!gpio_get(JA_FIRST + i)) {
+            skip |= 1u << i;
+            printf("  GPIO%u (J16 pin %u) low before touching, skipped\n", JA_FIRST + i, ja_pin[i]);
+        }
+    }
+    printf("probe: touch each J16 signal pin with a wire from J16 GND, any key ends\n");
+    while (true) {
+        check_host();
+        watchdog_update();
+        for (uint i = 0; i < JA_COUNT; i++) {
+            uint32_t bit = 1u << i;
+            if (!(seen & bit) && !(skip & bit) && !gpio_get(JA_FIRST + i)) {
+                seen |= bit;
+                printf("  GPIO%u (J16 pin %u), %d/%d\n", JA_FIRST + i, ja_pin[i], __builtin_popcount(seen), JA_COUNT);
+            }
+        }
+        if (getchar_timeout_us(10 * 1000) != PICO_ERROR_TIMEOUT) {
+            break;
+        }
+    }
+    printf("probe: seen %d/%d\n", __builtin_popcount(seen), JA_COUNT);
+    for (uint i = 0; i < JA_COUNT; i++) {
+        if (!(seen & (1u << i))) {
+            printf("  missing GPIO%u (J16 pin %u)\n", JA_FIRST + i, ja_pin[i]);
+        }
+    }
+    ja_release();
+}
+
 static uint32_t boot_chip_reset;
 // The SDK watchdog resets via PSM only, so CHIP_RESET keeps the previous chip-level cause.
 static bool boot_wdt, boot_wdt_timeout;  // timeout: hung, not watchdog_reboot() by the firmware
@@ -645,6 +750,7 @@ static void help(void) {
            "  w         STUSB4500 NVM: SNK_PDO3 -> 3.0A (asks for Y)\n"
            "  k         PWR_KILL pulse, 3s: the whole board but RP2354 goes off (asks for Y)\n"
            "  x         hang the firmware, the watchdog must reset RP2354 (asks for Y)\n"
+           "  j         J16 GPIO16-39: walk test, then probe with a GND wire (any key ends)\n"
            "  h         help\n");
 }
 
@@ -743,6 +849,9 @@ int main(void) {
             pwr_kill_pulse();
         } else if (c == 'x') {
             hang();
+        } else if (c == 'j') {
+            ja_walk();
+            ja_probe();
         } else {
             printf("unknown command, h for help\n");
         }
