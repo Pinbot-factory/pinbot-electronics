@@ -1,182 +1,203 @@
-# Тестовые прошивки RP2354
+# RP2354 test firmware
 
-Примеры на pico-sdk (C) для супервизора RP2354B платы Pinbot CM5 rev 1.1. Собираются и заливаются прямо на CM5, без SWD.
+pico-sdk (C) examples for the RP2354B supervisor of Pinbot CM5 rev 1.1. Built and flashed on CM5 itself, no SWD needed.
 
-## Установка на CM5
+## CM5 setup
 
-Raspberry Pi OS 64-bit, нужен интернет.
+Raspberry Pi OS 64-bit, internet access.
+```
+sudo apt update
+sudo apt install -y git cmake build-essential pkg-config python3 libusb-1.0-0-dev \
+    gcc-arm-none-eabi libnewlib-arm-none-eabi libstdc++-arm-none-eabi-newlib
 
-1. Пакеты:
-    ```
-    sudo apt update
-    sudo apt install -y git cmake build-essential pkg-config python3 libusb-1.0-0-dev \
-        gcc-arm-none-eabi libnewlib-arm-none-eabi libstdc++-arm-none-eabi-newlib
-    ```
-2. pico-sdk:
-    ```
-    mkdir -p ~/pico && cd ~/pico
-    git clone --depth 1 https://github.com/raspberrypi/pico-sdk.git
-    git -C pico-sdk submodule update --init --depth 1
-    echo 'export PICO_SDK_PATH=$HOME/pico/pico-sdk' >> ~/.bashrc
-    export PICO_SDK_PATH=$HOME/pico/pico-sdk
-    ```
-3. picotool (из исходников: пакет в apt старый и может не знать RP2350):
-    ```
-    cd ~/pico
-    git clone --depth 1 https://github.com/raspberrypi/picotool.git
-    cmake -S picotool -B picotool/build
-    cmake --build picotool/build -j4
-    sudo cmake --install picotool/build
-    sudo cp picotool/udev/*.rules /etc/udev/rules.d/
-    sudo udevadm control --reload && sudo udevadm trigger
-    ```
-4. Проверка: `picotool version`. Если RP2354 в BOOTSEL, то `picotool info` без `sudo` показывает устройство.
+mkdir -p ~/pico && cd ~/pico
+git clone --depth 1 https://github.com/raspberrypi/pico-sdk.git
+git -C pico-sdk submodule update --init --depth 1
+echo 'export PICO_SDK_PATH=$HOME/pico/pico-sdk' >> ~/.bashrc
+export PICO_SDK_PATH=$HOME/pico/pico-sdk
 
-## Сборка
+# picotool from source: the apt package may not support RP2350
+git clone --depth 1 https://github.com/raspberrypi/picotool.git
+cmake -S picotool -B picotool/build
+cmake --build picotool/build -j4
+sudo cmake --install picotool/build
+sudo cp picotool/udev/*.rules /etc/udev/rules.d/
+sudo udevadm control --reload && sudo udevadm trigger
 
-Скопировать `sw_examples` на CM5 (`git clone` репозитория или `scp`), затем:
+picotool version
+picotool info    # RP2354 in BOOTSEL, works without sudo
+```
+
+## Build
+
 ```
 cd sw_examples
 cmake -B build
 cmake --build build -j4
 ```
-Результат: `build/blink/blink.uf2`.
+Output: `build/<example>/<example>.uf2`.
 
-## Заливка
+## Flash
 
-1. RP2354 должен быть в BOOTSEL: `lsusb` показывает `2e8a:000f`.
-    - Пустой флеш — ROM уходит в BOOTSEL сам.
-    - Флеш уже прошит — зажать SW3 BOOTSEL, нажать и отпустить SW1 RESET, отпустить SW3.
-2. `picotool load -x build/blink/blink.uf2`: залить и сразу запустить.
-3. D12 мигает с частотой 2Hz.
+RP2354 must be in BOOTSEL (`lsusb` shows `2e8a:000f`):
+- blank flash: ROM enters BOOTSEL by itself;
+- flashed: hold SW3 BOOTSEL, press and release SW1 RESET, release SW3.
 
-В `blink` USB выключен, поэтому `picotool load -f` (перезагрузка в BOOTSEL по USB) с ним не работает, только кнопками. С прошивкой `console` работает: `picotool load -f -x build/<пример>/<пример>.uf2`.
+```
+picotool load -x build/blink/blink.uf2           # load and run, D12 blinks at 2Hz
+picotool load -f -x build/console/console.uf2    # -f reboots into BOOTSEL over USB
+```
+`-f` needs USB in the running firmware: works with `console`, not with `blink`.
 
-## Правила безопасности
+## Safety rules
 
-Каждый пример трогает только те GPIO, которые ему нужны. Остальные остаются в состоянии после сброса: Hi-Z с подтяжкой вниз.
-- `PWR_KILL` (GPIO12) = 1 гасит всё, включая CM5. Ставить только намеренно.
-- `nHUB_RESET` (GPIO3) и USB RP2354 включать только при `HOST_ALIVE` (GPIO4) = 1. Иначе через эти линии запитается обесточенная CM5.
-- `VIN_EN`, `5V_EN`, `3V3_EN` (GPIO7–9) и `nUSB_J_B_EN` (GPIO5) включают рейлы на J_B — только когда это часть теста.
-- В каждой прошивке включён watchdog: зависание сбрасывает RP2354, и GPIO возвращаются в Hi-Z.
+Each example touches only the GPIO it needs; the rest stay in reset state (Hi-Z, pull-down).
+- `PWR_KILL` (GPIO12) = 1 cuts power to everything incl. CM5.
+- `nHUB_RESET` (GPIO3) and RP2354 USB only while `HOST_ALIVE` (GPIO4) = 1, otherwise they back-power CM5.
+- `VIN_EN`, `5V_EN`, `3V3_EN` (GPIO7–9) and `nUSB_J_B_EN` (GPIO5) power J_B: only as part of a test.
+- Watchdog is on in every firmware: a hang resets RP2354, GPIO go back to Hi-Z.
 
-## Примеры
+## Examples
 
-| Папка | Что делает | Какие GPIO трогает |
+| Dir | Does | GPIO |
 |---|---|---|
-| `blink` | мигает D12 USR | GPIO11 |
-| `console` | USB-консоль: отчёт по команде (входы супервизора, скан I2C_SYS, ADS1015, STUSB4500), включение рейлов J_B по одному, чип и флеш, сброс хаба, NVM STUSB4500, `PWR_KILL` | выходы: GPIO3 (0 / Hi-Z), GPIO5 (Hi-Z / 0), 7–9, 11, 12 (только `k`). Входы: GPIO2, 4, 6, 10, 13. I2C0: GPIO0/1 |
+| `blink` | blinks D12 USR | GPIO11 |
+| `console` | USB console: status report, J_B rails, chip and flash, hub reset, STUSB4500 NVM, `PWR_KILL`, watchdog, J16 test | out: GPIO3 (0 / Hi-Z), 5 (Hi-Z / 0), 7–9, 11, 12 (`k` only), 16–39 (`j` only). In: GPIO2, 4, 6, 10, 13. I2C0: GPIO0/1 |
 
 ## console
 
-D12 горит постоянно — ждёт `HOST_ALIVE`, USB выключен. Мигает — USB включён. Вывод на CM5:
+D12 steady: waiting for `HOST_ALIVE`, USB off. Blinking: USB on.
 ```
-picocom /dev/ttyACM0
+picocom /dev/ttyACM0    # exit: Ctrl+A, Ctrl+X
 ```
-Выход: Ctrl+A, Ctrl+X. Команды: `s` или Enter — отчёт, `h` — подсказка, `0`–`5` — рейлы J_B, `i` и `f` — чип и флеш, `r` — сброс хаба, `n` и `w` — NVM STUSB4500, `k` — `PWR_KILL`, `x` — зависание для проверки watchdog (ниже). Вывод каждой команды начинается с пустой строки и шапки `--- Pinbot console, uptime 42s ---`. Отчёт:
+
+| Key | Action |
+|---|---|
+| `s`, Enter | status report |
+| `h` | help |
+| `1` / `2` / `3` | toggle `VIN_EN` / `5V_EN` / `3V3_EN` |
+| `4` | toggle `VBUS` J_B |
+| `5` | `VBUS` J_B off by driving GPIO5 to 3.3V |
+| `0` | all rails off |
+| `i`, `f` | chip info, flash test |
+| `r` | `nHUB_RESET` pulse |
+| `n`, `w` | STUSB4500 NVM dump, write (asks Y) |
+| `k` | `PWR_KILL` pulse (asks Y) |
+| `x` | hang, watchdog test (asks Y) |
+| `j` | J16 GPIO16–39 walk test and probe |
+
+Every output starts with a blank line and `--- Pinbot console, uptime 42s ---`.
+
+### Status report
+
 ```
---- Pinbot console, uptime 42s ---
 rails: VIN_EN=0 5V_EN=0 3V3_EN=0 VBUS_J_B=off
 inputs: HOST_ALIVE=1 PG_TPS=1 nDUT_FAULT=0 nUSB_J_B_FAULT=1 nHEARTBEAT=0 edges=0 (since last s)
 i2c0: 0x28 0x48
 ads1015: IMON 0.050V (0.19A) VIN 20.04V 5V 5.01V 3V3_SW 0.00V
 stusb4500: id 0x25 | SNK_PDO1 5.00V 1.50A | ... | RDO pos 4 op 1.50A max 1.50A
 ```
-
-Что сверить:
-- `i2c0`: ровно 0x28 и 0x48.
+Expected:
+- `i2c0`: exactly 0x28 and 0x48.
 - `PG_TPS` = 1, `nUSB_J_B_FAULT` = 1.
-- `nDUT_FAULT` = 0: при выключенном `VIN_EN` U9 TPS26600 сам держит `FLT` низким. Значение 1 ожидается только при `VIN_EN` = 1.
-- `VIN` ≈ TP7 (вход до eFuse), `5V` ≈ TP12, `3V3_SW` = 0V (рейл выключен).
-- `IMON` по току сверить с USB-C тестером. Точность TPS25983 нормирована от 3A, на малых токах возможен сдвиг.
-- `nHEARTBEAT` = 0 в покое: GPIO38 подтянут на модуле CM5 к 3.3V (1.8k), Q3 открыт. 1 — только когда CM5 держит GPIO38 в 0.
-- `edges`: нажать `s`, чтобы обнулить счётчик, затем на CM5 `for i in $(seq 20); do pinctrl set 38 op dh; sleep 0.1; pinctrl set 38 op dl; sleep 0.1; done` и снова `s`: 40 фронтов, `nHEARTBEAT` = 1 (цикл кончается на `dl`). Вернуть пин: `pinctrl set 38 ip`, это даст ещё один фронт к следующему `s`.
-- `stusb4500`: `id` 0x21 или 0x25. Адреса регистров взяты из публичного драйвера ST, в datasheet их нет. Если `id` другой, остальную строку не принимать на веру.
-- Выключить CM5 кнопкой SW2: USB RP2354 пропадает, D12 горит постоянно. После включения CM5 консоль появляется снова.
+- `nDUT_FAULT` = 0 while `VIN_EN` = 0: U9 TPS26600 holds `FLT` low when off.
+- `VIN` ≈ TP7, `5V` ≈ TP12, `3V3_SW` = 0V.
+- `IMON`: check against a USB-C meter; TPS25983 accuracy is specified from 3A only.
+- `nHEARTBEAT` = 0 idle: GPIO38 has a 1.8k pull-up on CM5.
+- `stusb4500`: `id` 0x21 or 0x25. Register map comes from the ST driver, not the datasheet.
+- CM5 off by SW2: RP2354 USB drops, D12 steady. Comes back after CM5 boots.
 
-### Рейлы J_B
+Heartbeat edges, press `s` first to clear the counter:
+```
+for i in $(seq 20); do pinctrl set 38 op dh; sleep 0.1; pinctrl set 38 op dl; sleep 0.1; done
+```
+Then `s`: `edges=40`, `nHEARTBEAT=1`. Release with `pinctrl set 38 ip` (one more edge).
 
-После старта все рейлы выключены: `VIN_EN`, `5V_EN`, `3V3_EN` = 0, GPIO5 `nUSB_J_B_EN` в Hi-Z (затвор Q1 ≈ 3.6V, Q1 закрыт). J_B пустой, включать строго по одному, после каждого шага `0`.
+### J_B rails
 
-| Команда | Что включает | Где мерить | Норма | В консоли |
+All rails start off: `VIN_EN`, `5V_EN`, `3V3_EN` = 0, GPIO5 Hi-Z (Q1 gate ≈ 3.6V, closed). Empty J_B, one rail at a time, `0` after each. Measure with 10k to GND: off switches leak to ~1.4V (TP18) and ~5V (`VBUS` J_B) unloaded.
+
+| Key | Rail | Measure | Expected | Console |
 |---|---|---|---|---|
-| `1` | `VIN_SW` (U9) | TP10, D4 | ≈ VIN | `nDUT_FAULT` = 1 |
-| `2` | `5V_SW` (U16) | TP18, D10 | 5V | `nDUT_FAULT` = 0, пока `VIN_EN` = 0 (U9 держит линию) |
-| `3` | `3V3_SW` (U12) | TP11, D5, Qwiic J12 | 3.3V | `3V3_SW` ≈ 3.3V |
-| `4` | `VBUS` J_B (Q1 → U14 ch2) | J15 pin 29 | 5V, повторное `4` — 0V (с 10k на GND; без нагрузки ≈ 5V от утечки MIC2026) | `nUSB_J_B_FAULT` = 1 |
-| `5` | GPIO5 = 3.3V вместо Hi-Z | J15 pin 29, с 10k на GND | 0V. Если нет — Q1 при 3.3V приоткрыт, выключать только через Hi-Z | |
+| `1` | `VIN_SW` (U9) | TP10, D4 | ≈ VIN | `nDUT_FAULT=1` |
+| `2` | `5V_SW` (U16) | TP18, D10 | 5V | `nDUT_FAULT=0` while `VIN_EN=0` |
+| `3` | `3V3_SW` (U12) | TP11, D5, J12 | 3.3V | `3V3_SW` ≈ 3.3V |
+| `4` | `VBUS` J_B (Q1 → U14 ch B) | J15 pin 29 | 5V, `4` again → 0V | `nUSB_J_B_FAULT=1` |
+| `5` | GPIO5 = 3.3V instead of Hi-Z | J15 pin 29 | 0V, else Q1 partly open | |
 
-Ток всей платы растёт в `IMON`, но `VIN_SW` и `5V_SW` ADS1015 не видит, их мерить мультиметром. Аварию (нагрузка выше лимита, `nDUT_FAULT` = 0) — отдельным тестом.
+`IMON` shows the board total; `VIN_SW` and `5V_SW` are not on ADS1015, use a multimeter.
 
-До старта прошивки (сброс, BOOTSEL, перезагрузка по watchdog) GPIO5 стоит с подтяжкой вниз, и `VBUS` J_B может включиться сам. Проверить: SW1 зажата — J15 pin 29.
+### Chip and flash
 
-### Чип и флеш
+- `i`: `CHIP_ID`, stepping (A2/A3/A4), package, flash JEDEC and unique ID, image size. Expected: QFN-80, JEDEC `ef 40 15` (W25Q16JV, 2048KB).
+- `i` also tests RP2350-E9 on unconnected GPIO14: pull up, then pull down. Reads 1 on A2 (E9 present), 0 on A3/A4.
+- `f`: erase, program, verify and erase the last 4KB flash sector; firmware untouched. Expected: `program + verify OK`.
 
-- `i`: `CHIP_ID`, степпинг (A2/A3/A4), корпус, JEDEC ID и unique ID флеша, размер прошивки. Норма: QFN-80, JEDEC `ef 40 15` (W25Q16JV, 2048 KB).
-- `i` заодно проверяет RP2350-E9 на неподключённом GPIO14: пин подтягивается вверх, потом вниз. На A2 он залипает около 2.2V и читается как 1 — E9 есть. На A3/A4 читается 0.
-- `f`: стирает последний сектор 4KB флеша, пишет тестовый шаблон, сверяет, стирает снова. Прошивку не трогает. Норма: `program + verify OK`, стирание десятки ms.
+### STUSB4500 NVM
 
-### NVM STUSB4500
-
-`n` читает NVM (5 секторов по 8 байт) и расшифровывает SNK_PDO1–3. Только чтение, в NVM ничего не пишется. Регистры и последовательность доступа в datasheet не описаны, они взяты из `usb-c/STUSB4500`, `NVM_Flasher/Src/NVM/USBPD_CUST_NVM_API.c`. Значения по умолчанию и таблица токов (код 11 = 3.00A) — datasheet, Table 16 и 17.
+`n`: read-only dump of 5 × 8 bytes and SNK_PDO1–3 decode. Access sequence from `usb-c/STUSB4500` `NVM_Flasher/Src/NVM/USBPD_CUST_NVM_API.c`, current codes from datasheet Table 16/17.
 ```
 nvm sector 0: 00 00 b0 aa 00 45 00 00
 ...
 nvm: SNK_PDO count 3 | SNK_PDO1 5.00V 1.50A | SNK_PDO2 15.00V 1.50A | SNK_PDO3 20.00V 1.00A
 ```
-Сверить с `stusb4500:` в отчёте `s`: после включения STUSB4500 загружает PDO из NVM, они должны совпасть. Вывод сохранить как бэкап до любой записи.
+Must match `stusb4500:` in `s`. Save the dump as a backup before any write.
 
-`w` меняет в NVM только ток SNK_PDO3: 1.0A → 3.0A (sector 3, байт 5: `35` → `b5`). Бэкап платы A (`bringup-notes.md`) зашит в прошивку.
-- Если NVM не совпадает с бэкапом байт в байт, ничего не пишет. Если в NVM уже 3.0A, тоже ничего не пишет.
-- Спрашивает подтверждение: `Y` (заглавная) — записать, любая другая клавиша или 15s — отмена.
-- Стирает и перезаписывает все 5 секторов, читает обратно и сверяет.
-- После `nvm write OK` штатно выключить CM5, переткнуть зарядник, в `s` должно быть `SNK_PDO3 20.00V 3.00A`.
-- При `FAILED` питание не снимать и повторить `w`: после неудачной попытки сверка с бэкапом до перезагрузки МК отключена.
+`w`: SNK_PDO3 1.0A → 3.0A (sector 3, byte 5: `35` → `b5`). The board A NVM backup is built into the firmware.
+- Writes nothing if NVM differs from the backup or is already 3.0A.
+- `Y` writes, any other key or 15s cancels. Erases, rewrites all 5 sectors, reads back and verifies.
+- After `nvm write OK`: shut CM5 down, replug the charger, `s` shows `SNK_PDO3 20.00V 3.00A`.
+- On `FAILED` keep power and repeat `w`: the backup check is off until RP2354 reboots.
 
-### Сброс хаба
+### Hub reset
 
-`r` держит `nHUB_RESET` (GPIO3) в 0 100ms и отпускает в Hi-Z, единицу даёт R88 10k к 3V3 CM5. Выход в 1 не включается никогда.
-
-1. На CM5 во втором терминале: `dmesg -w`.
-2. В консоли `r`.
-3. Норма: в `dmesg` отключение хаба 0424:2514 и всех устройств на J5, J4, J9, через секунду — подключение заново. Консоль RP2354 не пропадает: её USB идёт на CM5 напрямую, не через хаб. В консоли `line reads 1`.
-
-Флешки на портах хаба на время теста вынуть.
+`r`: `nHUB_RESET` (GPIO3) low for 100ms, then Hi-Z; R88 10k pulls it to CM5 3V3. Never driven high. Remove flash drives first.
+```
+dmesg -w    # on CM5, second terminal
+```
+Expected: hub `0424:2514` and devices on J5, J4, J9 drop and re-enumerate in ~1s, console stays (RP2354 USB bypasses the hub), `line reads 1`.
 
 ### PWR_KILL
 
-`k` после подтверждения `Y` ставит GPIO12 = 1 на 3s: Q4 прижимает `EN` eFuse IC1, гаснет всё, кроме always-on домена с RP2354. Потом GPIO12 отпускается, R96 держит его в 0, плата и CM5 поднимаются сами.
+`k`, `Y`: GPIO12 = 1 for 3s, Q4 pulls eFuse IC1 `EN` low, everything but the always-on RP2354 domain goes off. R96 then holds GPIO12 low and the board comes back.
+1. `sync` on CM5, then `k`, `Y`. Console and SSH drop.
+2. D8 and D7 off for 3s, TP16 = 0V. Then D12 steady until CM5 boots.
+3. After boot: `boot: CHIP_RESET ..., then watchdog reboot by firmware, last PWR_KILL: HOST_ALIVE dropped ...ms`.
 
-1. На CM5 `sync`.
-2. В консоли `k`, затем `Y`. Консоль и SSH пропадут.
-3. На 3s гаснут D8 и D7, TP16 → 0V. После импульса D12 горит постоянно: RP2354 жив и ждёт CM5.
-4. CM5 загружается. Открыть консоль: под подсказкой и в `s` строка `boot: CHIP_RESET ..., then watchdog reboot by firmware, last PWR_KILL: HOST_ALIVE dropped ...ms`. Результат хранится до снятия питания с RP2354. `CHIP_RESET` — последний сброс всего чипа: `POR`/`BOR` — пропадало питание RP2354, `RUN_LOW` — сброс по `nRUN` (кнопка SW1 или CM5 через Q3). Watchdog из SDK сбрасывает только ядра и периферию, `CHIP_RESET` он не меняет, поэтому печатается отдельно (`then watchdog ...`, регистр `REASON` и scratch).
+If `HOST_ALIVE` stays high for 3s, the console prints `the veto did not work`.
 
-Если `HOST_ALIVE` не упал за 3s, консоль не пропадает и пишет `the veto did not work`.
+`CHIP_RESET` holds the last chip-level reset: `POR`/`BOR` RP2354 power loss, `RUN_LOW` `nRUN` (SW1 or CM5 via Q3). The SDK watchdog resets via PSM and does not change it, so it is printed separately from `REASON` and scratch.
 
 ### Watchdog
 
-`x` после подтверждения `Y` перестаёт кормить watchdog и зависает.
-1. Включить рейл, например `3`: TP11 = 3.3V.
-2. В консоли `x`, затем `Y`. D12 замирает, через 2s `/dev/ttyACM0` пропадает и появляется снова.
-3. TP11 = 0V: после сброса GPIO в Hi-Z, рейлы J_B выключены.
-4. Открыть консоль: `boot: CHIP_RESET ..., then watchdog timeout (firmware hung)`. После перезагрузки самой прошивкой (`k`, потеря `HOST_ALIVE`) — `then watchdog reboot by firmware`.
+`x`, `Y`: firmware stops feeding the watchdog.
+1. `3`: TP11 = 3.3V.
+2. `x`, `Y`: D12 freezes, `/dev/ttyACM0` drops and returns after 2s.
+3. TP11 = 0V.
+4. `boot: CHIP_RESET ..., then watchdog timeout (firmware hung)`. After `k` or `HOST_ALIVE` loss: `then watchdog reboot by firmware`.
 
-## Gadget через J2
+### J16 test
 
-CM5 видна с Mac по отладочному USB-C J2 как составное устройство: сеть (NCM), консоль (ACM) и диск на 16MB (mass storage). Скрипт собирает его через configfs, ничего не устанавливает и живёт до перезагрузки.
+`j`, J16 unplugged:
+1. Walk test: stuck lines against both pulls, then each line driven against the others. Expected: `walk: 24 lines OK, no stuck lines or shorts`.
+2. Probe: touch each J16 signal pin with a wire from J16 GND, each hit prints `GPIO23 (J16 pin 27), 5/24`. Any key ends. Expected: `probe: seen 24/24`.
 
-Ограничения платы A (`bringup-notes.md`):
-- Только full-speed (12Mbit/s), в скрипте `max_speed` = `full-speed`. В авто-режиме Mac бесконечно сбрасывает устройство.
-- Кабель USB-A ↔ USB-C или адаптер C→A на стороне Mac. С кабелем C↔C не заработало: R39/R40 (`Rd` на CC J2) не запаяны.
+D12 does not blink during the probe. GPIO16–39 return to reset state on exit.
 
-### Один раз: J2 в режим устройства
+## Gadget on J2
 
-В `/boot/firmware/config.txt` в секции `[cm5]` заменить `dtoverlay=dwc2,dr_mode=host` на `dtoverlay=dwc2,dr_mode=peripheral`, перезагрузить CM5. Проверка: `ls /sys/class/udc` показывает одно устройство (`1000480000.usb`).
+CM5 shows up on a Mac via J2 as NCM network, ACM serial and a 16MB disk. Built with configfs, nothing installed, gone after reboot.
 
-### Скрипт
+Board A limits:
+- full-speed only (`max_speed` in the script), auto mode loops resets on the Mac;
+- USB-A ↔ USB-C cable; C↔C does not work, R39/R40 (`Rd` on J2 CC) are DNP.
 
-`~/gadget.sh` на CM5:
+Once, in `/boot/firmware/config.txt`, section `[cm5]`: `dtoverlay=dwc2,dr_mode=host` → `dtoverlay=dwc2,dr_mode=peripheral`, reboot.
+```
+ls /sys/class/udc    # 1000480000.usb
+```
+
+`~/gadget.sh`:
 ```bash
 #!/bin/bash
 set -e
@@ -195,30 +216,52 @@ echo /tmp/pinbot.img > functions/mass_storage.usb0/lun.0/file
 for f in ncm.usb0 acm.usb0 mass_storage.usb0; do ln -s functions/$f configs/c.1/; done
 ls /sys/class/udc > UDC
 ```
-Повторный запуск без перезагрузки падает на `mkdir`: gadget уже собран.
+A second run fails on `mkdir`: the gadget already exists.
 
-### Порядок
+Run and check (CM5):
+```
+sudo bash ~/gadget.sh
+# plug J2 into the Mac
+cat /sys/class/udc/*/state    # configured
+```
+`not attached` with `new device is high-speed` / `full-speed` looping in `dmesg`: `max_speed` line is missing.
 
-1. CM5: `sudo bash ~/gadget.sh`.
-2. Подключить J2 к Mac.
-3. CM5: `cat /sys/class/udc/*/state` — `configured`. Если `not attached` и в `dmesg` по кругу `new device is high-speed` / `full-speed` — в скрипте нет строки `max_speed`.
-4. Сеть:
-    - CM5: `cat /sys/kernel/config/usb_gadget/pinbot/functions/ncm.usb0/host_addr` — MAC интерфейса на стороне Mac.
-    - CM5: `sudo nmcli dev set usb0 managed no; sudo ip addr add 10.55.0.1/24 dev usb0; sudo ip link set usb0 up`.
-    - Mac: `ifconfig | grep -B4 '<MAC>'` — имя интерфейса `enX` над строкой `ether`.
-    - Mac: `sudo ifconfig enX 10.55.0.2/24`, затем `ssh atarity@10.55.0.1`.
-5. Консоль:
-    - CM5: `sudo systemctl start serial-getty@ttyGS0`.
-    - Mac: `screen /dev/tty.usbmodem* 115200`, приглашение `login:`. Выход: Ctrl+A, затем K.
-6. Диск: в Finder появляется `PINBOT`, файлы копируются. Образ лежит в `/tmp` и пропадает при перезагрузке CM5.
-    - Прочитать на CM5: сначала извлечь `PINBOT` в Finder (Mac допишет кэш в образ), затем `sudo mount -o loop,ro /tmp/pinbot.img /mnt`, `ls /mnt`, `sudo umount /mnt`.
-    - Пока диск отдан Mac, монтировать только `ro`, иначе файловая система испортится. CM5 видит образ на момент монтирования: после новых записей с Mac повторить оба шага.
+Network:
+```
+# CM5
+cat /sys/kernel/config/usb_gadget/pinbot/functions/ncm.usb0/host_addr    # Mac-side MAC
+sudo nmcli dev set usb0 managed no
+sudo ip addr add 10.55.0.1/24 dev usb0
+sudo ip link set usb0 up
+# Mac
+ifconfig | grep -B4 '<MAC>'    # interface enX above the ether line
+sudo ifconfig enX 10.55.0.2/24
+ssh <user>@10.55.0.1
+```
 
-Отключить gadget — перезагрузить CM5. `dr_mode=peripheral` в `config.txt` можно оставить: по требованиям J2 работает только в режиме устройства.
+Serial:
+```
+sudo systemctl start serial-getty@ttyGS0    # CM5
+screen /dev/tty.usbmodem* 115200            # Mac, exit: Ctrl+A, K
+```
 
-## Питание портов хаба
+Disk: `PINBOT` appears in Finder. The image lives in `/tmp`. To read it on CM5, eject `PINBOT` in Finder first, then:
+```
+sudo mount -o loop,ro /tmp/pinbot.img /mnt
+ls /mnt
+sudo umount /mnt
+```
+Mount `ro` only while the Mac holds the disk; remount to see new writes.
 
-`uhubctl` (ставится из apt) на CM5: `sudo uhubctl` — найти хаб `0424:2514` и его адрес `-l`, затем `sudo uhubctl -l <hub> -p N -a off` / `-a on`.
-- Порты: `-p 1` — J5, `-p 2` — J4, `-p 3` — J9. `-p 4` (J_B) ничего не выключает: `PRTPWR4` не подключён, `VBUS` J_B ведёт RP2354.
-- `-l` указывать только хаба `2514`: корневой хаб CM5 может отключить USB-линк RP2354 (питание RP2354 не трогается).
-- После `off` `VBUS` порта падает не до 0V, а примерно до 2.5V и спадает минуты, см. `bringup-notes.md`.
+Disable: reboot CM5. `dr_mode=peripheral` may stay, J2 is device-only by the requirements.
+
+## Hub port power
+
+```
+sudo apt install -y uhubctl
+sudo uhubctl                              # find hub 0424:2514 and its -l location
+sudo uhubctl -l <hub> -p 1 -a off         # -a on to restore
+```
+- `-p 1` J5, `-p 2` J4, `-p 3` J9. `-p 4` (J_B) does nothing: `PRTPWR4` is unconnected, RP2354 drives `VBUS` J_B.
+- Use `-l` of hub `2514` only: the CM5 root hub may drop the RP2354 USB link.
+- After `off` port `VBUS` drops to ~2.5V and decays for minutes: the 220uF port caps have no discharge path.

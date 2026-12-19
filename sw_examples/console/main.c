@@ -65,7 +65,7 @@
 #define NVM_PDO3_3A0 0xb5  // I_SNK_PDO3 code 11 (3.0A) in the high nibble
 #define NVM_CONFIRM_MS 15000
 
-// Board A NVM before any write, see bringup-notes.md.
+// Board A NVM dumped by `n` before any write.
 static const uint8_t nvm_backup[NVM_SECTORS][NVM_SECTOR_BYTES] = {
     {0x00, 0x00, 0xb0, 0xab, 0x00, 0x45, 0x00, 0x00},
     {0x10, 0x40, 0x9c, 0x1c, 0xff, 0x01, 0x3c, 0xdf},

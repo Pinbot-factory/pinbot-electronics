@@ -19021,7 +19021,7 @@
 			(uuid "4493eb70-fcd0-4f68-b3b8-9f0c1f8ca0e9")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/JLCImport.3dshapes/HDMI-001A.wrl"
+		(model "${KIPRJMOD}/lib/JLCImport.3dshapes/HDMI-001A.step"
 			(offset
 				(xyz 4.1 0 8.9)
 			)
@@ -48552,7 +48552,7 @@
 			(uuid "2800974a-83e1-4292-a9ec-5c1f177576f6")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/JLCImport.3dshapes/USB-226-BRW.wrl"
+		(model "${KIPRJMOD}/lib/JLCImport.3dshapes/USB-226-BRW.step"
 			(offset
 				(xyz 0 -5.6 0)
 			)
@@ -55843,7 +55843,7 @@
 			(uuid "99d306e1-a399-4d9c-a97f-a687ce49407e")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/JLCImport.3dshapes/USB-226-BRW.wrl"
+		(model "${KIPRJMOD}/lib/JLCImport.3dshapes/USB-226-BRW.step"
 			(offset
 				(xyz 0 -5.6 0)
 			)

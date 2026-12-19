@@ -1,77 +1,42 @@
-# pinbot-hw-proto
-## TODO
-- + Ошибки DNP в BOM и pick-n-place файлах(_H1 TP есть в позициях компонентов, в BOM нет. Правильные галочки для таких компонентов -exclude from BOM, position files. Второй вариант - это DNP. Они при этом есть в боме. но нет на pick&place. Им нужна вторая галочка, Exclude from BOM. Понять это невозможно, это надо запомнить_) В Fabrication toolkit, который мы используем для экспорта данных для производства, есть галочка - Exclude DNP components from BOM.
-- + Смерджить все компоненты в BOM, которые отличаются разными написанием названий и наименований
-- + Разобраться с модулем CM5, который не превращается в компоненты коннекторов в BOM
-- + Тестпоинты разного диаметра и, кажется, это ошибка
+**Pinbot** is an open-source platform for quickly building test jigs for electronics QA. The platform is made up of [mechanical fixture](https://github.com/Pinbot-factory/pinbot-mechanical), control electronics (this repo), jig-level software and backend to store all test results.
 
-## Противоречия
+## Pinbot CM5 carrier
+This repo is dedicated for the CM5 version of Pinbot control electronics. It is a carrier board for [Raspberry Pi Compute Module 5](https://www.raspberrypi.com/products/compute-module-5/) with an RP2354 supervisor on an always-on power domain. The supervisor sequences power, watches the host and switches power rails for the device under test, so the jig stays controllable even when CM5 is down.
 
-Ревизия `hwCM5-requirements.md` (v1.9) на противоречия и взаимоисключающие формулировки. Номера строк — на момент ревизии.
+**It features:**
+- USB-C PD input (20V contract thru STUSB4500) with eFuse protection and current monitoring
+- RP2354 supervisor on an always-on rail
+    - PD contract check and power veto for the whole board
+    - Host watchdog thru heartbeat line, CM5 reset
+    - Firmware update from CM5 over USB (UF2), SWD header as a fallback
+- Switched rails for the device under test: VIN (up to 20V), 5V and 3.3V with current limits and fault signals
+- Two 40-pin daughterboard connectors: 24 GPIO (J_A), power rails, USB, 6 ADC channels and I2C (J_B)
+- Telemetry thru ADS1015: input current, VIN, 5V and 3.3V rails
+- USB hub
+    - 4 downstream ports (3 USB-A + 1 as pins on J_B)
+    - Per-port power control
+    - Per-port fault signals for error and power failures handling
+- Two Raspberry Pi 40-pin GPIO headers with SPI, I2C, UART, etc
+- Gigabit Ethernet, HDMI, RTC battery holder, fan connector, microSD for CM5 Lite
+- USB-C for CM5 eMMC flashing and USB gadget mode
+- Qwiic connector for easy I2C expansion
+- Power, reset and BOOTSEL buttons, user leds, test points, ESD protection on external lines and more.
 
-### A. Прямые противоречия по существу
+Carrier board is 125x95mm. You can use it as a test engine for a small projects and supply them (as well as connected USB periphery) with 20V, 5V and 3.3V.
 
-1. ✅ **Решено в 1.10:** eFuse открывается аппаратно по выходу PD sink «контракт достаточен» (минимум 20 В / 1.5 А), RP2350 только вето. **eFuse: включён по умолчанию или его включает супервизор**
-    - «Включено по умолчанию, GPIO только выключает»: строки 32, 277–287 и 6.5 (768).
-    - «RP2350 включает eFuse»: строка 234 (`eFuse, EN от RP2350`), шаг 5 последовательности (334), Bootstrap в 6.3 (750).
-    - Из-за этого не работает требование «супервизор читает контракт PD и отказывается поднимать CM5, если мощности мало» (строки 29, 246, 257, шаг 4). При дефолте «включено» CM5 и хаб получают питание сразу, как появился VIN, то есть ещё на vSafe5V и до шага 4. Отказаться можно только постфактум, погасив eFuse: это уже не «не поднимать», а «уронить».
-    - То же в TL;DR: строка 32 спорит со строками 29 и 67 («поднимается первым, единолично держит дерево»).
-2. ✅ **Решено в 1.11:** отдельного ключа нет, USB гасится вместе с CM5 через вето eFuse; `RESET_N` хаба — на GPIO CM5. **Ключ USB-рейла на входе хаба**
-    - В таблице 3.4 (412) у USB-рейла есть свой ключ на входе хаба, которым владеет RP2350. TL;DR (47): «рейлом USB целиком владеет супервизор».
-    - В 3.3 (297–302) и на дереве (234–235) хаб питается напрямую от общего buck 5 В: «RP2350 снимает один EN, гаснет всё… отдельная логика циклирования USB не нужна».
-    - В бюджете GPIO (3.2a, 194–200) EN для такого ключа нет.
-3. ✅ **Решено в 1.13:** заголовок исправлен; по datasheet gadget возможен только на USB 2.0, порты USB 3.0 (RP1) только host. **На каком порту CM5 висит хаб**
-    - Заголовок «Домен A — управляемый (хаб на порту USB 2.0 CM5)» (360).
-    - Таблица выше (351) и TL;DR (41): хаб на USB 3.0, потому что USB 2.0 занят гаджетом.
-4. ✅ **Решено в 1.14:** пути прошивки перечислены честно, независимый от CM5 — только SWD-тестпоинты; для ручного сброса — площадки под пинцет `RUN`–GND. **Ручное восстановление через «USB RP2350»**
-    - В 3.2 (157): отдельный USB-разъём для RP2350 не нужен, USB идёт только на порт 1 хаба.
-    - Строки 144, 148, 801 и TL;DR (16) обещают ручное восстановление кнопкой BOOTSEL через физически доступный USB RP2350. Без своего разъёма UF2-хостом может быть только CM5 через хаб: BOOTSEL «руками» не поможет, если CM5 не работает. Независимым путём остаётся только SWD.
-5. ✅ **Решено в 1.15:** +3V3 поднимается первым, затем читается манифест; дочерняя плата обязана переносить +3V3 без остальных рейлов. **Манифест читается до того, как подано питание вниз**
-    - Шаг 6 (335) и процедура 6.5 (784): «RP2350 читает манифест и включает рейлы вниз по нему».
-    - EEPROM манифеста стоит на дочерней плате. Always-on питания на J_B нет (638): там только коммутируемые VIN_SW, +5V, +3V3. Пока рейлы выключены, EEPROM обесточен и манифест прочитать нельзя.
-6. ✅ **Решено в 1.16:** подтяжки I2C_APP перенесены на +3V3 после ключа. **Qwiic на коммутируемом 3V3 при always-on подтяжках**
-    - Qwiic питается от +3V3 для DUT (22, 452). Этот рейл гасится при прошивке супервизора (771) и до чтения манифеста.
-    - Подтяжки I²C сидят на always-on рейле (233, 264): обесточенное устройство висит на подтянутой шине. Ровно тот сценарий, из-за которого в 6.1 (699) отвергнута общая шина с CM5 («обесточена и клампит шину через ESD-диоды»). К EEPROM дочерней платы относится так же.
+![Pinbot CM5 PCBA](assets/Pinbot-carrier-cm5-r1.1.jpg)
 
-### B. «Открытые вопросы» уже решены в тексте
+The repo includes KiCAD source files, generated gerbers, BOM, and everything to produce it on your own. RP2354 *firmware examples and bring-up procedures* are also available and briefly [documented](sw_examples/README.md).
 
-✅ **Решено в 1.17:** закрыты 4, 6, 17, 18, 20, 21, 22; переформулированы 5 и 23.
+## License
+- [GNU GPLv3](https://www.gnu.org/licenses/gpl-3.0.en.html) for **software**: firmware, libraries, generators, tools, examples, etc
+- [CERN-OHL-S](https://cern-ohl.web.cern.ch/) for **hardware**: PCB schematic, layout, BOM, gerbers, 3D models, g-codes, etc.
+- [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en) is for docs, pictures, articles, video, assets, etc.
 
-| Вопрос в разделе 9 | Где в тексте это уже решено |
-|---|---|
-| **6.** Нужен ли отдельный ADS1015, свободны ли GPIO46–47 | TL;DR (21), 3.5 и 3.2a утверждают ADS1015 и I2C_APP на 46–47. В «Закрыто» (879) есть «раскладка GPIO» |
-| **18.** Оставлять ли порт RP2350 вне управления CM5 | 3.4 (386, 391), 6.5 (792) и TL;DR (44) формулируют это как требование |
-| **5.** Нужен ли holdup-конденсатор | 3.3 (267) требует его как данность |
-| **21.** Выносить ли кнопку питания CM5 на панель | 3.7 (483) уже ставит её на панель |
-| **22.** Нужна ли кнопка hard power cycle | 3.6 (465) содержит её в составе без оговорок. В 5.2 (591) оговорка «если решим» есть |
-| **20.** Где ставить отладочный USB-C | 3.7 и TL;DR (50) ставят его на заднюю панель, в «Закрыто» есть «разъёмы задней панели». Сам 3.1 (123) допускает оба варианта |
-| **23.** Механический ключ на гребёнках | 5.6.3 (654) формулирует его как требование |
-| **4.** MicroSD или NVMe | TL;DR (9) и 3.1 фиксируют MicroSD |
-| **17.** Митигация зависимости CM5↔RP2350, A/B как альтернатива | Changelog 0.6 (901): «A/B-образ отклонён». В «Закрыто» есть «прошивка супервизора без падения системы». В 6.1a (741) при этом: «вариант не выбран» |
+Pinbot projects structure may mix different sources and artifacts — check corresponding dirrectories for `LICENSE` file.
 
-### C. Не сходятся счёт и состав
-
-7. ✅ **Решено в 1.28:** служебные линии дочерней платы (FAULT, RESET, PWR_EN, ALERT) убраны, HEARTBEAT внесён, накладных 15 + 1 резерв. **Бюджет GPIO и J_B.** Бюджет накладных в 3.2a ровно 16, без остатка. В него не входят `ALERT` с I2C_APP (640; 4.2 требует «ALERT/RDY → пин RP2350»), `PWR_EN` и `ID_SEL` на J_B (641). Непонятно, откуда берутся эти линии.
-8. ✅ **Решено в 1.28:** у USB на J_B три GND. **USB на J_B.** В 3.4 (426–427) нужны `GND–D+–D−–GND` и отдельная токовая земля рядом с VBUS, всего три GND. В таблице 5.6.1 (639) их две.
-9. ✅ **Решено в 1.29:** LDO в «Итого микросхем», +3V3 — 0.5 А, контроль через AIN3. **Частично в 1.20:** TL;DR исправлен (+3.3 В — LDO из 5 В); остались «Итого микросхем» и FAULT у LDO. **Рейл +3V3 вниз.** TL;DR (34): «три рейла через простые ключи». В таблице 3.3 (315) +3V3 делается LDO из 5 В, в колонке защиты «лимит», без FAULT. В «Итого микросхем питания» (322–327) этого LDO нет.
-10. ✅ **Решено в 1.29:** «Бюджет тока (оценка)» в 3.3, buck 5 В на ~8 А. **Расчёт buck 5 В.** По 305–306 его считают на пик CM5 плюс порты. Но от него же питаются +5V вниз (2 А) и LDO +3V3 (1 А), в расчёт они не входят.
-11. ✅ **Решено в 1.27:** IMON, VIN, 5 В, +3V3 вниз; VIN_SW и +5V вниз покрывает `FAULT`. **Каналы ADS1015.** Четыре канала: IMON и три делителя. Цель 3.5 (444) — «питание вниз подано корректно». Рейлов минимум шесть: VIN, 5V, AO 3V3, VIN_SW, +5V↓, +3V3↓.
-12. ✅ **Решено в 1.30:** шесть каналов на J_B, два под I2C_APP; формулировка 3.5 исправлена. **АЦП RP2350.** По 3.5 (442) служебный ADS «освобождает АЦП полностью», нужно «4–6 вниз». По факту I2C_APP занимает два ADC-канала (185), а вниз по 5.6.1 уходит ровно 6.
-
-### D. Термины и остатки прежних редакций
-
-13. ✅ **Решено в 1.18:** в 4.5 → I2C_APP, абзац ID_SEL в 5.6.3 убран. **I2C_CFG.** В 6.1 (718) I2C_CFG объединён с I2C_APP. При этом 4.5 (526): «24C32 на шине I²C_CFG», 5.6.3 (655): «свой сегмент I²C_CFG на слот».
-14. ✅ **Решено в 1.18:** абзац ID_SEL убран, пин ID_SEL на J_B ушёл в резерв. **ID_SEL и слоты.** 5.6.3 рассуждает о нескольких слотах, на J_B заложен пин ID_SEL. По 6.1 (723) и «Закрыто» слот один.
-15. ✅ **Решено в 1.18 через пункт 22.** **Буфер на I2C_HOST.** На схеме 6.1 (704) стоит `CM5 ──[буфер EN]── I2C0`. Буфер намеренный: изолирует шину, когда CM5 обесточена и клампит её через ESD-диоды (журнал 2026-09-07). Но пояснение из 6.1 пропало, в тексте он больше не упоминается, в бюджетах под его EN пина нет.
-16. ✅ **Не противоречие:** changelog — запись событий, не правится. **INA228.** Changelog 0.5: «INA228 убран отовсюду». В 4.2 (509) и 6.1 (718) INA228 на дочерней плате есть. Changelog исторический, но формулировка вводит в заблуждение.
-17. ✅ **Решено в 1.18:** 5.6.3 переименован, Qwiic на схеме 6.1. **Мелочи.** Заголовок «Три вещи…» (653), а пунктов четыре. Схема PIO-I2C в 6.1 (706) не показывает Qwiic.
-
-### E. Схемотехника вокруг EN eFuse (к формулировкам, но важно)
-
-Проверить по datasheet:
-
-18. ✅ **Решено в 1.10:** подтяжка к VIN заменена делителем UVLO. **GPIO и VIN.** На схеме 280–282 GPIO RP2350 (3.3 В) сидит на узле, подтянутом через 100k к VIN (до 20 В). Отпущенный GPIO увидит VIN — за пределами допустимого для RP2350. Проверить и предельное напряжение на EN/UVLO TPS25983.
-19. ✅ **Решено в 1.10:** делитель на EN/UVLO. **Регулируемый UVLO.** У TPS25983 это один вывод EN/UVLO. Подтяжка к VIN одним резистором несовместима с «регулируемым UVLO» из строки 273. Нужен делитель.
-20. ✅ **Решено в 1.19:** по datasheet RP2350 GPIO после сброса подтянуты вниз (36–113 кОм); делитель UVLO низкоомный (R2 ≈ 1 кОм), сдвиг порога ≤ ~3%. **Подтяжки после сброса.** Актуально и с делителем: внутренняя подтяжка RP2350 вниз сдвинет порог UVLO. Строки 286 и 692: после сброса у GPIO подтяжки отключены. У RP2040 по умолчанию включена подтяжка вниз. Если у RP2350 так же, получится делитель с 100k, и EN окажется не в «явно включённом» состоянии.
-21. ✅ **Решено в 1.19:** внешние подтяжки вниз 4.7–8.2 кОм на EN ключей. **Ключи рейлов вниз.** Для eFuse «плавающий GPIO во время BOOTSEL» учтён резистором. Для EN трёх ключей вниз дефолтная подтяжка нигде не задана. Утверждение «рейлы вниз по-прежнему выключены» (781, шаги 4–7) держится только на этой незаданной подтяжке.
-22. ✅ **Решено в 1.18.** **Подпитка обесточенной CM5 из домена always-on.** Найдено при разборе пункта 15. Кроме I2C_HOST, в домене always-on сидят `RUN` (подтянут к always-on), `BOOTSEL`, `IRQ`, `SWDIO`, `SWCLK`. Через ESD-диоды обесточенной CM5 они её подпитывают (datasheet CM5: «No pins should be powered before the 5 V rail is active»), а `RUN` и `BOOTSEL` при этом могут держать RP2350 в сбросе или в бутлоадере. Решение — один bus switch на все семь линий с питанием от `CM5_3.3V`.
+-----------
+*This project is sponsored by [NLnet](https://nlnet.nl/) as a part of [NGI Zero Review](https://nlnet.nl/NGI0/review/) program.*
+<p align="left">
+    <a href="https://nlnet.nl/"><img width="200px" src="assets/TODO-nlnet-logo.svg"></a>
+</p>
