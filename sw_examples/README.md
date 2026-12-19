@@ -44,7 +44,6 @@ RP2354 must be in BOOTSEL (`lsusb` shows `2e8a:000f`):
 - flashed: hold SW3 BOOTSEL, press and release SW1 RESET, release SW3.
 
 ```
-picotool load -x build/blink/blink.uf2           # load and run, D12 blinks at 2Hz
 picotool load -f -x build/console/console.uf2    # -f reboots into BOOTSEL over USB
 ```
 `-f` needs USB in the running firmware: works with `console`, not with `blink`.
@@ -59,15 +58,16 @@ Each example touches only the GPIO it needs; the rest stay in reset state (Hi-Z,
 
 ## Examples
 
-| Dir | Does | GPIO |
+| Name | Does | GPIO |
 |---|---|---|
 | `blink` | blinks D12 USR | GPIO11 |
 | `console` | USB console: status report, J_B rails, chip and flash, hub reset, STUSB4500 NVM, `PWR_KILL`, watchdog, J16 test | out: GPIO3 (0 / Hi-Z), 5 (Hi-Z / 0), 7–9, 11, 12 (`k` only), 16–39 (`j` only). In: GPIO2, 4, 6, 10, 13. I2C0: GPIO0/1 |
 
-## console
+## Console
 
 D12 steady: waiting for `HOST_ALIVE`, USB off. Blinking: USB on.
 ```
+# on CM5 connect to console:
 picocom /dev/ttyACM0    # exit: Ctrl+A, Ctrl+X
 ```
 
@@ -86,11 +86,11 @@ picocom /dev/ttyACM0    # exit: Ctrl+A, Ctrl+X
 | `x` | hang, watchdog test (asks Y) |
 | `j` | J16 GPIO16–39 walk test and probe |
 
-Every output starts with a blank line and `--- Pinbot console, uptime 42s ---`.
 
-### Status report
+Example output:
 
 ```
+--- Pinbot console, uptime 42s ---
 rails: VIN_EN=0 5V_EN=0 3V3_EN=0 VBUS_J_B=off
 inputs: HOST_ALIVE=1 PG_TPS=1 nDUT_FAULT=0 nUSB_J_B_FAULT=1 nHEARTBEAT=0 edges=0 (since last s)
 i2c0: 0x28 0x48
@@ -109,13 +109,14 @@ Expected:
 
 Heartbeat edges, press `s` first to clear the counter:
 ```
+# on CM5 do:
 for i in $(seq 20); do pinctrl set 38 op dh; sleep 0.1; pinctrl set 38 op dl; sleep 0.1; done
 ```
 Then `s`: `edges=40`, `nHEARTBEAT=1`. Release with `pinctrl set 38 ip` (one more edge).
 
 ### J_B rails
 
-All rails start off: `VIN_EN`, `5V_EN`, `3V3_EN` = 0, GPIO5 Hi-Z (Q1 gate ≈ 3.6V, closed). Empty J_B, one rail at a time, `0` after each. Measure with 10k to GND: off switches leak to ~1.4V (TP18) and ~5V (`VBUS` J_B) unloaded.
+All rails start off: `VIN_EN`, `5V_EN`, `3V3_EN` = 0, GPIO5 Hi-Z.
 
 | Key | Rail | Measure | Expected | Console |
 |---|---|---|---|---|
@@ -130,7 +131,7 @@ All rails start off: `VIN_EN`, `5V_EN`, `3V3_EN` = 0, GPIO5 Hi-Z (Q1 gate ≈ 3.
 ### Chip and flash
 
 - `i`: `CHIP_ID`, stepping (A2/A3/A4), package, flash JEDEC and unique ID, image size. Expected: QFN-80, JEDEC `ef 40 15` (W25Q16JV, 2048KB).
-- `i` also tests RP2350-E9 on unconnected GPIO14: pull up, then pull down. Reads 1 on A2 (E9 present), 0 on A3/A4.
+    - also tests RP2350-E9 on unconnected GPIO14: pull up, then pull down. Reads 1 on A2 (E9 present), 0 on A3/A4.
 - `f`: erase, program, verify and erase the last 4KB flash sector; firmware untouched. Expected: `program + verify OK`.
 
 ### STUSB4500 NVM
@@ -159,7 +160,7 @@ Expected: hub `0424:2514` and devices on J5, J4, J9 drop and re-enumerate in ~1s
 
 ### PWR_KILL
 
-`k`, `Y`: GPIO12 = 1 for 3s, Q4 pulls eFuse IC1 `EN` low, everything but the always-on RP2354 domain goes off. R96 then holds GPIO12 low and the board comes back.
+`k`: GPIO12 = 1 for 3s, Q4 pulls eFuse IC1 `EN` low, everything but the always-on RP2354 domain goes off. R96 then holds GPIO12 low and the board comes back.
 1. `sync` on CM5, then `k`, `Y`. Console and SSH drop.
 2. D8 and D7 off for 3s, TP16 = 0V. Then D12 steady until CM5 boots.
 3. After boot: `boot: CHIP_RESET ..., then watchdog reboot by firmware, last PWR_KILL: HOST_ALIVE dropped ...ms`.
@@ -170,7 +171,7 @@ If `HOST_ALIVE` stays high for 3s, the console prints `the veto did not work`.
 
 ### Watchdog
 
-`x`, `Y`: firmware stops feeding the watchdog.
+`x`: firmware stops feeding the watchdog.
 1. `3`: TP11 = 3.3V.
 2. `x`, `Y`: D12 freezes, `/dev/ttyACM0` drops and returns after 2s.
 3. TP11 = 0V.
