@@ -8,7 +8,7 @@ This monorepo contains PCBA, BOM and schematic files for 2 variants of Pinbot's 
 
 ### Pinbot-carrier-zero
 <picture>
-    <a href="pinbot-carrier-zero/">
+    <a href="https://github.com/Pinbot-factory/pinbot-electronics/blob/main/pinbot-carrier-zero">
     <img
     alt="Pinbot-carrier-zero"
     src="https://github.com/Pinbot-factory/pinbot-electronics/raw/main/pinbot-carrier-zero/assets/pinbot-carrier-r02.jpg">
@@ -24,7 +24,7 @@ This monorepo contains PCBA, BOM and schematic files for 2 variants of Pinbot's 
 ### Pinbot-carrier-CM5
 <br />
 <picture>
-    <a href="pinbot-carrier-cm5/">
+    <a href="https://github.com/Pinbot-factory/pinbot-electronics/blob/main/pinbot-carrier-cm5">
     <img
     alt="Pinbot-carrier-cm5"
     src="https://github.com/Pinbot-factory/pinbot-electronics/raw/main/pinbot-carrier-cm5/assets/pinbot-carrier-cm5.jpg">
