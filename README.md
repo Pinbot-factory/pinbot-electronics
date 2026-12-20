@@ -1,4 +1,6 @@
 [Pinbot](https://pinbot.cc/) is an open-source platform for quickly building test jigs for electronics QA. The platform is made up of [mechanical fixture](https://github.com/Pinbot-factory/pinbot-mechanical), control electronics (this repo), jig-level software and backend to store all test results.
+
+This monorepo contains PCBA, BOM and schematic files for 2 variants of Pinbot's control board: basic and advanced. Software/firmware examples included as well.
 <br /><br />
 <table width="100%">
 <tr>
@@ -6,7 +8,7 @@
 
 ### Pinbot-carrier-zero
 <picture>
-    <a href="https://github.com/Pinbot-factory/pinbot-electronics/pinbot-carrier-zero">
+    <a href="pinbot-carrier-zero/">
     <img
     alt="Pinbot-carrier-zero"
     src="https://github.com/Pinbot-factory/pinbot-electronics/raw/main/pinbot-carrier-zero/assets/pinbot-carrier-r02.jpg">
@@ -22,7 +24,7 @@
 ### Pinbot-carrier-CM5
 <br />
 <picture>
-    <a href="https://github.com/Pinbot-factory/pinbot-electronics/pinbot-carrier-cm5">
+    <a href="pinbot-carrier-cm5/">
     <img
     alt="Pinbot-carrier-cm5"
     src="https://github.com/Pinbot-factory/pinbot-electronics/raw/main/pinbot-carrier-cm5/assets/pinbot-carrier-cm5.jpg">

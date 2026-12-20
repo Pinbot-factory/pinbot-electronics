@@ -1,6 +1,6 @@
 **Pinbot** is an open-source platform for quickly building test jigs for electronics QA. The platform is made up of [mechanical fixture](https://github.com/Pinbot-factory/pinbot-mechanical), control electronics (this repo), jig-level software and backend to store all test results.
 
-## Pinbot electronics
+## Pinbot Zero carrier
 This repo is dedicated for electronics of a typical Pinbot jig. At a moment it is a compact carrier board for Raspberry Pi Zero [2](https://www.jeffgeerling.com/blog/2021/look-inside-raspberry-pi-zero-2-w-and-rp3a0-au/). The board also can be used with regular size RPis thru HAT connector (J3).
 
 **It features:**
