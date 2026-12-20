@@ -14,8 +14,8 @@ This repo is dedicated for the CM5 version of Pinbot control electronics. It is 
     - 5V
     - 3.3V
 - 2x 40-pin daughterboard connectors:
-    - J_A: 24 GPIO (J_A)
-    - J_B: power rails, USB, 6 ADC channels and I2C
+    - J_A: 24 GPIO with ESD protection
+    - J_B: 8 ADC channels, switched power rails, USB 2.0 and I2C pins
 - Telemetry thru onboard ADS1015: input current, VIN, 5V and 3.3V rails
 - USB hub
     - 4 downstream ports (3 USB-A + 1 available as pins on J_B)
@@ -47,5 +47,5 @@ Pinbot projects structure may mix different sources and artifacts — check corr
 -----------
 *This project is sponsored by [NLnet](https://nlnet.nl/) as a part of [NGI Zero Review](https://nlnet.nl/NGI0/review/) program.*
 <p align="left">
-    <a href="https://nlnet.nl/"><img width="200px" src="assets/TODO-nlnet-logo.svg"></a>
+    <a href="https://nlnet.nl/"><img width="200px" src="assets/nlnet-logo.svg"></a>
 </p>
