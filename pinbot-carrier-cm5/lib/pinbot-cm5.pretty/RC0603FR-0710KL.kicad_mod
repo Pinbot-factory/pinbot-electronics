@@ -1,0 +1,151 @@
+(footprint "RC0603FR-0710KL"
+	(version 20241229)
+	(generator "JLCImport")
+	(generator_version "1.0")
+	(layer "F.Cu")
+	(descr "RC0603FR-0710KL; R0603; YAGEO")
+	(tags "C98220 R0603 RC0603FR-0710KL YAGEO")
+	(property "Reference" "REF**"
+		(at 0 -1.660605 0)
+		(layer "F.SilkS")
+		(uuid "08e5d403-7419-461b-b6a9-8554a162ff0b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "~"
+		(at 0 1.660605 0)
+		(layer "F.Fab")
+		(uuid "447b8869-176d-497e-9d2f-a2bea868b34f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.mouser.in/datasheet/2/447/PYu_RT_1_to_0_01_RoHS_L_11-1669912.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ad985560-acc3-4fde-a7cf-2014c886da53")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "RC0603FR-0710KL; R0603; YAGEO"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e2140a39-1064-4a74-b91a-9aac5ad9fa9a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC" "C98220"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ab635067-63f7-4470-9b31-4458402bf5ff")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start 0.426213 0.660605)
+		(end 1.38509 0.660605)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c82cfb5b-db34-4f3c-96f8-553ee589c688")
+	)
+	(fp_line
+		(start 1.38509 0.660605)
+		(end 1.38509 -0.660605)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "73d5395f-efa7-4552-8474-4e5dba708026")
+	)
+	(fp_line
+		(start 1.38509 -0.660605)
+		(end 0.426213 -0.660605)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2d382f11-0214-41a2-9d32-bd02b76c2495")
+	)
+	(fp_line
+		(start -0.426213 0.660605)
+		(end -1.38509 0.660605)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e43dc710-39bc-4257-a96f-414606e8fd97")
+	)
+	(fp_line
+		(start -1.38509 0.660605)
+		(end -1.38509 -0.660605)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0368a691-fd5c-41d8-9c9e-5dc1ebc9ca5f")
+	)
+	(fp_line
+		(start -1.38509 -0.660605)
+		(end -0.426213 -0.660605)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0cf73e7f-f5f5-4474-8f0d-ebaa12983a27")
+	)
+	(pad "2" smd rect
+		(at 0.753366 0)
+		(size 0.806477 0.864008)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "874f9270-407c-4bbe-9efc-46adb25e9b7d")
+	)
+	(pad "1" smd rect
+		(at -0.753366 0)
+		(size 0.806477 0.864008)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "4a57837f-6821-4fc1-9419-c574bbe328d7")
+	)
+	(model "${KIPRJMOD}/lib/3dmodels/RC0603FR-0710KL.wrl"
+		(offset
+			(xyz 0 -0.005 0.01)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 -90)
+		)
+	)
+	(embedded_fonts no)
+)

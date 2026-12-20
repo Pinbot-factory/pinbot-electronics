@@ -1,0 +1,203 @@
+[
+  {
+    "footprint": "Raspberry-Pi-5-Compute-Module.kicad_mod",
+    "source": "C:\\projects\\computeblock\\Board\\CM5block\\CM5block\\Library\\SamacSys_Parts.pretty\\Raspberry-Pi-5-Compute-Module.kicad_mod",
+    "models": [
+      "C:\\projects\\computeblock\\Board\\CM5block\\CM5block\\Library\\SamacSys_Parts.3dshapes\\10164227-1001a1rlf.stp",
+      "C:\\projects\\computeblock\\Board\\CM5block\\CM5block\\Library\\SamacSys_Parts.3dshapes\\10164227-1001a1rlf.stp"
+    ],
+    "note": "Existing assigned package restored from local source; pads and model transforms preserved. No new electrical part selected."
+  },
+  {
+    "footprint": "ARJM11D7502ABEW2.kicad_mod",
+    "source": "C:\\projects\\computeblock\\Board\\CM5block\\CM5block\\Library\\SamacSys_Parts.pretty\\ARJM11D7502ABEW2.kicad_mod",
+    "models": [
+      "C:\\projects\\computeblock\\Board\\CM5block\\CM5block\\Library\\SamacSys_Parts.3dshapes\\ARJM11D7-502-AB-EW2.STEP"
+    ],
+    "note": "Existing assigned package restored from local source; pads and model transforms preserved. No new electrical part selected."
+  },
+  {
+    "footprint": "PUSB3FR4Z.kicad_mod",
+    "source": "C:\\projects\\computeblock\\Board\\CM5block\\CM5block\\Library\\SamacSys_Parts.pretty\\PUSB3FR4Z.kicad_mod",
+    "models": [
+      "C:\\projects\\computeblock\\Board\\CM5block\\CM5block\\Library\\SamacSys_Parts.3dshapes\\PUSB3FR4Z.stp"
+    ],
+    "note": "Existing assigned package restored from local source; pads and model transforms preserved. No new electrical part selected."
+  },
+  {
+    "footprint": "0467650301.kicad_mod",
+    "source": "C:\\projects\\computeblock\\Board\\CM5block\\CM5block\\Library\\SamacSys_Parts.pretty\\0467650301.kicad_mod",
+    "models": [
+      "C:\\projects\\computeblock\\Board\\CM5block\\CM5block\\Library\\SamacSys_Parts.3dshapes\\0467650301.stp"
+    ],
+    "note": "Existing assigned package restored from local source; pads and model transforms preserved. No new electrical part selected."
+  },
+  {
+    "footprint": "FUSC3216X83N.kicad_mod",
+    "source": "C:\\projects\\computeblock\\Board\\CM5block\\CM5block\\Library\\SamacSys_Parts.pretty\\FUSC3216X83N.kicad_mod",
+    "models": [
+      "C:\\projects\\computeblock\\Board\\CM5block\\CM5block\\Library\\SamacSys_Parts.3dshapes\\0685T6000-01.stp"
+    ],
+    "note": "Existing assigned package restored from local source; pads and model transforms preserved. No new electrical part selected."
+  },
+  {
+    "footprint": "MF-MSMF110-2.kicad_mod",
+    "source": "C:\\projects\\pinbot-hardware\\JLCImport.pretty\\MF-MSMF110-2.kicad_mod",
+    "models": [
+      "C:\\projects\\pinbot-hardware\\JLCImport.3dshapes\\MF-MSMF110-2.wrl"
+    ],
+    "note": "Existing assigned package restored from local source; pads and model transforms preserved. No new electrical part selected."
+  },
+  {
+    "footprint": "SBH11-PBPC-D20-ST-BK_Straddle_mount.kicad_mod",
+    "source": "C:\\projects\\computeblock\\Board\\CM5block\\CM5block\\Library\\SamacSys_Parts.pretty\\SBH11-PBPC-D20-ST-BK_Straddle_mount.kicad_mod",
+    "models": [
+      "C:\\projects\\computeblock\\Board\\CM5block\\CM5block\\Library\\SamacSys_Parts.3dshapes\\SBH11-PBPC-D20-ST-BK.STEP"
+    ],
+    "note": "Existing assigned package restored from local source; pads and model transforms preserved. No new electrical part selected."
+  },
+  {
+    "footprint": "SOD2613X117N.kicad_mod",
+    "source": "C:\\projects\\computeblock\\Board\\CM5block\\CM5block\\Library\\SamacSys_Parts.pretty\\SOD2613X117N.kicad_mod",
+    "models": [
+      "C:\\projects\\computeblock\\Board\\CM5block\\CM5block\\Library\\SamacSys_Parts.3dshapes\\UCLAMP3301D.TCT.stp"
+    ],
+    "note": "Existing assigned package restored from local source; pads and model transforms preserved. No new electrical part selected."
+  },
+  {
+    "footprint": "FUSC1608X60N.kicad_mod",
+    "source": "C:\\projects\\computeblock\\Board\\CM5block\\CM5block\\Library\\SamacSys_Parts.pretty\\FUSC1608X60N.kicad_mod",
+    "models": [
+      "C:\\projects\\computeblock\\Board\\CM5block\\CM5block\\Library\\SamacSys_Parts.3dshapes\\0686F0500-01.stp"
+    ],
+    "note": "Existing assigned package restored from local source; pads and model transforms preserved. No new electrical part selected."
+  },
+  {
+    "footprint": "EMIF06MSD02N16.kicad_mod",
+    "source": "C:\\projects\\computeblock\\Board\\CM5block\\CM5block\\Library\\SamacSys_Parts.pretty\\EMIF06MSD02N16.kicad_mod",
+    "models": [
+      "C:\\projects\\computeblock\\Board\\CM5block\\CM5block\\Library\\SamacSys_Parts.3dshapes\\EMIF06-MSD02N16.stp"
+    ],
+    "note": "Existing assigned package restored from local source; pads and model transforms preserved. No new electrical part selected."
+  },
+  {
+    "footprint": "5033981892.kicad_mod",
+    "source": "C:\\projects\\computeblock\\Board\\CM5block\\CM5block\\Library\\SamacSys_Parts.pretty\\5033981892.kicad_mod",
+    "models": [
+      "C:\\projects\\computeblock\\Board\\CM5block\\CM5block\\Library\\SamacSys_Parts.3dshapes\\503398-1892.stp"
+    ],
+    "note": "Existing assigned package restored from local source; pads and model transforms preserved. No new electrical part selected."
+  },
+  {
+    "footprint": "DIOM7959X250N.kicad_mod",
+    "source": "C:\\projects\\computeblock\\Board\\CM5block\\CM5block\\Library\\SamacSys_Parts.pretty\\DIOM7959X250N.kicad_mod",
+    "models": [
+      "C:\\projects\\computeblock\\Board\\CM5block\\CM5block\\Library\\SamacSys_Parts.3dshapes\\B530C-13-F.stp"
+    ],
+    "note": "Existing assigned package restored from local source; pads and model transforms preserved. No new electrical part selected."
+  },
+  {
+    "footprint": "TPS259830LNRGER.kicad_mod",
+    "source": "C:\\projects\\computeblock\\Board\\CM5block\\CM5block\\Library\\SamacSys_Parts.pretty\\TPS259830LNRGER.kicad_mod",
+    "models": [
+      "C:\\projects\\computeblock\\Board\\CM5block\\CM5block\\Library\\SamacSys_Parts.3dshapes\\TPS259830LNRGER.stp"
+    ],
+    "note": "Existing assigned package restored from local source; pads and model transforms preserved. No new electrical part selected."
+  },
+  {
+    "footprint": "BSZ0909LSATMA1.kicad_mod",
+    "source": "C:\\projects\\computeblock\\Board\\CM5block\\CM5block\\Library\\SamacSys_Parts.pretty\\BSZ0909LSATMA1.kicad_mod",
+    "models": [
+      "C:\\projects\\computeblock\\Board\\CM5block\\CM5block\\Library\\SamacSys_Parts.3dshapes\\ISZ034N06LM5ATMA1.stp"
+    ],
+    "note": "Existing assigned package restored from local source; pads and model transforms preserved. No new electrical part selected."
+  },
+  {
+    "footprint": "USB1125-GF-B.kicad_mod",
+    "source": "C:\\projects\\pinbot-hardware\\lib\\USB1125-GF-B.pretty\\GCT_USB1125-GF-B_REVA.kicad_mod",
+    "lcsc": "C5984324",
+    "model": "Existing GCT model; alignment requires visual confirmation",
+    "changes": "Shield pads 5 renamed to SH to match KiCad USB_A symbol; source geometry preserved.",
+    "project_model": "3dmodels/USB1125-GF-B_GCT.step",
+    "note": "Shield pads mapped to SH. 3D model present; alignment not yet mechanically verified."
+  },
+  {
+    "footprint": "USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.kicad_mod",
+    "source": "C:\\Program Files\\KiCad\\10.0\\share\\kicad\\footprints\\Connector_USB.pretty\\USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.kicad_mod",
+    "changes": "Shield pad number SH renamed to S1 to match existing symbols J1/J2; pad geometry and standard 3D model transform unchanged."
+  },
+  {
+    "symbol": "IHLP4040DZER3R3M01",
+    "source": "Installed JLCImport 1.6.7 / EasyEDA API",
+    "url": "https://easyeda.com/",
+    "import_plugin": "https://github.com/jvanderberg/kicad_jlcimport",
+    "footprint": "pinbot-cm5:IHLP4040DZER3R3M01",
+    "note": "Buck component staging only. Imported model transforms preserved; symbol/pad numbers checked. Inductor land pattern differs from Vishay recommendation and remains subject to review."
+  },
+  {
+    "symbol": "GRM32ER71E226KE15L",
+    "source": "Installed JLCImport 1.6.7 / EasyEDA API",
+    "url": "https://easyeda.com/",
+    "import_plugin": "https://github.com/jvanderberg/kicad_jlcimport",
+    "footprint": "Capacitor_SMD:C_1210_3225Metric",
+    "note": "Buck component staging only; passive symbol graphics normalized to project R_Small/C_Small conventions."
+  },
+  {
+    "symbol": "TPS56A37RPAR",
+    "source": "Installed JLCImport 1.6.7 / EasyEDA API",
+    "url": "https://easyeda.com/",
+    "import_plugin": "https://github.com/jvanderberg/kicad_jlcimport",
+    "footprint": "pinbot-cm5:TPS56A37RPAR",
+    "note": "Buck component staging only; passive symbol graphics normalized to project R_Small/C_Small conventions."
+  },
+  {
+    "symbol": "RC0603FR-0710KL",
+    "source": "Installed JLCImport 1.6.7 / EasyEDA API",
+    "url": "https://easyeda.com/",
+    "import_plugin": "https://github.com/jvanderberg/kicad_jlcimport",
+    "footprint": "pinbot-cm5:RC0603FR-0710KL",
+    "note": "Buck component staging only; passive symbol graphics normalized to project R_Small/C_Small conventions."
+  },
+  {
+    "symbol": "TCC0603X7R104K500CT",
+    "source": "Installed JLCImport 1.6.7 / EasyEDA API",
+    "url": "https://easyeda.com/",
+    "import_plugin": "https://github.com/jvanderberg/kicad_jlcimport",
+    "footprint": "pinbot-cm5:TCC0603X7R104K500CT",
+    "note": "Buck component staging only; passive symbol graphics normalized to project R_Small/C_Small conventions."
+  },
+  {
+    "symbol": "CL10C151JB8NNNC",
+    "source": "Installed JLCImport 1.6.7 / EasyEDA API",
+    "url": "https://easyeda.com/",
+    "import_plugin": "https://github.com/jvanderberg/kicad_jlcimport",
+    "footprint": "pinbot-cm5:CL10C151JB8NNNC",
+    "note": "Buck component staging only; passive symbol graphics normalized to project R_Small/C_Small conventions."
+  },
+  {
+    "symbol": "RC0603FR-0773K2L",
+    "source": "Installed JLCImport 1.6.7 / EasyEDA API",
+    "url": "https://easyeda.com/",
+    "import_plugin": "https://github.com/jvanderberg/kicad_jlcimport",
+    "footprint": "pinbot-cm5:RC0603FR-0773K2L",
+    "note": "Buck component staging only; passive symbol graphics normalized to project R_Small/C_Small conventions."
+  },
+  {
+    "symbol": "RC0603FR-0752K3L",
+    "source": "Installed JLCImport 1.6.7 / EasyEDA API",
+    "url": "https://easyeda.com/",
+    "import_plugin": "https://github.com/jvanderberg/kicad_jlcimport",
+    "footprint": "pinbot-cm5:RC0603FR-0752K3L",
+    "note": "Buck component staging only; passive symbol graphics normalized to project R_Small/C_Small conventions."
+  },
+  {
+    "footprint": "10164227-1001A1RLF.kicad_mod",
+    "source": "pinbot-cm5.pretty/Raspberry-Pi-5-Compute-Module.kicad_mod",
+    "models": [
+      "3dmodels/10164227-1001a1rlf.stp"
+    ],
+    "note": "Connector 1 pads 1-100 and local outline extracted from existing composite footprint. Translated +0.5 mm X, +21.5 mm Y to connector center; original pad geometry and relative 3D model alignment preserved. J17 maps CM5 pins 1-100; J18 maps CM5 pins 101-200 to connector contacts 1-100. PCB not modified.",
+    "manufacturer_url": "https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/boardwiretoboard/bwb_bergstak_0_40mm_btb.pdf",
+    "lcsc_url": "https://www.lcsc.com/product-detail/C6782225.html"
+  }
+]
