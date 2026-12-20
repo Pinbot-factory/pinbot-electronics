@@ -22,7 +22,6 @@ This monorepo contains PCBA, BOM and schematic files for 2 variants of Pinbot's 
 <td width="50%" valign="top">
 
 ### Pinbot-carrier-CM5
-<br />
 <picture>
     <a href="https://github.com/Pinbot-factory/pinbot-electronics/blob/main/pinbot-carrier-cm5">
     <img
