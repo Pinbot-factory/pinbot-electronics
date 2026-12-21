@@ -7,7 +7,7 @@
 	(title_block
 		(title "Pinbot carrier CM5")
 		(date "2026-11-02")
-		(rev "1.1")
+		(rev "1.2")
 		(company "Pinbot")
 	)
 	(lib_symbols
@@ -6580,7 +6580,7 @@
 				)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "4.7k"
 			(at 216.154 86.868 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6601,7 +6601,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C14675.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C23162.html"
 			(at 212.09 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -6612,7 +6612,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100kΩ 100mW 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 100mW 4.7kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 212.09 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -6623,7 +6623,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C14675"
+		(property "LCSC Part #" "C23162"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -6634,7 +6634,7 @@
 				)
 			)
 		)
-		(property "MP" "RC0603FR-07100KL"
+		(property "MP" "0603WAF4701T5E"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -6645,7 +6645,7 @@
 				)
 			)
 		)
-		(property "MF" "YAGEO"
+		(property "MF" "UNI-ROYAL"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -6656,7 +6656,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)

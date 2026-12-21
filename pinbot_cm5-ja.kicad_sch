@@ -7,7 +7,7 @@
 	(title_block
 		(title "Pinbot carrier CM5")
 		(date "2026-11-02")
-		(rev "1.1")
+		(rev "1.2")
 		(company "Pinbot")
 	)
 	(lib_symbols
@@ -3944,7 +3944,7 @@
 	)
 	(wire
 		(pts
-			(xy 330.2 175.26) (xy 314.96 175.26)
+			(xy 314.96 175.26) (xy 330.2 175.26)
 		)
 		(stroke
 			(width 0)

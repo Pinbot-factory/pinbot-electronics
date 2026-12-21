@@ -76,7 +76,72 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "silk_overlap|152354708|115908501|737ba013-e020-475f-9709-34aef4b1298b|d5710ed4-3bec-4666-a700-f9d94a1c7ac0",
+          ""
+        ],
+        [
+          "silk_overlap|215374910|109110605|8abe045d-e525-4b60-b9d6-877964b3c8aa|f984b57c-5583-4175-bd48-14b6a0175e2f",
+          ""
+        ],
+        [
+          "silk_overlap|215374910|109149395|3030385b-64a1-413a-80fe-60a48e444bb3|8abe045d-e525-4b60-b9d6-877964b3c8aa",
+          ""
+        ],
+        [
+          "silk_overlap|215374910|109149395|3030385b-64a1-413a-80fe-60a48e444bb3|e26431a8-521d-4d7a-bf0e-03df822d7404",
+          ""
+        ],
+        [
+          "silk_overlap|215782937|107735579|362ad90d-98d8-4737-9279-af8c7ee97ef5|50f3b5dc-8518-40e1-bb6d-e1f31841cb14",
+          ""
+        ],
+        [
+          "silk_overlap|216333787|109110605|e26431a8-521d-4d7a-bf0e-03df822d7404|f984b57c-5583-4175-bd48-14b6a0175e2f",
+          ""
+        ],
+        [
+          "silk_overlap|217186213|109110605|26888ca3-d2dd-4260-acbc-aece491763e6|4a7b3ba6-8f06-4a4c-a0ba-951a5622226a",
+          ""
+        ],
+        [
+          "silk_overlap|218145090|107735579|362ad90d-98d8-4737-9279-af8c7ee97ef5|4c1aa047-02cb-4dd0-9a49-5a2bc2074d6b",
+          ""
+        ],
+        [
+          "silk_overlap|218145090|107735579|362ad90d-98d8-4737-9279-af8c7ee97ef5|5d38f2f4-7df6-41b9-907d-b073229c6055",
+          ""
+        ],
+        [
+          "silk_overlap|218145090|109149395|015d597d-6cce-405a-a709-4db65d4e2058|26888ca3-d2dd-4260-acbc-aece491763e6",
+          ""
+        ],
+        [
+          "silk_overlap|218145090|109149395|015d597d-6cce-405a-a709-4db65d4e2058|5d38f2f4-7df6-41b9-907d-b073229c6055",
+          ""
+        ],
+        [
+          "silk_overlap|218145090|109149395|4a7b3ba6-8f06-4a4c-a0ba-951a5622226a|5d38f2f4-7df6-41b9-907d-b073229c6055",
+          ""
+        ],
+        [
+          "silk_overlap|219915000|107735579|362ad90d-98d8-4737-9279-af8c7ee97ef5|aa655f4e-00c8-4a1d-ae69-deb0bc110342",
+          ""
+        ],
+        [
+          "silk_overlap|219915621|106840000|362ad90d-98d8-4737-9279-af8c7ee97ef5|5e42bc71-5386-4a4c-9863-6c64a38e5ad2",
+          ""
+        ],
+        [
+          "silk_overlap|221258968|100030747|13fa6b05-baf9-44b1-9d27-b1e1b65ea579|21e776b4-34ad-47cc-a125-d0ad8c4c1edc",
+          ""
+        ],
+        [
+          "silk_overlap|221258968|98990000|21e776b4-34ad-47cc-a125-d0ad8c4c1edc|d274186d-5192-4f40-a33d-cf9ff8dffdee",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -86,7 +151,7 @@
         "connection_width": "warning",
         "copper_edge_clearance": "error",
         "copper_sliver": "warning",
-        "courtyards_overlap": "ignore",
+        "courtyards_overlap": "warning",
         "creepage": "error",
         "diff_pair_gap_out_of_range": "warning",
         "diff_pair_uncoupled_length_too_long": "error",
@@ -97,17 +162,17 @@
         "footprint_filters_mismatch": "ignore",
         "footprint_symbol_field_mismatch": "warning",
         "footprint_symbol_mismatch": "warning",
-        "footprint_type_mismatch": "ignore",
+        "footprint_type_mismatch": "warning",
         "hole_clearance": "error",
         "hole_to_hole": "error",
         "holes_co_located": "warning",
         "invalid_outline": "error",
         "isolated_copper": "warning",
         "item_on_disabled_layer": "error",
-        "items_not_allowed": "ignore",
+        "items_not_allowed": "warning",
         "length_out_of_range": "error",
-        "lib_footprint_issues": "ignore",
-        "lib_footprint_mismatch": "ignore",
+        "lib_footprint_issues": "warning",
+        "lib_footprint_mismatch": "warning",
         "malformed_courtyard": "error",
         "microvia_drill_out_of_range": "error",
         "mirrored_text_on_front_layer": "warning",
@@ -116,13 +181,13 @@
         "missing_tuning_profile": "warning",
         "net_conflict": "warning",
         "nonmirrored_text_on_back_layer": "warning",
-        "npth_inside_courtyard": "ignore",
+        "npth_inside_courtyard": "warning",
         "padstack": "error",
-        "pth_inside_courtyard": "ignore",
+        "pth_inside_courtyard": "warning",
         "shorting_items": "error",
         "silk_edge_clearance": "ignore",
-        "silk_over_copper": "ignore",
-        "silk_overlap": "ignore",
+        "silk_over_copper": "warning",
+        "silk_overlap": "warning",
         "skew_out_of_range": "error",
         "solder_mask_bridge": "ignore",
         "starved_thermal": "ignore",
@@ -270,7 +335,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "1.1"
+      "sch_revision": "1.2"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -1219,7 +1284,7 @@
         "uuid": "45057a52-e3ca-4978-b07c-4cc0ba527cf8"
       }
     ],
-    "used_designators": "#PWR1-5,#PWR9-10,#PWR12-13,#PWR15-23,#PWR27,#PWR30,#PWR47,#PWR142-143,#PWR181,#PWR246-247,#PWR4131-4135,#PWR4157,#PWR4162-4167,#PWR4182-4185,#PWR6106-6110,#PWR9005,#PWR9034-9036,#PWR9051-9053,#PWR9055-9058,BT1,C6,C8,C15-19,C317-318,D7,D51-57,FID1-2,H1-11,J1-2,J10,J13,J17,J19,L1-2,R11-12,R16,R24,R29,R43,R68,R73-75,R164-166,R172-174,R317-323,SW1-2,TP1,TP8-11,TP50-52,TP54,U7,USB1",
+    "used_designators": "#PWR1-5,#PWR9-10,#PWR12-13,#PWR15-23,#PWR27,#PWR30,#PWR47,#PWR142-143,#PWR181,#PWR246-247,#PWR3017-3020,#PWR4131-4135,#PWR4157,#PWR4162-4167,#PWR4182-4185,#PWR6004,#PWR6020,#PWR6028-6032,#PWR6106-6110,#PWR9005,#PWR9034-9037,#PWR9043,#PWR9051-9053,#PWR9055-9058,#PWR9060,BT1,C6,C8,C15-19,C96,C317-318,D7,D51-57,FID1-2,H1-11,J1-2,J10,J13,J17,J19,L1-2,R11-12,R16,R24,R29,R43,R68,R73-75,R123-130,R164-166,R172-174,R317-323,SW1-2,TP1,TP8-11,TP50-52,TP54,U7,U32,USB1",
     "variants": []
   },
   "sheets": [
