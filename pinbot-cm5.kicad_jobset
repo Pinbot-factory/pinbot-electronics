@@ -1,0 +1,41 @@
+{
+  "jobs": [
+    {
+      "description": "",
+      "id": "c6c373eb-fd9e-4d9b-acdc-6da733281c17",
+      "settings": {
+        "black_and_white": false,
+        "color_theme": "KiCad Default",
+        "description": "",
+        "drawing_sheet": "",
+        "format": "pdf",
+        "min_pen_width": 847,
+        "output_filename": "schematic-pinbot-carrier-cm5-r${REVISION}.pdf",
+        "page_size": "A4",
+        "pdf_hierarchical_links": true,
+        "pdf_metadata": true,
+        "pdf_property_popups": true,
+        "plot_all": true,
+        "plot_drawing_sheet": true,
+        "show_hop_over": false,
+        "use_background_color": false,
+        "variant_name": ""
+      },
+      "type": "sch_export_plot_pdf"
+    }
+  ],
+  "meta": {
+    "version": 1
+  },
+  "outputs": [
+    {
+      "description": "",
+      "id": "e0c6fdd0-8783-43ec-aba3-87825bdb0f59",
+      "only": [],
+      "settings": {
+        "output_path": "docs"
+      },
+      "type": "folder"
+    }
+  ]
+}
